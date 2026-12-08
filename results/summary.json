@@ -1,0 +1,32 @@
+{
+ "acts_in_catalogue": 11437,
+ "acts_in_force": 5303,
+ "paragraphs_in_force_acts": 106829,
+ "stycken_and_punkter": 295610,
+ "references_read": 156173,
+ "references_proved_ok": 98600,
+ "references_by_result": {
+  "noArt": 1242,
+  "ok": 148394,
+  "inactive": 269,
+  "unknownAct": 136,
+  "actInactive": 3709,
+  "notInSource": 2152,
+  "noSub": 264,
+  "future": 7
+ },
+ "faults": 2720,
+ "unproved_candidates": {
+  "noArt": 21,
+  "noSub": 115
+ },
+ "faults_by_kind": {
+  "reference/refToInactive/inactive": 111,
+  "reference/refToInactive/actInactive": 2609
+ },
+ "modules": {
+  "S": 67,
+  "R": 247,
+  "F": 28
+ }
+}

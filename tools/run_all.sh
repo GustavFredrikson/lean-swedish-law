@@ -1,0 +1,10 @@
+#!/bin/sh
+# Rebuild everything from a clone of lexifina/sweden-law. No network beyond the clone, no language model.
+#   tools/run_all.sh /path/to/sweden-law
+set -e
+SRC=${1:?path to a clone of lexifina/sweden-law}
+HERE=$(cd "$(dirname "$0")/.." && pwd)
+python3 -I "$HERE/tools/sfs_parse.py" "$SRC" "$HERE/build/structure.jsonl"
+python3 -I "$HERE/tools/sfs_refs.py" "$HERE/build/structure.jsonl" "$HERE/build/refs.jsonl"
+python3 -I "$HERE/tools/gen_lean.py" "$HERE"
+cd "$HERE" && lake build
