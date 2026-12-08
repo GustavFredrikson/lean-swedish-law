@@ -45,5 +45,10 @@
  "live_citing_acts": 326,
  "definitions_proved": 2365,
  "unique_defined_terms": 1848,
- "multi_act_defined_terms": 258
+ "multi_act_defined_terms": 258,
+ "live_checks": {
+  "invalid_at_enactment": 65,
+  "inconsistent_update": 18,
+  "name_id_mismatch": 1
+ }
 }
