@@ -42,6 +42,7 @@ These are kept strictly apart:
 | References | `SweLaw/R` (generated) | 87,797 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
 | Faults | `SweLaw/F` (generated) | 1,683 references to law that is no longer in force, each proved from the structure |
 | Definitions | `SweLaw/D` (generated) | 2,365 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,848 unique terms (258 defined across multiple acts), each proved to sit on an in-force stycke |
+| Rules | `SweLaw/Rules` (handwritten) | End-to-end Rules-as-Code pilot: [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) linked to kernel-verified `Loc` coordinates, with 13 machine-checked theorems on entitlement, ceiling rounding, leap years, monotonicity, and the 20-day rest floor |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
 Lean's standard ones.
