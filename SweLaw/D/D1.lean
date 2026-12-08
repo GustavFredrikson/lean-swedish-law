@@ -39,11 +39,6 @@ namespace SweLaw.D.D1
 open SweLaw
 
 noncomputable def defs : List Def := [
-  ⟨"beskattade varor", .act, ⟨SweLaw.S.y2022.cat, 24, "sfs-2022-155", some 10, "1:11", "st-4", some 8⟩, "- beskattade varor: EU-harmoniserade tobaksvaror som släppts för konsumtion i ett EU-land,"⟩,
-  ⟨"beskattade varor", .act, ⟨SweLaw.S.y2022.cat, 25, "sfs-2022-156", some 12, "1:12", "st-4", some 8⟩, "- beskattade varor: alkoholvaror som släppts för konsumtion i ett EU-land,"⟩,
-  ⟨"beskattat bränsle", .act, ⟨SweLaw.S.y1994.cat, 282, "sfs-1994-1776", some 29, "1:20", "st-4", some 8⟩, "- beskattat bränsle: bränsle som avses i 3 a § som släppts för konsumtion i ett EU-land,"⟩,
-  ⟨"beskattningsår", .chapter, ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 705, "24a:3", "st-5", some 4⟩, "Med beskattningsår avses i detta kapitel för svenska handelsbolag räkenskapsåret. Lag (2018:1206)."⟩,
-  ⟨"beslut om godkännande", .act, ⟨SweLaw.S.y2023.cat, 50, "sfs-2023-482", some 5, "6", "st-1", some 0⟩, "Med beslut om godkännande avses i denna förordning Trafikverkets slutliga beslut i frågan om att fastställa en vägplan enligt väglagen (1971:948) eller en järnvägsplan enligt lagen (1995:1649) om b..."⟩,
   ⟨"beslutet inte åberopas vid besvär som", .paragraph, ⟨SweLaw.S.y1979.cat, 53, "sfs-1979-369", some 16, "17", "st-2", some 1⟩, "Om enligt bestämmelse i lag talan mot visst beslut inte får föras eller skall föras i särskild ordning, får omständighet som avses med beslutet inte åberopas vid besvär som avses i denna paragraf...."⟩,
   ⟨"betalare", .act, ⟨SweLaw.S.y2010.cat, 72, "sfs-2010-751", some 4, "1:4", "st-5", some 4⟩, "betalare: en fysisk eller juridisk person som är antingen betalkontoinnehavare och som godkänner en betalningsorder från detta betalkonto, eller en fysisk eller juridisk person som lämnar en betaln..."⟩,
   ⟨"betalkonto", .act, ⟨SweLaw.S.y2010.cat, 72, "sfs-2010-751", some 4, "1:4", "st-6", some 5⟩, "betalkonto: ett konto som innehas i en eller flera betaltjänstanvändares namn och som är avsett för genomförandet av betalningstransaktioner,"⟩,
@@ -117,12 +112,10 @@ noncomputable def defs : List Def := [
   ⟨"bostadslägenhet", .act, ⟨SweLaw.S.y1991.cat, 70, "sfs-1991-614", some 5, "1:6", "st-1", some 0⟩, "Med bostadslägenhet avses i denna lag en lägenhet som är avsedd att helt eller till en inte oväsentlig del användas som bostad. Med lokal avses en annan lägenhet än bostadslägenhet."⟩,
   ⟨"bostadslägenhet", .act, ⟨SweLaw.S.y2002.cat, 13, "sfs-2002-93", some 1, "1:2", "st-5", some 4⟩, "- bostadslägenhet: en lägenhet som är avsedd att helt eller till en inte oväsentlig del användas som bostad."⟩,
   ⟨"bostadsrum", .act, ⟨SweLaw.S.y2015.cat, 32, "sfs-2015-216", some 1, "2", "st-2", some 1⟩, "bostadsrum: rum för daglig samvaro, utom kök, och rum för sömn,"⟩,
-  ⟨"branschorganisation", .act, ⟨SweLaw.S.y2017.cat, 58, "sfs-2017-623", some 1, "2", "st-1", some 0⟩, "Med branschorganisation avses i denna förordning en arbetstagar- eller arbetsgivarorganisation, en organisation som är gemensam för arbetsgivare och arbetstagare eller en intresseorganisation i när..."⟩,
   ⟨"bredbandsnät", .act, ⟨SweLaw.S.y2016.cat, 55, "sfs-2016-534", some 1, "1:2", "st-2", some 1⟩, "bredbandsnät: elektroniskt kommunikationsnät som kan leverera tjänster för bredbandstillgång med en hastighet av minst 30 Mbit/s,"⟩,
   ⟨"bredbandsnät", .act, ⟨SweLaw.S.y2022.cat, 152, "sfs-2022-1491", some 1, "2", "st-1", some 0⟩, "Med bredbandsnät avses i denna lag ett elektroniskt kommunikationsnät som kan leverera tjänster för bredbandstillgång med en hastighet av minst 30 Mbit/s."⟩,
   ⟨"bredbandsutbyggare", .act, ⟨SweLaw.S.y2016.cat, 55, "sfs-2016-534", some 1, "1:2", "st-3", some 2⟩, "bredbandsutbyggare: den som avser att anlägga eller bygga ut ett bredbandsnät,"⟩,
   ⟨"brev", .act, ⟨SweLaw.S.y2010.cat, 96, "sfs-2010-1045", some 1, "1:2", "st-3", some 2⟩, "brev: en adresserad försändelse som är innesluten i kuvert eller annat omslag och som väger högst 2 kg samt vykort, brevkort och liknande försändelser,"⟩,
-  ⟨"brittisk medborgare", .act, ⟨SweLaw.S.y2019.cat, 15, "sfs-2019-111", some 2, "3", "st-2", some 1⟩, "Med brittisk medborgare avses i denna förordning medborgare i Förenade kungariket."⟩,
   ⟨"bromförening", .act, ⟨SweLaw.S.y2016.cat, 131, "sfs-2016-1067", some 1, "2", "st-2", some 1⟩, "- bromförening: sådan kemisk förening som innehåller grundämnet brom,"⟩,
   ⟨"brottsbekämpande myndigheter", .act, ⟨SweLaw.S.y2025.cat, 9, "sfs-2025-170", some 1, "2", "st-1", some 0⟩, "Med brottsbekämpande myndigheter avses i denna lag Ekobrottsmyndigheten, Kustbevakningen, Polismyndigheten, Skatteverket, Säkerhetspolisen, Tullverket och Åklagarmyndigheten."⟩,
   ⟨"brottsbekämpande verksamhet", .act, ⟨SweLaw.S.y2025.cat, 9, "sfs-2025-170", some 2, "3", "st-1", some 0⟩, "Med brottsbekämpande verksamhet avses i denna lag sådan verksamhet som en brottsbekämpande myndighet bedriver för att förebygga, förhindra eller upptäcka brottslig verksamhet eller för att utreda e..."⟩,
@@ -238,7 +231,14 @@ noncomputable def defs : List Def := [
   ⟨"distributör", .act, ⟨SweLaw.S.y2014.cat, 54, "sfs-2014-425", some 3, "1:4", "st-2", some 1⟩, "distributör: grossist, detaljhandlare, säljare, leverantör eller annan fysisk eller juridisk person som tillhandahåller ett växtskyddsmedel på marknaden,"⟩,
   ⟨"distributör", .act, ⟨SweLaw.S.y2016.cat, 37, "sfs-2016-392", some 4, "3", "st-3", some 2⟩, "distributör: en fysisk eller juridisk person som tillhandahåller radioutrustning på marknaden utan att vara tillverkare eller importör,"⟩,
   ⟨"djurenhet", .act, ⟨SweLaw.S.y1998.cat, 122, "sfs-1998-915", some 1, "2", "st-2", some 1⟩, "djurenhet: detsamma som i miljöprövningsförordningen (2013:251),"⟩,
-  ⟨"djurens hälso- och sjukvård", .act, ⟨SweLaw.S.y2009.cat, 49, "sfs-2009-302", some 2, "1:3", "st-1", some 0⟩, "Med djurens hälso- och sjukvård avses i denna lag åtgärder som vidtas för att medicinskt förebygga, påvisa, lindra eller bota sjukdom, skada eller därmed jämförligt tillstånd hos djur."⟩]
+  ⟨"djurens hälso- och sjukvård", .act, ⟨SweLaw.S.y2009.cat, 49, "sfs-2009-302", some 2, "1:3", "st-1", some 0⟩, "Med djurens hälso- och sjukvård avses i denna lag åtgärder som vidtas för att medicinskt förebygga, påvisa, lindra eller bota sjukdom, skada eller därmed jämförligt tillstånd hos djur."⟩,
+  ⟨"djurhälsopersonal", .act, ⟨SweLaw.S.y2009.cat, 49, "sfs-2009-302", some 3, "1:4", "st-1", some 0⟩, "Med djurhälsopersonal avses i denna lag personer som utövar verk-samhet inom djurens hälso- och sjukvård och som 1. har legitimation enligt 3 kap. 1 § eller enligt föreskrifter som har meddelats me..."⟩,
+  ⟨"djurskyddskontrollregister", .act, ⟨SweLaw.S.y2009.cat, 69, "sfs-2009-620", some 1, "2", "st-1", some 0⟩, "Med djurskyddskontrollregister avses i denna förordning det register som Statens jordbruksverk för med stöd av lagen (2009:619) om djurskyddskontrollregister."⟩,
+  ⟨"djurskyddstillstånd", .act, ⟨SweLaw.S.y2025.cat, 0, "sfs-2025-27", some 2, "3", "st-2", some 1⟩, "djurskyddstillstånd: tillstånd för minkuppfödning enligt 6 kap. 4 § djurskyddslagen (2018:1192) eller motsvarande äldre bestämmelser,"⟩,
+  ⟨"dna-analys", .act, ⟨SweLaw.S.y2018.cat, 168, "sfs-2018-1693", some 5, "1:5", "st-2", some 1⟩, "dna-analys: varje förfarande som kan användas för analys av deoxyribonukleinsyra i humant material,"⟩,
+  ⟨"dna-analys", .act, ⟨SweLaw.S.y2020.cat, 43, "sfs-2020-422", some 1, "2", "st-2", some 1⟩, "dna-analys: varje förfarande som kan användas för analys av deoxiribonukleinsyra i humant material, och"⟩,
+  ⟨"dna-profil", .act, ⟨SweLaw.S.y2018.cat, 168, "sfs-2018-1693", some 5, "1:5", "st-3", some 2⟩, "dna-profil: resultatet av en dna-analys som presenteras i form av siffror eller bokstäver, och"⟩,
+  ⟨"dna-profil", .act, ⟨SweLaw.S.y2020.cat, 43, "sfs-2020-422", some 1, "2", "st-3", some 2⟩, "dna-profil: resultatet av en dna-analys som presenteras i form av siffror eller bokstäver."⟩]
 
 /-- Every definition here has a non-empty term and sits on an in-force stycke. -/
 theorem ok : defs.all Def.ok = true := by decide +kernel

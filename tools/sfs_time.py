@@ -46,13 +46,18 @@ def main():
     rows = list(csv.DictReader(open(os.path.join(SRC, "laws.csv"), encoding="utf-8")))
     lifespans = []
     by_sfs = {}
+    # a time-limited act ("tidsbestämd") ends on its date even without a repeal (data/time_limits.csv)
+    tl = {}
+    tl_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "time_limits.csv")
+    if os.path.exists(tl_path):
+        tl = {t["sfs"]: t["tidsbestamd"] for t in csv.DictReader(open(tl_path, encoding="utf-8")) if t["tidsbestamd"]}
     anomalies = 0
 
     for r in rows:
         sfs = r["sfs"].strip()
         aid = act_id(sfs)
         vf = parse_date(r.get("in_force")) or parse_date(r.get("record_from")) or parse_date(r.get("issued"))
-        vu = parse_date(r.get("repealed"))
+        vu = parse_date(r.get("repealed")) or parse_date(tl.get(sfs))
         rb = (r.get("repealed_by") or "").strip() or None
         if vf and vu and vu < vf:
             # Source occasionally records a repeal date earlier than issued/in_force (e.g. never entered into force);

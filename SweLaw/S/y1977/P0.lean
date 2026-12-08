@@ -228,13 +228,9 @@ noncomputable def «sfs-1977-484».act : Act := ⟨"sfs-1977-484", .repealed, 19
 
 noncomputable def «sfs-1977-486».act : Act := ⟨"sfs-1977-486", .repealed, 1977, []⟩
 
-noncomputable def «sfs-1977-494».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1977-494».act : Act := ⟨"sfs-1977-494", .inForce, 1977, [«sfs-1977-494».a0]⟩
+noncomputable def «sfs-1977-494».act : Act := ⟨"sfs-1977-494", .repealed, 1977, []⟩
 
-noncomputable def «sfs-1977-495».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1977-495».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-1977-495».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1977-495».act : Act := ⟨"sfs-1977-495", .inForce, 1977, [«sfs-1977-495».a0, «sfs-1977-495».a1, «sfs-1977-495».a2]⟩
+noncomputable def «sfs-1977-495».act : Act := ⟨"sfs-1977-495", .repealed, 1977, []⟩
 
 noncomputable def «sfs-1977-496».act : Act := ⟨"sfs-1977-496", .repealed, 1977, []⟩
 
