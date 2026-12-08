@@ -1,0 +1,81 @@
+name: Weekly SFS Sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # Every Monday at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clone latest lexifina/sweden-law
+        run: |
+          git clone --depth 1 https://github.com/lexifina/sweden-law ../sweden-law
+          NEW_SHA=$(git -C ../sweden-law rev-parse --short=10 HEAD)
+          OLD_SHA=$(tr -d '[:space:]' < SOURCE_COMMIT)
+          echo "NEW_SHA=$NEW_SHA" >> "$GITHUB_ENV"
+          echo "OLD_SHA=$OLD_SHA" >> "$GITHUB_ENV"
+          echo "Upstream sweden-law: $OLD_SHA -> $NEW_SHA"
+
+      - name: Exit early if already up to date
+        if: env.NEW_SHA == env.OLD_SHA
+        run: echo "Already at latest sweden-law commit ($OLD_SHA). Nothing to do."
+
+      - name: Save previous results for diff
+        if: env.NEW_SHA != env.OLD_SHA
+        run: |
+          mkdir -p /tmp/prev_results
+          cp results/faults.csv /tmp/prev_results/faults.csv
+          cp results/summary.json /tmp/prev_results/summary.json
+          echo "$NEW_SHA" > SOURCE_COMMIT
+
+      - name: Install elan and Lean toolchain
+        if: env.NEW_SHA != env.OLD_SHA
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Regenerate Lean layers, results, and Web Explorer data
+        if: env.NEW_SHA != env.OLD_SHA
+        run: tools/run_all.sh ../sweden-law
+
+      - name: Check for sorry, native_decide, or custom axioms
+        if: env.NEW_SHA != env.OLD_SHA
+        run: |
+          if grep -rnE '\b(sorry|native_decide|axiom|admit)\b' SweLaw/ SweLaw.lean; then
+            echo "Forbidden proof escape found!"
+            exit 1
+          fi
+
+      - name: Generate diff report and open PR
+        if: env.NEW_SHA != env.OLD_SHA
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/diff_faults.py \
+            /tmp/prev_results/faults.csv results/faults.csv \
+            /tmp/prev_results/summary.json results/summary.json > /tmp/pr_body.md
+
+          BRANCH="sync/sfs-${NEW_SHA}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No generated file changes after sync."
+            exit 0
+          fi
+          git commit -m "Sync SFS snapshot to lexifina/sweden-law@${NEW_SHA}"
+          git push -u origin "$BRANCH" --force
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "SFS Sync: lexifina/sweden-law@${NEW_SHA}" \
+            --body-file /tmp/pr_body.md || true
