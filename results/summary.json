@@ -27,7 +27,8 @@
  "modules": {
   "S": 67,
   "R": 220,
-  "F": 17
+  "F": 17,
+  "D": 12
  },
  "faults_by_context": {
   "live": 607,
@@ -40,5 +41,8 @@
   "inactive": 78,
   "actInactive": 529
  },
- "live_citing_acts": 337
+ "live_citing_acts": 337,
+ "definitions_proved": 2365,
+ "unique_defined_terms": 1848,
+ "multi_act_defined_terms": 258
 }

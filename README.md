@@ -39,6 +39,7 @@ These are kept strictly apart:
 | Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
 | References | `SweLaw/R` (generated) | 87,797 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
 | Faults | `SweLaw/F` (generated) | 1,683 references to law that is no longer in force, each proved from the structure |
+| Definitions | `SweLaw/D` (generated) | 2,365 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,848 unique terms (258 defined across multiple acts), each proved to sit on an in-force stycke |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
 Lean's standard ones.
@@ -51,6 +52,8 @@ Lean's standard ones.
 | [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 1,683 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, earlier law, treaty) |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of faults |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of faults |
+| [`results/definitions.csv`](results/definitions.csv) | 2,365 statutory definitions extracted by fixed rules, with quoted text, scope, and Lean module |
+| [`results/defined_terms.csv`](results/defined_terms.csv) | 1,848 unique defined terms ranked by how many distinct statutes define them (258 defined in 2+ acts) |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
 
@@ -63,6 +66,7 @@ You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`) and Python 3.10
 ```sh
 lake build                      # check the committed Lean files (about 6 minutes on 4 cores)
 tools/run_all.sh ../sweden-law  # regenerate everything from a clone of lexifina/sweden-law, then build
+python3 tools/impact.py 2010:800 9  # blast-radius check: what cites skollagen 9 kap.?
 ```
 
 GitHub Actions runs the same `lake build` on every push, and fails if `sorry`, `admit`, `native_decide` or a new

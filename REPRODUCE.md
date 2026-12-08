@@ -21,7 +21,9 @@ git status                                                    # nothing should h
 3. `tools/gen_lean.py` writes `SweLaw/S`, `SweLaw/R`, `SweLaw/F`, the fault lists and `results/summary.json`.
 4. `tools/classify.py` adds the `context` column (live, past period, temporary act, earlier law, treaty), and writes
    `results/faults_live.csv`, `results/by_cited_act.csv` and `results/by_citing_act.csv`.
-5. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
+5. `tools/sfs_defs.py` extracts statutory definitions into `SweLaw/D`, `SweLaw/Defs.lean`, `results/definitions.csv`
+   and `results/defined_terms.csv`.
+6. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
 
 Every step is deterministic: the same source commit gives the same files, so `git status` after a run shows no
 changes.

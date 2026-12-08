@@ -149,8 +149,9 @@ Applied to the 589 live faults, this means roughly 510 (CI 450–545) are refere
 - **Transitional rules are not read.** A repealing act often says that the old rules still apply to old cases. The
   context split catches the common wordings, not all of them. Skolförordningen's references to skollagen 9 kap.
   (förskoleklassen, repealed 1 July 2026 but applied until 30 June 2028) are an example that stays in the live list.
-- **No reading of meaning.** There is no layer of rules (obligations, permissions, definitions) and no search for
-  contradictions yet.
+- **No reading of meaning.** The definitions layer (`SweLaw/D`, 2,365 definitions across 1,848 unique terms, 258
+  defined in multiple statutes) captures where terms are defined, but there is no formal encoding of obligations,
+  permissions, or logical contradictions yet.
 
 ## Credit
 
@@ -163,5 +164,5 @@ Riksdagen open data (Källa: Sveriges riksdag). This port is independent, and Le
 
 1. Check the 138 candidates against the official text, and promote the confirmed ones.
 2. Read transitional provisions, so that a reference kept alive for old cases is not counted as live.
-3. Add a definitions layer: "Med X avses i denna lag ..." can be read by fixed rules.
+3. Audit the 258 multi-statute defined terms (`results/defined_terms.csv`) for conflicting definitions across acts.
 4. Offer the port to Lexifina's global-law effort.
