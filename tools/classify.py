@@ -11,6 +11,9 @@ Adds a column `context` to results/faults.csv / .jsonl:
                 made under ("med stöd av ...")
   temporary     the citing act is transitional or temporary by its title (ikraftträdande, införande, försöksverksamhet,
                 provisoriska, tillfälliga, övergångs-)
+  redirected    the cited act was replaced, and a general redirect rule makes references to it read as references to
+                its successor (results/redirects.csv, from tools/redirects.py), e.g. sekretesslagen (1980:100) by
+                offentlighets- och sekretesslagen (2009:400), övergångsbestämmelser punkt 2
   live          none of these: the reference reads as part of law in force today
 Writes results/faults_live.csv and adds the split to results/summary.json.
 """
@@ -46,6 +49,11 @@ def main():
     for l in open(f"{ROOT}/build/structure.jsonl", encoding="utf-8"):
         a = json.loads(l); S[a["sfs"]] = a
     rows = [json.loads(l) for l in open(f"{ROOT}/results/faults.jsonl", encoding="utf-8")]
+    redirect = {}
+    rp = f"{ROOT}/results/redirects.csv"
+    if os.path.exists(rp):
+        for x in csv.DictReader(open(rp, encoding="utf-8")):
+            redirect.setdefault(x["old_act"], x["rule_act"])
     for r in rows:
         a = S[r["src_act"]]
         x = next((x for x in a["arts"] if x["id"] == r["src_par"]), None)
@@ -64,8 +72,11 @@ def main():
             r["context"] = "earlier_law"
         elif TEMP.search(a["title"]):
             r["context"] = "temporary"
+        elif r["result"] == "actInactive" and r["dst_act"] in redirect:
+            r["context"] = "redirected"
         else:
             r["context"] = "live"
+        r["redirect_rule"] = redirect.get(r["dst_act"], "") if r["result"] == "actInactive" else ""
     cols = list(rows[0].keys())
     for name, sel in (("faults", rows), ("faults_live", [r for r in rows if r["context"] == "live"])):
         with open(f"{ROOT}/results/{name}.csv", "w", newline="", encoding="utf-8") as fh:

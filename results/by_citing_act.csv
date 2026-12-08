@@ -1,14 +1,12 @@
 sfs,title,faults_live,faults_all
-1988:972,Förordning (1988:972) med instruktion för länsstyrelsen i Norrbottens län,16,16
+1988:972,Förordning (1988:972) med instruktion för länsstyrelsen i Norrbottens län,13,16
 1992:1333,Förordning (1992:1333) om arbetslivsutveckling,13,13
 2003:398,Förordning (2003:398) om finansiering av Post- och telestyrelsens verksamhet,13,13
-1898:64 s.10,Lag (1898:64 s.10) om boskillnad,9,9
 1993:78,Förordning (1993:78) om gruppundantag enligt 17 § konkurrenslagen (1993:20) för know-howlicensavtal,8,8
 1995:268,Förordning (1995:268) om samordning av statlig tjänstepension med vissa pensioner till riksdagens ledamöter och ledamöter av Europaparlamentet,8,8
 1990:23,Förordning (1990:23) om tillämpning av prisregleringslagen (1989:978),6,6
 1993:74,Förordning (1993:74) om gruppundantag enligt 17 § konkurrenslagen (1993:20) för försäljnings- och serviceavtal för motorfordon,6,6
-1994:936,Förordning (1994:936) om ungdomspraktikanter,6,6
-1996:761,Lag (1996:761) om inkomstskatteregler m.m. med anledning av ändrade bestämmelser om aktiekapitalets storlek,6,6
+1994:936,Förordning (1994:936) om ungdomspraktikanter,5,6
 1976:997,Lag (1976:997) om vattenförbund,5,5
 1987:1336,/r1/ Lag (1987:1336) om brevröstning i Förbundsrepubliken Tyskland;,5,5
 1991:189,/r1/ Lag (1991:189) om brevröstning i Förbundsrepubliken Tyskland och Schweiz;,5,5
@@ -23,30 +21,29 @@ sfs,title,faults_live,faults_all
 2026:162,Förordning (2026:162) om utlämnande av uppgifter från Skatteverkets beskattningsverksamhet,5,5
 2012:39,Förordning (2012:39) om offentlig medfinansiering av projekt för utbyggnad av it-infrastruktur,4,6
 2010:362,Lag (2010:362) om polisens allmänna spaningsregister,4,5
-1987:23,"Förordning (1987:23) om allmänt prisstopp, m. m.",4,4
 1992:1331,Lag (1992:1331) om arbetslivsutveckling,4,4
 1993:73,Förordning (1993:73) om gruppundantag enligt 17 § konkurrenslagen (1993:20) för exklusiva inköpsavtal,4,4
 1993:79,Förordning (1993:79) om gruppundantag enligt 17 § konkurrenslagen (1993:20) för franchiseavtal,4,4
-1994:1193,Förordning (1994:1193) om tillämpningen av lagen (1994:308) om bostadstillägg till pensionärer,4,4
-1994:1521,Förordning (1994:1521) om biverkningsregister angående läkemedel,4,4
-1995:1120,Förordning (1995:1120) om fortsatt praktik,4,4
 1995:409,Lag (1995:409) om arbetslivsutveckling,4,4
 1996:869,Lag (1996:869) om arbetslivsutveckling,4,4
-1997:143,Förordning (1997:143) om biverkningsregister angående läkemedel,4,4
 1998:345,Förordning (1998:345) om aktivare användning av arbetslöshetsersättningen,4,4
 1999:1155,Förordning (1999:1155) om Polisens utlandsstyrka,4,4
-1999:18,Förordning (1999:18) om tillämpningen av lagen (1994:308) om bostadstillägg till pensionärer,4,4
 2000:450,Förordning (2000:450) med instruktion för Åsbackaskolans resurscenter,4,4
 2000:451,Förordning (2000:451) med instruktion för Tomtebodaskolans resurscenter,4,4
 2002:287,Förordning (2002:287) om behandling av personuppgifter i Kungl. bibliotekets digitala kulturarvsprojekt,4,4
 2008:854,Lag (2008:854) om åtgärder för att utreda vissa samhällsfarliga brott,4,4
 2009:211,Fordonsförordning (2009:211),4,4
+1996:761,Lag (1996:761) om inkomstskatteregler m.m. med anledning av ändrade bestämmelser om aktiekapitalets storlek,3,6
 1983:1021,Förordning (1983:1021) om tilläggslån för ombyggnad av bostadshus m.m.,3,4
 1993:1503,Lag (1993:1503) om generellt anställningsstöd,3,4
+1994:1193,Förordning (1994:1193) om tillämpningen av lagen (1994:308) om bostadstillägg till pensionärer,3,4
+1994:1521,Förordning (1994:1521) om biverkningsregister angående läkemedel,3,4
+1995:1120,Förordning (1995:1120) om fortsatt praktik,3,4
+1997:143,Förordning (1997:143) om biverkningsregister angående läkemedel,3,4
+1999:18,Förordning (1999:18) om tillämpningen av lagen (1994:308) om bostadstillägg till pensionärer,3,4
 2021:126,Förordning (2021:126) om ordinarie omställningsstöd,3,4
 1919:426,Lag (1919:426) om flottning i allmän flottled,3,3
 1973:720,CECA-kungörelse (1973:720),3,3
-1975:1157,Förordning (1975:1157) om ersättning för vissa läkarutlåtanden m.m.,3,3
 1985:96,Förordning (1985:96) om särskilda bestämmelser i fråga om vissa arbetsmarknadspolitiska åtgärder i Uddevallaregionen,3,3
 1986:276,Förordning (1986:276) om statsbidrag till studiecirklar i data för kortutbildade,3,3
 1988:149,Förordning (1988:149) om tillsättning av tjänster m.m. vid kustbevakningen,3,3
@@ -61,6 +58,7 @@ sfs,title,faults_live,faults_all
 2022:79,Förordning (2022:79) om vissa sjukpenningförmåner med anledning av sjukdomen covid-19,3,3
 2023:677,Lag (2023:677) om frysning av tillgångar,3,3
 2021:194,Förordning (2021:194) om omställningsstöd till vissa särskilt drabbade företag,2,5
+1987:23,"Förordning (1987:23) om allmänt prisstopp, m. m.",2,4
 2005:1256,Förordning (2005:1256) om stöd för konvertering från oljeuppvärmningssystem i bostadshus,2,4
 2000:1380,Lag (2000:1380) om skattereduktion för utgifter för vissa anslutningar för tele- och datakommunikation,2,3
 2022:1274,Förordning (2022:1274) om producentansvar för förpackningar,2,3
@@ -68,14 +66,11 @@ sfs,title,faults_live,faults_all
 1959:264,Valutaförordning (1959:264),2,2
 1962:661,Förordning (1962:661) om samordning av reservpension med tilläggspension enligt socialförsäkringsbalken,2,2
 1970:264,Kungörelse (1970:264) om ersättning av statsmedel vid vissa atomolyckor,2,2
-1973:638,Tandvårdstaxa (1973:638),2,2
 1982:188,Lag (1982:188) om preskription av skattefordringar m.m.,2,2
 1984:487,Förordning (1984:487) om hyresstopp,2,2
 1984:831,Mönstringsförordning (1984:831),2,2
 1987:1333,/r1/ Förordning (1987:1333) om tillsättning av tjänster m. m. vid plan- och bostadsverket;,2,2
-1989:60,Förordning (1989:60) om tillsättning av tjänster vid statens energiverk,2,2
 1990:248,Förordning (1990:248) om tullfrihet enligt 12 § lagen (1987:1069) om tullfrihet m. m.,2,2
-1993:1058,Förordning (1993:1058) om sjukvårds- register hos Socialstyrelsen för forskning och statistik,2,2
 1993:1229,Indrivningsförordning (1993:1229),2,2
 1993:80,Förordning (1993:80) om gruppundantag enligt 17 § konkurrenslagen (1993:20) för kedjor i detaljhandeln,2,2
 1994:1547,Lag (1994:1547) om tullfrihet m.m.,2,2
@@ -104,11 +99,15 @@ sfs,title,faults_live,faults_all
 2017:193,Förordning (2017:193) om statlig ersättning för asylsökande m.fl.,2,2
 2017:807,Lag (2017:807) om ansvarsfrihet vid vissa vapenbrott,2,2
 1981:340,Förordning (1981:340) om avgift för administration av statliga bostadslån m.m.,1,24
+1898:64 s.10,Lag (1898:64 s.10) om boskillnad,1,9
 2019:168,Lag (2019:168) om sociala trygghetsförmåner efter det att Förenade kungariket har lämnat Europeiska unionen,1,6
 2000:308,Förordning (2000:308) om fastighetsregister,1,4
 2023:233,Förordning (2023:233) om elstöd till företag,1,4
 2021:816,Förordning (2021:816) om statligt stöd för vissa planerade evenemang som inte kunnat genomföras med anledning av begränsningar som beslutats för att förhindra spridning av sjukdomen covid-19,1,3
+1973:638,Tandvårdstaxa (1973:638),1,2
 1988:932,Förordning (1988:932) om statsbidrag till handikappanpassning av viss kollektivtrafik;,1,2
+1989:60,Förordning (1989:60) om tillsättning av tjänster vid statens energiverk,1,2
+1993:1058,Förordning (1993:1058) om sjukvårds- register hos Socialstyrelsen för forskning och statistik,1,2
 1993:1270,Förordning (1993:1270) om förande av samfällighetsföreningsregister,1,2
 1998:812,Lag (1998:812) med särskilda bestämmelser om vattenverksamhet,1,2
 2009:400,Offentlighets- och sekretesslag (2009:400),1,2
@@ -140,7 +139,6 @@ sfs,title,faults_live,faults_all
 1977:937,Förordning (1977:937) om allmänna förvaltningsdomstolars behörighet m.m.,1,1
 1977:945,"Förordning (1977:945) om trädgårdsväxters sundhet, sortäkthet och kvalitet",1,1
 1978:250,Förordning (1978:250) om statligt stöd till jordbrukets rationalisering,1,1
-1978:268,Ransoneringslag (1978:268),1,1
 1978:963,Förordning (1978:963) om ändring av livräntor enligt äldre statliga tjänstepensionsbestämmelser,1,1
 1979:38,Förordning (1979:38) om läkarintyg för sjöfolk,1,1
 1979:550,Tillkännagivande (1979:550) rörande internationella oljeskadefonden,1,1
@@ -150,7 +148,6 @@ sfs,title,faults_live,faults_all
 1980:1132,"Förordning (1980:1132) om kupongskatt för person med hemvist i Nya Zeeland, m.m.",1,1
 1980:307,Lag (1980:307) om skyldighet för utländska kärande att ställa säkerhet för rättegångskostnader,1,1
 1980:613,Tillkännagivande (1980:613) rörande internationella oljeskadefonden,1,1
-1980:616,Förordning (1980:616) med instruktion för arbetsmiljöattaché,1,1
 1980:770,Förordning (1980:770) om beräkning av kapitalbelopp m.m. inom sjömanspensioneringen,1,1
 1980:789,Förordning (1980:789) om åtgärder mot förorening från fartyg,1,1
 1980:863,Förordning (1980:863) om kupongskatt för person med hemvist i Tjeckoslovakien m.m.,1,1
@@ -158,13 +155,11 @@ sfs,title,faults_live,faults_all
 1981:1007,"Förordning (1981:1007) om kupongskatt för person med hemvist i Australien, m.m.",1,1
 1981:648,Krigsveterinärförordning (1981:648),1,1
 1981:665,Förordning (1981:665) om exportkreditfinansiering med statligt stöd,1,1
-1981:774,Utsökningsbalk (1981:774),1,1
 1982:551,Förordning (1982:551) om särskilda skyddsåtgärder för vissa kraftanläggningar m.m.,1,1
 1982:69,Tillkännagivande (1982:69) rörande internationella oljeskadefonden,1,1
 1982:71,"Förordning (1982:71) om kupongskatt för person med hemvist i Jugoslavien, m.m.",1,1
 1983:190,Förordning (1983:190) om pensionsgrundande konstnärsbidrag m.m.,1,1
 1984:765,Förordning (1984:765) om uppläggande av ett nytt företagsinteckningsregister,1,1
-1985:255,Förordning (1985:255) om undantag från skyldigheten att ledigkungöra vissa tjänster vid arbetsmarknadsverket,1,1
 1985:315,Förordning (1985:315) om frihandel i varuutbytet med Grönland,1,1
 1985:335,Förordning (1985:335) om tillgodoräknande av tid för föräldraledighet vid tillsättningen av statligt reglerade tjänster,1,1
 1986:1020,Lag (1986:1020) om tullfrihet under viss tid för oraffinerade vegetabiliska fetter och feta oljor,1,1
@@ -176,7 +171,6 @@ sfs,title,faults_live,faults_all
 1987:283,Förordning (1987:283) om överförande av vissa uppgifter från Sveriges Riksbank till centrala studiestödsnämnden,1,1
 1987:387,Lag (1987:387) om tillämpning av valutalagen (1939:350);,1,1
 1987:430,Förordning (1987:430) om tillsättande av vissa tjänster vid patentbesvärsrätten,1,1
-1987:497,Förordning (1987:497) om förlängning av förordnanden för ledamöter i högskolestyrelser,1,1
 1987:535,Förordning (1987:535) om statsbidrag till en särskild studiekampanj för invandrare,1,1
 1987:672,Konkurslag (1987:672),1,1
 1988:1205,/r1/ Lag (1988:1205); med bemyndigande för regeringen att meddela föreskrifter om tull för äpplen och päron;,1,1
@@ -185,7 +179,6 @@ sfs,title,faults_live,faults_all
 1988:351,/r1/ Lag (1988:351) om tillämpning av valutalagen (1939:350);,1,1
 1988:377,Förordning (1988:377) om statliga myndigheters skyldighet att leverera skrifter till Kungl. biblioteket och Riksdagsbiblioteket,1,1
 1988:934,Förordning (1988:934) om statsbidrag till vissa trafiksignalanläggningar,1,1
-1989:263,Förordning (1989:263) om särskild hastighetsbegränsning,1,1
 1989:442,/r1/ Lag (1989:442) om tillämpning av valutalagen (1939:350);,1,1
 1989:485,/r1/ Förordning (1989:485) med bemyndigande för riksförsäkringsverket att fastställa procentsatser för arbetsmiljöavgift för sjömän;,1,1
 1989:824,Förordning (1989:824) om statligt stöd till fartygsfinansiering,1,1
@@ -198,7 +191,6 @@ sfs,title,faults_live,faults_all
 1991:980,Lag (1991:980) om handel med finansiella instrument,1,1
 1992:1017,Tillkännagivande (1992:1017) av ändring i avtalet mellan Sverige och Europeiska ekonomiska gemenskapen,1,1
 1992:1602,Lag (1992:1602) om valuta- och kreditreglering,1,1
-1992:285,Mineralförordning (1992:285),1,1
 1992:360,Förordning (1992:360) om avgifter för vissa ärenden enligt lagen (1939:608) om enskilda vägar,1,1
 1992:48,Tillkännagivande (1992:48) av ändring i avtalet mellan Sverige och Europeiska ekonomiska gemenskapen,1,1
 1992:854,Förordning (1992:854) om stöd för att främja användningen av biobränsle,1,1
@@ -210,7 +202,6 @@ sfs,title,faults_live,faults_all
 1994:796,Förordning (1994:796) om information och samråd om priser på råolja och oljeprodukter,1,1
 1995:1189,Pantbanksförordning (1995:1189),1,1
 1995:1536,Lag (1995:1536) om provverksamhet avseende hushålls- och bostadsuppgifter,1,1
-1995:157,Förordning (1995:157) om tidsbegränsning av uppdrag som ledamot och suppleant i styrelse för en allmän försäkringskassa,1,1
 1995:1644,Förordning (1995:1644) om generellt statsbidrag till kommuner och regioner,1,1
 1995:239,Förordning (1995:239) om förmåner till totalförsvarspliktiga,1,1
 1995:559,Förordning (1995:559) om stipendium efter genomfört basår inom kommunal vuxenutbildning,1,1
@@ -267,9 +258,7 @@ sfs,title,faults_live,faults_all
 2007:789,Förordning (2007:789) om Skatteverkets hantering av vissa borgenärsuppgifter,1,1
 2007:845,Artskyddsförordning (2007:845),1,1
 2007:978,Lag (2007:978) om hemlig rumsavlyssning,1,1
-2008:1080,Förordning (2008:1080) om inteckningsbrevsregister,1,1
 2008:348,Förordning (2008:348) om urbant utvecklingsarbete,1,1
-2009:1165,Barlastvattenlag (2009:1165),1,1
 2009:1251,Förordning (2009:1251) om betygsrätt för viss utbildning inom fordonsindustrin,1,1
 2009:1462,Förordning (2009:1462) om vissa frågor inom premiepensionssystemet,1,1
 2009:1577,Förordning (2009:1577) om statligt stöd till energikartläggning,1,1
@@ -399,6 +388,7 @@ sfs,title,faults_live,faults_all
 2003:247,Förordning (2003:247) om behandling av personuppgifter i Statistiska centralbyråns undersökning om förtroendevalda i kommuner och landsting 2003,0,4
 1973:563,Kungörelse (1973:563) om tillämpning av protokoll mellan Sverige och Sovjetunionen angående ömsesidig skattebefrielse för sjöfartsföretag,0,3
 1974:204,Lag (1974:204) om ikraftträdande av vissa lagar på kriminalvårdens område,0,3
+1975:1157,Förordning (1975:1157) om ersättning för vissa läkarutlåtanden m.m.,0,3
 1981:775,Lag (1981:775) om införande av utsökningsbalken,0,3
 1985:745,Förordning (1985:745) om försök med kommunal beslutanderätt i fråga om lokala trafikföreskrifter i vissa fall,0,3
 1985:788,Förordning (1985:788) om försöksverksamhet inom arbetsmarknadspolitikens område i vissa kommuner och landstingskommuner,0,3
@@ -503,8 +493,11 @@ sfs,title,faults_live,faults_all
 1973:1016,Kungörelse (1973:1016) om införande av ny tullagstiftning,0,1
 1975:55,Lag (1975:55) om folk- och bostadsräkning år 1975,0,1
 1976:948,Försäkringsinspektionens Kungörelse (1976:948) om ändring av skadeståndslivräntor,0,1
+1978:268,Ransoneringslag (1978:268),0,1
+1980:616,Förordning (1980:616) med instruktion för arbetsmiljöattaché,0,1
 1981:129,Förordning (1981:129) om statsbidrag för redovisningsåret 1979/80 till avgifter till försäkring för tilläggspension för särskollärare m.fl.,0,1
 1981:1370,Förordning (1981:1370) om skyldighet för socialnämnderna att lämna statistiska uppgifter,0,1
+1981:774,Utsökningsbalk (1981:774),0,1
 1981:991,Förordning (1981:991) om statsbidrag för redovisningsåret 1980/81 till avgifter till försäkring för tilläggspension för särskollärare m.fl.,0,1
 1981:994,Förordning (1981:994) med tabeller för uträkning av arvsskatt och gåvoskatt,0,1
 1982:1004,"Lag (1982:1004) om skyldighet för näringsidkare, arbetsmarknadsorganisationer m.fl. att delta i totalförsvarsplaneringen",0,1
@@ -518,6 +511,7 @@ sfs,title,faults_live,faults_all
 1985:1005,Lag (1985:1005) om procentsatser för uttag av avgift för åren 1986 och 1987 till försäkringen för tilläggspension,0,1
 1985:1071,Förordning (1985:1071) om ränta för år 1986 på vissa statslån till bostadsbyggande m.m.,0,1
 1985:123,Förordning (1985:123) om försöksverksamhet i fråga om praktik för elever i gymnasieskolan,0,1
+1985:255,Förordning (1985:255) om undantag från skyldigheten att ledigkungöra vissa tjänster vid arbetsmarknadsverket,0,1
 1985:827,Förordning (1985:827) om belopp för år 1984 enligt 4 § förordning en (1983:944) om statsbidrag till social hemhjälp,0,1
 1985:885,Förordning (1985:885) om försöksverksamhet vid tillsättning av vissa tjänster inom folktandvården,0,1
 1985:972,Förordning (1985:972) om statsbidrag för budgetåret 1985/86 till anordnande av daghem och fritidshem,0,1
@@ -535,6 +529,7 @@ sfs,title,faults_live,faults_all
 1987:1323,/r1/ Förordning (1987:1323) om behörighet att avgöra vissa ärenden enligt lagen (1976:380) om arbetsskadeförsäkring;,0,1
 1987:273,Förordning (1987:273) om belopp för år 1986 enligt 4 § förordningen (1983:944) om statsbidrag till social hemhjälp,0,1
 1987:442,Lag (1987:442) om försöksverksamhet med kommunal tillståndsprövning för vissa hem för vård eller boende enligt socialtjänstlagen (1980:620),0,1
+1987:497,Förordning (1987:497) om förlängning av förordnanden för ledamöter i högskolestyrelser,0,1
 1987:56,Förordning (1987:56) om medelvärde för år 1986 enligt förordningen (1983:943) om statsbidrag till kommunal barnomsorg,0,1
 1987:705,Förordning (1987:705) om utbetalning av vissa statliga personalpensionsförmåner för tiden juli--december 1987,0,1
 1987:770,Förordning (1987:770) om allmän kyrkoavgift för år 1988,0,1
@@ -552,6 +547,7 @@ sfs,title,faults_live,faults_all
 1989:103,Förordning (1989:103) om medelvärde för redovisningsperioden den 1 juli--31 december 1988 enligt förordningen (1986:566) om statsbidrag till lönekostnader för vissa förskolekonsulenter och talpedagoger,0,1
 1989:1042,/r1/ Förordning (1989:1042) om basbelopp för år 1990;,0,1
 1989:1070,/r1/ Förordning (1989:1070) om ränta på studielån för år 1990;,0,1
+1989:263,Förordning (1989:263) om särskild hastighetsbegränsning,0,1
 1989:53,Förordning (1989:53) om medelvärde för år 1988 enligt förordningen (1983:944) om statsbidrag till kommunerna för stöd och hjälp i boendet,0,1
 1989:634,Lag (1989:634) om procentsats för uttag av avgift för åren 1990-1994 till försäkringen för tilläggspension,0,1
 1990:1080,Förordning (1990:1080) om tillfälliga bilförbud,0,1
@@ -574,6 +570,7 @@ sfs,title,faults_live,faults_all
 1992:1016,Tillkännagivande (1992:1016) av ändring i EFTA-konventionen,0,1
 1992:1089,Förordning (1992:1089) om basbelopp för år 1993,0,1
 1992:1172,/r1/ Förordning (1992:1172) om ränta på studielån för år 1993;,0,1
+1992:285,Mineralförordning (1992:285),0,1
 1992:47,Tillkännagivande (1992:47) av ändring i EFTA-konventionen,0,1
 1992:589,"Förordning (1992:589) om ikraftträdande av lagen (1992:138) om tillämpning av avtal mellan Sverige, Norge och EEG om civil luftfart m.m.",0,1
 1992:858,Lag (1992:858) om dubbelbeskattningsavtal mellan Sverige och Österrike,0,1
@@ -595,6 +592,7 @@ sfs,title,faults_live,faults_all
 1995:1250,Förordning (1995:1250) om ränta på studielån för år 1996,0,1
 1995:1292,Lag (1995:1292) om tillfälliga bestämmelser i fråga om tillstånd att sända lokalradio,0,1
 1995:1300,Förordning (1995:1300) om statliga myndigheters riskhantering,0,1
+1995:157,Förordning (1995:157) om tidsbegränsning av uppdrag som ledamot och suppleant i styrelse för en allmän försäkringskassa,0,1
 1995:1667,Lag (1995:1667) om skatt på naturgrus,0,1
 1995:342,Förordning (1995:342) om beredskapslagring av olja m.m. under lagringsåret 1995/96,0,1
 1995:411,Lag (1995:411) om tillfällig avvikelse från lagen (1981:691) om socialavgifter,0,1
@@ -716,6 +714,7 @@ sfs,title,faults_live,faults_all
 2007:24,Förordning (2007:24) om tillfälligt undantag från bestämmelserna om trafiktillstånd m.m. i yrkestrafiklagen (1998:490),0,1
 2007:699,Förordning (2007:699) om prisbasbelopp och förhöjt prisbasbelopp för år 2008,0,1
 2007:833,Förordning (2007:833) med instruktion för Statens tjänstepensions- och grupplivnämnd,0,1
+2008:1080,Förordning (2008:1080) om inteckningsbrevsregister,0,1
 2008:1281,Förordning (2008:1281) om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för år 2009,0,1
 2008:1314,Förordning (2008:1314) om ränta på återbetalning för år 2009 enligt lagen (1996:1030) om underhållsstöd,0,1
 2008:133,Förordning (2008:133) om beredskapslagring av oljeprodukter under lagringsåret 2008/09,0,1
@@ -724,6 +723,7 @@ sfs,title,faults_live,faults_all
 2008:905,Förordning (2008:905) om inkomstbasbelopp för år 2009,0,1
 2008:906,Förordning (2008:906) om balanstal för år 2009,0,1
 2008:921,Förordning (2008:921) om fastställande av minimipunktskatt på cigaretter för år 2009,0,1
+2009:1165,Barlastvattenlag (2009:1165),0,1
 2009:1248,Förordning (2009:1248) om balanstal för år 2010,0,1
 2009:1249,Förordning (2009:1249) om balansindex för år 2010,0,1
 2009:1483,Förordning (2009:1483) om ränta på återbetalning för år 2010 enligt lagen (1996:1030) om underhållsstöd,0,1

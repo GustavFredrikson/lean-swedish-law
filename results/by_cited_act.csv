@@ -5,7 +5,6 @@ sfs,title,faults_live,faults_all
 1986:223,Förvaltningslag (1986:223),14,17
 2010:800,Skollag (2010:800),12,13
 1997:483,Skattebetalningslag (1997:483),11,26
-1962:381,Lag (1962:381) om allmän försäkring,10,59
 1973:370,Lag (1973:370) om arbetslöshetsförsäkring,10,14
 1973:371,Lag (1973:371) om kontant arbetsmarknadsstöd,10,13
 1972:620,Vallag (1972:620),10,10
@@ -21,14 +20,11 @@ sfs,title,faults_live,faults_all
 1939:608,Lag (1939:608) om enskilda vägar,5,8
 1994:200,Mervärdesskattelag (1994:200),5,8
 2022:1274,Förordning (2022:1274) om producentansvar för förpackningar,5,6
-1920:405,Giftermålsbalk (1920:405),5,5
 1939:350,Valutalag (1939:350),5,5
-1980:100,Sekretesslag (1980:100),5,5
 1990:1361,Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar,4,24
 2001:453,Socialtjänstlag (2001:453),4,12
 1981:518,Förordning (1981:518) om statsbidrag till studiecirklar m.m.,4,11
 1987:1068,Tulltaxelag (1987:1068),4,6
-1976:600,Lag (1976:600) om offentlig anställning,4,5
 1987:406,Förordning (1987:406) om arbetsmarknadsutbildning,4,5
 1973:1199,Lag (1973:1199) om ersättning från den internationella oljeskadefonden,4,4
 1988:1597,Lag (1988:1597) om finansiering av hanteringen av visst radioaktivt avfall m.m.,4,4
@@ -42,7 +38,6 @@ sfs,title,faults_live,faults_all
 2007:481,Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder,3,8
 1987:1185,Frihandelsförordning (1987:1185),3,6
 1999:1229,Inkomstskattelag (1999:1229),3,6
-1921:225,Konkurslag (1921:225),3,3
 1959:420,Förordning (1959:420) med tilläggsbestämmelser till statens allmänna tjänstepensionsreglemente,3,3
 1966:374,Lag (1966:374) om Sveriges sjöterritorium,3,3
 1972:762,CECA-lag (1972:762),3,3
@@ -74,8 +69,6 @@ sfs,title,faults_live,faults_all
 1736:0123 2,Handelsbalk (1736:0123 2),2,2
 1932:131,Checklag (1932:131),2,2
 1953:666,Kungl. Maj:ts Utlandsresereglemente (1953:666),2,2
-1956:617,Allmän ordningsstadga (1956:617),2,2
-1956:618,Lag (1956:618) om allmänna sammankomster,2,2
 1968:45,Atomansvarighetslag (1968:45),2,2
 1978:487,Lag (1978:487) om pliktexemplar av skrifter och ljud- och bildupptagningar,2,2
 1980:400,"Förordning (1980:400) om ersättning vid vissa viltskador, m.m.",2,2
@@ -106,8 +99,6 @@ sfs,title,faults_live,faults_all
 1953:272,Uppbördslag (1953:272),1,7
 2017:1200,Lag (2017:1200) om skatt på flygresor,1,6
 1982:763,Hälso- och sjukvårdslag (1982:763),1,5
-1972:603,Vägtrafikkungörelse (1972:603),1,4
-1977:263,Högskoleförordning (1977:263);,1,4
 2020:893,Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020,1,4
 1956:236,Allmän prisregleringslag (1956:236),1,3
 1967:868,Förköpslag (1967:868),1,3
@@ -152,7 +143,6 @@ sfs,title,faults_live,faults_all
 1972:727,Expropriationskungörelse (1972:727),1,1
 1973:1176,Vapenlag (1973:1176),1,1
 1974:270,Kungörelse (1974:270) om kontroll vid införsel av livsmedel,1,1
-1974:342,Gruvlag (1974:342),1,1
 1974:397,Kungl. Maj:ts Kungörelse (1974:397) om överförande av vissa uppgifter från postbanken till Sveriges Riksbank,1,1
 1976:528,Förordning (1976:528) om bidrag till konstnärer,1,1
 1977:1194,Frihandelsförordning (1977:1194),1,1
@@ -184,7 +174,6 @@ sfs,title,faults_live,faults_all
 1990:113,Förordning (1990:113) om exportkreditgaranti,1,1
 1990:24,Förordning (1990:24) om allmänt pris- och hyresstopp,1,1
 1990:409,Lag (1990:409) om skydd för företagshemligheter,1,1
-1990:663,Lag (1990:663) om ersättningsfonder,1,1
 1990:676,Lag (1990:676) om skatt på ränta på skogskontomedel m.m.,1,1
 1990:912,Lag (1990:912) om nedsättning av socialavgifter,1,1
 1990:927,Förordning (1990:927) om statlig ersättning för flyktingmottagande m.m.,1,1
@@ -196,8 +185,6 @@ sfs,title,faults_live,faults_all
 1992:1684,Lag (1992:1684) om EG-gödselmedel,1,1
 1992:247,Förordning (1992:247) med instruktion för utrikesrepresentationen,1,1
 1993:1435,Förordning (1993:1435) om vissa skyldigheter för myndigheter vid tillämpning av EES-avtalet,1,1
-1993:1538,Lag (1993:1538) om periodiseringsfonder,1,1
-1993:1539,Lag (1993:1539) om avdrag för underskott av näringsverksamhet,1,1
 1993:1540,Lag (1993:1540) om återföring av skatteutjämningsreserv,1,1
 1993:16,Lag (1993:16) om försäkring mot vissa semesterlönekostnader,1,1
 1993:1648,Förordning (1993:1648) om frihandel i varuutbytet enligt avtalet om Europeiska ekonomiska samarbetsområdet (EES-avtalet),1,1
@@ -213,7 +200,6 @@ sfs,title,faults_live,faults_all
 1996:380,Förordning (1996:380) med kammarrättsinstruktion,1,1
 1996:764,Lag (1996:764) om företagsrekonstruktion,1,1
 1997:1320,Lag (1997:1320) om kärnkraftens avveckling,1,1
-1998:703,Lag (1998:703) om handikappersättning och vårdbidrag,1,1
 1998:944,"Förordning (1998:944) om förbud m.m. i vissa fall i samband med hantering, införsel och utförsel av kemiska produkter",1,1
 1999:1134,Förordning (1999:1134) om belastningsregister,1,1
 1999:1148,Förordning (1999:1148) om EG:s förordningar om jordbruksprodukter,1,1
@@ -263,6 +249,7 @@ sfs,title,faults_live,faults_all
 2020:750,Förordning (2020:750) om statligt stöd till vissa miljöfordon,1,1
 2020:968,Lag (2020:968) med kompletterande bestämmelser till EU:s förordning om ömsesidigt erkännande av beslut om frysning och beslut om förverkande,1,1
 2022:1681,Lag (2022:1681) om plattformsoperatörers inhämtande av vissa uppgifter på skatteområdet,1,1
+1962:381,Lag (1962:381) om allmän försäkring,0,59
 1928:370,Kommunalskattelag (1928:370),0,56
 1947:576,Lag (1947:576) om statlig inkomstskatt,0,52
 1998:674,Lag (1998:674) om inkomstgrundad ålderspension,0,38
@@ -284,14 +271,19 @@ sfs,title,faults_live,faults_all
 1986:82,Förordning (1986:82) om ränta och amortering m.m. i fråga om vissa statliga tilläggslån till kulturhistoriskt värdefull bebyggelse,0,7
 1988:786,Lag (1988:786) om bostadsbidrag;,0,7
 2010:110,Socialförsäkringsbalk (2010:110),0,6
+1920:405,Giftermålsbalk (1920:405),0,5
 1976:380,Lag (1976:380) om arbetsskadeförsäkring,0,5
+1976:600,Lag (1976:600) om offentlig anställning,0,5
+1980:100,Sekretesslag (1980:100),0,5
 1985:894,Kommunalförbundslag (1985:894),0,5
 1990:916,Förordning (1990:916) om vissa lån till forskningsinriktat experimentbyggande,0,5
 1992:300,Kyrkolag (1992:300),0,5
 1966:209,Virkesmätningslag (1966:209),0,4
 1967:721,Förordning (1967:721) om förfarandet rörande eftergift av arvsskatt eller gåvoskatt vid dubbelbeskattning,0,4
 1972:599,Bilregisterkungörelse (1972:599),0,4
+1972:603,Vägtrafikkungörelse (1972:603),0,4
 1977:179,Kommunallag (1977:179),0,4
+1977:263,Högskoleförordning (1977:263);,0,4
 1979:408,Lag (1979:408) om vissa lokala organ i kommunerna,0,4
 1979:569,Förordning (1979:569) med hovrättsinstruktion,0,4
 1982:1011,Lotterilag (1982:1011),0,4
@@ -299,6 +291,7 @@ sfs,title,faults_live,faults_all
 1985:288,Vuxenutbildningsförordning (1985:288),0,4
 1993:737,Lag (1993:737) om bostadsbidrag,0,4
 1994:1194,Grundskoleförordning (1994:1194),0,4
+1921:225,Konkurslag (1921:225),0,3
 1941:416,Lag (1941:416) om arvsskatt och gåvoskatt,0,3
 1964:822,Naturvårdslag (1964:822),0,3
 1973:219,Kungörelse (1973:219) om fastställande av procenttal för ändring av skadeståndslivräntor,0,3
@@ -320,6 +313,8 @@ sfs,title,faults_live,faults_all
 1997:734,Lag (1997:734) om ansvar för viss kollektiv persontrafik,0,3
 1998:490,Yrkestrafiklag (1998:490),0,3
 1998:675,Lag (1998:675) om införande av lagen (1998:674) om inkomstgrundad ålderspension,0,3
+1956:617,Allmän ordningsstadga (1956:617),0,2
+1956:618,Lag (1956:618) om allmänna sammankomster,0,2
 1966:115,Förordning (1966:115) om statsbidrag till driftkostnader för viss kommunal utbildning,0,2
 1969:205,Lag (1969:205) om pensionstillskott,0,2
 1970:428,Delgivningslag (1970:428),0,2
@@ -386,6 +381,7 @@ sfs,title,faults_live,faults_all
 1973:670,Tullag (1973:670),0,1
 1973:776,Vägtrafikskatteförordning (1973:776),0,1
 1974:203,Lag (1974:203) om kriminalvård i anstalt,0,1
+1974:342,Gruvlag (1974:342),0,1
 1974:8,Lag (1974:8) om rättegången i tvistemål om mindre värden,0,1
 1975:1427,"Förordning (1975:1427) om tillämpning av avtal mellan Sverige och Brasilien för undvikande av dubbelbeskattning beträffande inkomstskatter, m.m.",0,1
 1976:1008,Värnpliktsförmånsförordning (1976:1008),0,1
@@ -451,6 +447,7 @@ sfs,title,faults_live,faults_all
 1989:828,Lag (1989:828) om införande av aktiekontolagen (1989:827),0,1
 1989:829,Lag (1989:829) om Värdepapperscentralen VPC Aktiebolag,0,1
 1990:1114,Lag (1990:1114) om värdepappersfonder,0,1
+1990:663,Lag (1990:663) om ersättningsfonder,0,1
 1991:1395,Förordning (1991:1395) om försäkring mot kostnader för sjuklön enligt 17 § lagen (1991:1047) om sjuklön,0,1
 1991:1427,Förordning (1991:1427) om tjänstepension och tjänstegrupplivförsäkring för vissa arbetstagare med icke-statlig anställning,0,1
 1991:572,Lag (1991:572) om särskild utlänningskontroll,0,1
@@ -463,6 +460,8 @@ sfs,title,faults_live,faults_all
 1993:1096,Skogsvårdsförordning (1993:1096),0,1
 1993:120,Lokalradiolag (1993:120),0,1
 1993:1403,Lag (1993:1403) om försöksverksamhet vid de allmänna valen år 1994,0,1
+1993:1538,Lag (1993:1538) om periodiseringsfonder,0,1
+1993:1539,Lag (1993:1539) om avdrag för underskott av näringsverksamhet,0,1
 1993:555,Förordning (1993:555) om statligt stöd till skogsbruket,0,1
 1994:1117,Lag (1994:1117) om registrerat partnerskap,0,1
 1994:1215,"Förordning (1994:1215) om tekniska egenskapskrav på byggnadsverk, m.m.",0,1
@@ -483,6 +482,7 @@ sfs,title,faults_live,faults_all
 1997:835,Förordning (1997:835) om arbetslöshetsförsäkring,0,1
 1998:1602,Lag (1998:1602) om uppskov med beskattningen vid andelsöverlåtelser inom koncerner,0,1
 1998:531,Lag (1998:531) om yrkesverksamhet på hälso- och sjukvårdens område,0,1
+1998:703,Lag (1998:703) om handikappersättning och vårdbidrag,0,1
 1998:900,Förordning (1998:900) om tillsyn enligt miljöbalken,0,1
 1998:995,Förordning (1998:995) om regionalpolitiskt företagsstöd inom EG:s strukturomvandlingsområden i Sverige,0,1
 1999:209,Förordning (1999:209) om tidsbegränsade uppehållstillstånd i vissa utlänningsärenden,0,1

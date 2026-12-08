@@ -219,7 +219,8 @@ def main():
             add("refToInactive", "reference", r["src"], r["words"], ev, {bk}, note, extra)
         else:
             ev = f".actInactive SweLaw.S.{bk}.cat {ci} {lit(da)}"
-            note = f"{src_c} cites {byid[da]['title']}, which is {byid[da]['status']}."
+            how = f"time-limited until {byid[da]['expired']}" if byid[da].get("expired") else byid[da]["status"]
+            note = f"{src_c} cites {byid[da]['title']}, which is {how}."
             add("refToInactive", "reference", r["src"], r["words"], ev, {bk}, note, extra)
 
     # Broken punkt numbering (a skipped or doubled number) is not proved here: the stycke and punkt reading is not

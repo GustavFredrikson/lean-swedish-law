@@ -7,6 +7,7 @@ HERE=$(cd "$(dirname "$0")/.." && pwd)
 python3 -I "$HERE/tools/sfs_parse.py" "$SRC" "$HERE/build/structure.jsonl"
 python3 -I "$HERE/tools/sfs_refs.py" "$HERE/build/structure.jsonl" "$HERE/build/refs.jsonl"
 python3 -I "$HERE/tools/gen_lean.py" "$HERE"
+python3 -I "$HERE/tools/redirects.py" "$SRC" "$HERE"
 python3 -I "$HERE/tools/classify.py" "$HERE"
 python3 -I "$HERE/tools/sfs_defs.py" "$HERE"
 python3 -I "$HERE/tools/sfs_time.py" "$SRC" "$HERE"
