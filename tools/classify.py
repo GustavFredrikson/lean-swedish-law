@@ -11,8 +11,8 @@ Adds a column `context` to results/faults.csv / .jsonl:
   live          none of these: the reference reads as part of law in force today
 Writes results/faults_live.csv and adds the split to results/summary.json.
 """
-import csv, json, re, sys
-ROOT = sys.argv[1] if len(sys.argv) > 1 else "/home/user/lsl"
+import csv, json, os, re, sys
+ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_YEAR = 2026
 TREATY = re.compile(r"dubbelbeskattning|skatteavtal|avtal mellan Sverige|avtal med \w+|konvention|överenskommelse", re.I)
 TEMP = re.compile(r"ikraftträdande|införande|försöksverksamhet|provisorisk|tillfällig|övergångs|försök med", re.I)

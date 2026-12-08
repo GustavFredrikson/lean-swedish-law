@@ -11,14 +11,15 @@ Deterministic: the same inputs give the same files. No network, no language mode
 import csv, hashlib, json, os, re, shutil, sys
 from collections import defaultdict, Counter
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else "/home/user/lsl"
+ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC_COMMIT = "773972bb09"
 B = os.path.join(ROOT, "build")
 RCHUNK, FCHUNK, PART_LINES = 400, 100, 2500
 FAULT_SCOPES = {"internal", "named", "sfs", "same", "act"}
 # Proved faults published in SweLaw/F: references to what is no longer in force. A hand-read sample found the reading
 # right in about nine of ten. References to a paragraph or stycke that is not there, and broken punkt numbering, are
 # far more often a misreading (a list of another act's paragraphs, a chain the rules cut wrongly) than a fault: they
-# go to results/candidates.csv, unproved, for a reader to check.
+# go to results/candidates.jsonl, unproved, for a reader to check.
 PROVED_RESULTS = {"inactive", "actInactive"}
 
 
@@ -195,9 +196,10 @@ def main():
         src_c = cite(r["src"][0], r["src"][1]) + path_words(r["src"][2])
         extra = {"src_act": byid[r["src"][0]]["sfs"], "src_title": byid[r["src"][0]]["title"],
                  "src_par": r["src"][1], "src_path": r["src"][2], "dst_act": byid[da]["sfs"],
+                 "dst_act_id": da,
                  "dst_title": byid[da]["title"], "dst_par": dart or "", "dst_path": dpath or "", "scope": r["scope"],
                  "result": r["result"], "range": r["range"],
-                 "source_url": f"https://github.com/lexifina/sweden-law/blob/main/{byid[r['src'][0]]['path']}"}
+                 "source_url": f"https://github.com/lexifina/sweden-law/tree/{SRC_COMMIT}/{byid[r['src'][0]]['path']}"}
         bk, ci = pos[da]
         if r["result"] == "noArt":
             ev = f".noArt SweLaw.S.{bk}.cat {ci} {lit(da)} {lit(dart)}"
@@ -257,6 +259,18 @@ def main():
     with open(os.path.join(ROOT, "results", "candidates.jsonl"), "w", encoding="utf-8") as fh:
         for c in candidates:
             fh.write(json.dumps(c, ensure_ascii=False) + "\n")
+    cited_counts = Counter((f["dst_act"], f["dst_title"], byid[f["dst_act_id"]]["status"]) for f in faults)
+    with open(os.path.join(ROOT, "results", "by_cited_act.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["cited_sfs", "cited_title", "cited_status", "references"])
+        for (sfs, title, status), n in sorted(cited_counts.items(), key=lambda kv: (-kv[1], kv[0][0])):
+            w.writerow([sfs, title, status, n])
+    citing_counts = Counter((f["src_act"], f["src_title"]) for f in faults)
+    with open(os.path.join(ROOT, "results", "by_citing_act.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["citing_sfs", "citing_title", "references"])
+        for (sfs, title), n in sorted(citing_counts.items(), key=lambda kv: (-kv[1], kv[0][0])):
+            w.writerow([sfs, title, n])
     inforce = [a for a in acts if a["status"] == "inForce"]
     summary = {
         "acts_in_catalogue": len(acts), "acts_in_force": len(inforce),

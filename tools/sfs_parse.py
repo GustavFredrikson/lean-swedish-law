@@ -18,8 +18,9 @@ the chapter as repealed.
 """
 import csv, json, os, re, sys
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else "/home/user/data/sweden-law"
-OUT = sys.argv[2] if len(sys.argv) > 2 else "/home/user/lsl/build/structure.jsonl"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(ROOT), "sweden-law")
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "build", "structure.jsonl")
 
 STATUS = {"in force": "inForce", "in force (repeal set)": "inForce", "repealed": "repealed",
           "future": "future", "never in force": "neverInForce", "undated": "future", "error": "unknown"}

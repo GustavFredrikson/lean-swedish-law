@@ -16,11 +16,12 @@ What is read:
 A reference in a stycke that speaks of an earlier wording ("i dess lydelse före", "äldre lydelse", "upphävda") is
 marked historical: it is kept, but never counted as a fault.
 """
-import json, re, sys
+import json, os, re, sys
 from collections import defaultdict
 
-INP = sys.argv[1] if len(sys.argv) > 1 else "/home/user/lsl/build/structure.jsonl"
-OUT = sys.argv[2] if len(sys.argv) > 2 else "/home/user/lsl/build/refs.jsonl"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INP = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "build", "structure.jsonl")
+OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "build", "refs.jsonl")
 
 ORD = ["första", "andra", "tredje", "fjärde", "femte", "sjätte", "sjunde", "åttonde", "nionde", "tionde", "elfte",
        "tolfte", "trettonde", "fjortonde", "femtonde", "sextonde", "sjuttonde", "artonde", "nittonde", "tjugonde"]
@@ -167,6 +168,7 @@ def main():
                 src = [a["id"], x["id"], f"st-{si}"]
                 hist = bool(HIST.search(text))
                 taken = []
+                taken_acts = []
                 text = re.sub(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b", r"\1\2", text)
                 listitem = bool(re.match(r"^[-–•]\s|^\d+\s?[a-z]?\s?kap\.?\s", text)) or bool(re.match(rf"^{DES}\s?(?:kap\.?\s?{DES}\s?)?(?:{SEP}{DES})*\s?§", text))
                 ms = list(PAR_REF.finditer(text))
@@ -181,8 +183,11 @@ def main():
                 other_act = bool(OTHER.search(text)) or any(OTHER.search(t) for t in x["stycken"])
                 for mi, m in enumerate(ms):
                     taken.append((m.start(), m.end()))
-                    tail = text[chain_end[mi]:chain_end[mi] + 90]
-                    tail = TAIL_SKIP.sub("", tail, count=1)
+                    raw_tail = text[chain_end[mi]:chain_end[mi] + 90]
+                    skip_m = TAIL_SKIP.match(raw_tail)
+                    skip_len = skip_m.end() if skip_m else 0
+                    tail_offset = chain_end[mi] + skip_len
+                    tail = raw_tail[skip_len:]
                     words = m.group(0)
                     kap = des(m.group("kap")) if m.group("kap") else None
                     if kap is None and mi > 0 and chain_end[mi - 1] == chain_end[mi]:
@@ -211,10 +216,11 @@ def main():
                         name = tn.group("name") if tn else ""
                         if tn and tn.group("sfs") and LAW_WORD.search(name):
                             dst_sfs, scope = tn.group("sfs"), "sfs"
-                            words += tail[:tn.end()]
+                            words += " " + tail[:tn.end()].lstrip()
+                            taken_acts.append((tail_offset, tail_offset + tn.end()))
                         elif tn and name in NAMED:
                             dst_sfs, scope = NAMED[name], "named"
-                            words += tail[:tn.end()]
+                            words += " " + tail[:tn.end()].lstrip()
                         elif TAIL_AMBIG.match(tail) or (tn and LAW_WORD.search(name)):
                             stats["skip_ambiguous"] += 1
                             continue
@@ -265,8 +271,8 @@ def main():
                 for m in ACT_REF.finditer(text):
                     if not LAW_WORD.search(m.group("w")):
                         continue
-                    if any(s <= m.start() < e + 100 and m.start() >= e for s, e in taken):
-                        pass
+                    if any(s <= m.start() and m.end() <= e for s, e in taken_acts):
+                        continue
                     emit(src, m.group("sfs"), None, None, None, None, m.group(0), "act", False, hist)
     out.close()
     print(dict(stats))
