@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(ROOT), "sweden-law")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "build", "structure.jsonl")
 
+SOURCE_DATE = "2026-10-28"   # the day the source text runs to
 STATUS = {"in force": "inForce", "in force (repeal set)": "inForce", "repealed": "repealed",
           "future": "future", "never in force": "neverInForce", "undated": "future", "error": "unknown"}
 
@@ -140,16 +141,26 @@ def sort_key(des):
 def main():
     rows = list(csv.DictReader(open(os.path.join(SRC, "laws.csv"), encoding="utf-8")))
     undated = {r["law"] for r in csv.DictReader(open(os.path.join(SRC, "data", "undated.csv"), encoding="utf-8"))}
+    # acts time-limited ("tidsbestämd") to a day that has passed are no longer law, though the register lists no
+    # repeal: data/time_limits.csv, fetched from Riksdagen by tools/fetch_time_limits.py
+    tl_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "time_limits.csv")
+    expired = {}
+    if os.path.exists(tl_path):
+        for t in csv.DictReader(open(tl_path, encoding="utf-8")):
+            if t["tidsbestamd"] and t["tidsbestamd"] <= SOURCE_DATE:
+                expired[t["sfs"]] = t["tidsbestamd"]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     n_acts = n_arts = 0
     with open(OUT, "w", encoding="utf-8") as out:
         for r in rows:
             st = STATUS.get(r["status"], "unknown")
+            if st == "inForce" and r["sfs"] in expired:
+                st = "repealed"
             sfs = r["sfs"]
             ym = re.match(r"(\d{4})", sfs)
             rec = {"sfs": sfs, "id": act_id(sfs), "status": st, "year": int(ym.group(1)) if ym else 0,
                    "title": r["title"], "chaptered": False, "arts": [], "chapters": {}, "path": r["path"],
-                   "text_class": r["text_class"],
+                   "text_class": r["text_class"], "expired": expired.get(sfs, ""),
                    # the source holds every paragraph of the act's consolidated text: no dated or undated versions left out
                    "complete": r["text_class"] == "plain" and sfs not in undated
                                and not re.search(r"\bändring(ar)? i\b|\bom ändring\b", r["title"])}

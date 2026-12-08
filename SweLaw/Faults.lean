@@ -8,10 +8,3 @@ import SweLaw.F.F6
 import SweLaw.F.F7
 import SweLaw.F.F8
 import SweLaw.F.F9
-import SweLaw.F.F10
-import SweLaw.F.F11
-import SweLaw.F.F12
-import SweLaw.F.F13
-import SweLaw.F.F14
-import SweLaw.F.F15
-import SweLaw.F.F16

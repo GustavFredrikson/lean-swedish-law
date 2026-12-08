@@ -291,14 +291,7 @@ noncomputable def «sfs-1980-612».act : Act := ⟨"sfs-1980-612", .repealed, 19
 noncomputable def «sfs-1980-613».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-1980-613».act : Act := ⟨"sfs-1980-613", .inForce, 1980, [«sfs-1980-613».a0]⟩
 
-noncomputable def «sfs-1980-616».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1980-616».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-1980-616».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1980-616».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1980-616».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1980-616».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1980-616».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1980-616».act : Act := ⟨"sfs-1980-616", .inForce, 1980, [«sfs-1980-616».a0, «sfs-1980-616».a1, «sfs-1980-616».a2, «sfs-1980-616».a3, «sfs-1980-616».a4, «sfs-1980-616».a5, «sfs-1980-616».a6]⟩
+noncomputable def «sfs-1980-616».act : Act := ⟨"sfs-1980-616", .repealed, 1980, []⟩
 
 noncomputable def «sfs-1980-620».act : Act := ⟨"sfs-1980-620", .repealed, 1980, []⟩
 

@@ -3,157 +3,6 @@ import SweLaw.Kernel.Basic
 namespace SweLaw.S.y2018
 open SweLaw
 
-noncomputable def «sfs-2018-1197».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce), ("st-7", .inForce), ("st-8", .inForce), ("st-9", .inForce), ("st-10", .inForce), ("st-11", .inForce), ("st-12", .inForce), ("st-13", .inForce), ("st-14", .inForce), ("st-15", .inForce), ("st-16", .inForce), ("st-17", .inForce), ("st-18", .inForce), ("st-19", .inForce), ("st-20", .inForce), ("st-20/p-1", .inForce), ("st-20/p-2", .inForce), ("st-21", .inForce), ("st-21/p-1", .inForce), ("st-21/p-2", .inForce), ("st-21/p-3", .inForce), ("st-22", .inForce), ("st-23", .inForce), ("st-24", .inForce), ("st-24/p-1", .inForce), ("st-24/p-2", .inForce), ("st-25", .inForce), ("st-25/p-1", .inForce), ("st-25/p-2", .inForce), ("st-26", .inForce), ("st-26/p-1", .inForce), ("st-26/p-2", .inForce), ("st-27", .inForce), ("st-27/p-1", .inForce), ("st-27/p-2", .inForce), ("st-27/p-3", .inForce), ("st-27/p-4", .inForce), ("st-28", .inForce), ("st-28/p-1", .inForce), ("st-28/p-2", .inForce), ("st-29", .inForce), ("st-29/p-1", .inForce), ("st-29/p-2", .inForce), ("st-30", .inForce), ("st-30/p-1", .inForce), ("st-30/p-2", .inForce), ("st-31", .inForce), ("st-31/p-1", .inForce), ("st-31/p-2", .inForce), ("st-32", .inForce), ("st-33", .inForce), ("st-34", .inForce), ("st-34/p-1", .inForce), ("st-34/p-2", .inForce), ("st-34/p-3", .inForce), ("st-35", .inForce), ("st-35/p-1", .inForce), ("st-35/p-2", .inForce), ("st-36", .inForce), ("st-36/p-1", .inForce), ("st-36/p-2", .inForce), ("st-37", .inForce), ("st-38", .inForce), ("st-39", .inForce), ("st-40", .inForce), ("st-41", .inForce), ("st-42", .inForce), ("st-43", .inForce), ("st-43/p-1", .inForce), ("st-43/p-2", .inForce), ("st-43/p-3", .inForce), ("st-44", .inForce), ("st-44/p-1", .inForce), ("st-44/p-2", .inForce), ("st-45", .inForce), ("st-45/p-1", .inForce), ("st-45/p-2", .inForce), ("st-45/p-3", .inForce), ("st-46", .inForce), ("st-47", .inForce), ("st-48", .inForce), ("st-49", .inForce), ("st-50", .inForce), ("st-51", .inForce), ("st-51/p-1", .inForce), ("st-51/p-2", .inForce), ("st-52", .inForce), ("st-52/p-1", .inForce), ("st-52/p-2", .inForce), ("st-52/p-3", .inForce), ("st-52/p-4", .inForce), ("st-53", .inForce), ("st-53/p-1", .inForce), ("st-53/p-2", .inForce), ("st-53/p-3", .inForce), ("st-53/p-4", .inForce), ("st-54", .inForce), ("st-55", .inForce), ("st-55/p-1", .inForce), ("st-55/p-2", .inForce), ("st-56", .inForce), ("st-56/p-1", .inForce), ("st-56/p-2", .inForce), ("st-56/p-3", .inForce), ("st-56/p-4", .inForce), ("st-57", .inForce), ("st-57/p-1", .inForce), ("st-57/p-2", .inForce), ("st-57/p-3", .inForce), ("st-58", .inForce), ("st-58/p-1", .inForce), ("st-58/p-2", .inForce), ("st-59", .inForce), ("st-60", .inForce), ("st-60/p-1", .inForce), ("st-60/p-2", .inForce), ("st-61", .inForce), ("st-61/p-1", .inForce), ("st-61/p-2", .inForce), ("st-62", .inForce), ("st-63", .inForce), ("st-64", .inForce), ("st-65", .inForce), ("st-66", .inForce), ("st-67", .inForce), ("st-68", .inForce), ("st-69", .inForce), ("st-70", .inForce), ("st-71", .inForce), ("st-72", .inForce), ("st-73", .inForce), ("st-74", .inForce), ("st-75", .inForce), ("st-76", .inForce), ("st-77", .inForce), ("st-77/p-1", .inForce), ("st-77/p-2", .inForce), ("st-77/p-3", .inForce), ("st-77/p-4", .inForce), ("st-78", .inForce), ("st-79", .inForce), ("st-79/p-1", .inForce), ("st-79/p-2", .inForce), ("st-79/p-3", .inForce), ("st-79/p-4", .inForce), ("st-80", .inForce), ("st-81", .inForce), ("st-82", .inForce), ("st-83", .inForce), ("st-84", .inForce), ("st-84/p-1", .inForce), ("st-84/p-2", .inForce), ("st-84/p-3", .inForce), ("st-84/p-4", .inForce), ("st-84/p-5", .inForce), ("st-84/p-6", .inForce), ("st-84/p-7", .inForce), ("st-84/p-8", .inForce), ("st-84/p-9", .inForce), ("st-84/p-10", .inForce), ("st-84/p-11", .inForce), ("st-84/p-12", .inForce), ("st-85", .inForce), ("st-85/p-1", .inForce), ("st-85/p-2", .inForce), ("st-85/p-3", .inForce), ("st-85/p-4", .inForce), ("st-85/p-5", .inForce), ("st-85/p-6", .inForce), ("st-86", .inForce), ("st-87", .inForce), ("st-88", .inForce), ("st-89", .inForce), ("st-90", .inForce), ("st-91", .inForce), ("st-92", .inForce), ("st-93", .inForce), ("st-94", .inForce), ("st-94/p-1", .inForce), ("st-94/p-2", .inForce), ("st-95", .inForce), ("st-95/p-1", .inForce), ("st-95/p-2", .inForce), ("st-95/p-3", .inForce), ("st-96", .inForce), ("st-96/p-1", .inForce), ("st-96/p-2", .inForce), ("st-96/p-3", .inForce), ("st-97", .inForce), ("st-98", .inForce), ("st-99", .inForce), ("st-100", .inForce), ("st-101", .inForce), ("st-102", .inForce), ("st-103", .inForce), ("st-104", .inForce), ("st-105", .inForce), ("st-106", .inForce), ("st-107", .inForce), ("st-108", .inForce), ("st-109", .inForce), ("st-110", .inForce), ("st-111", .inForce), ("st-112", .inForce), ("st-113", .inForce), ("st-114", .inForce), ("st-115", .inForce), ("st-116", .inForce), ("st-117", .inForce), ("st-118", .inForce), ("st-118/p-1", .inForce), ("st-118/p-2", .inForce), ("st-118/p-1", .inForce), ("st-118/p-3", .inForce), ("st-119", .inForce), ("st-120", .inForce), ("st-121", .inForce), ("st-121/p-1", .inForce), ("st-121/p-2", .inForce), ("st-122", .inForce), ("st-122/p-1", .inForce), ("st-122/p-2", .inForce), ("st-123", .inForce), ("st-123/p-1", .inForce), ("st-123/p-2", .inForce), ("st-124", .inForce), ("st-124/p-1", .inForce), ("st-124/p-2", .inForce), ("st-124/p-3", .inForce), ("st-124/p-4", .inForce), ("st-125", .inForce), ("st-125/p-1", .inForce), ("st-125/p-2", .inForce), ("st-126", .inForce), ("st-126/p-1", .inForce), ("st-126/p-2", .inForce), ("st-127", .inForce), ("st-127/p-1", .inForce), ("st-127/p-2", .inForce), ("st-128", .inForce), ("st-128/p-1", .inForce), ("st-128/p-2", .inForce), ("st-129", .inForce), ("st-130", .inForce), ("st-131", .inForce), ("st-131/p-1", .inForce), ("st-131/p-2", .inForce), ("st-131/p-3", .inForce), ("st-132", .inForce), ("st-132/p-1", .inForce), ("st-133", .inForce), ("st-133/p-1", .inForce), ("st-133/p-2", .inForce), ("st-134", .inForce), ("st-135", .inForce), ("st-136", .inForce), ("st-137", .inForce), ("st-138", .inForce), ("st-139", .inForce), ("st-140", .inForce), ("st-140/p-1", .inForce), ("st-140/p-2", .inForce), ("st-140/p-3", .inForce), ("st-141", .inForce), ("st-141/p-1", .inForce), ("st-141/p-2", .inForce), ("st-142", .inForce), ("st-142/p-1", .inForce), ("st-142/p-2", .inForce), ("st-142/p-3", .inForce), ("st-143", .inForce), ("st-144", .inForce), ("st-145", .inForce), ("st-146", .inForce), ("st-147", .inForce), ("st-148", .inForce), ("st-149", .inForce), ("st-149/p-1", .inForce), ("st-149/p-2", .inForce), ("st-150", .inForce), ("st-150/p-1", .inForce), ("st-150/p-2", .inForce), ("st-150/p-3", .inForce), ("st-150/p-4", .inForce), ("st-151", .inForce), ("st-151/p-1", .inForce), ("st-151/p-2", .inForce), ("st-151/p-3", .inForce), ("st-151/p-4", .inForce), ("st-152", .inForce), ("st-153", .inForce), ("st-153/p-1", .inForce), ("st-153/p-2", .inForce), ("st-154", .inForce), ("st-154/p-1", .inForce), ("st-154/p-2", .inForce), ("st-154/p-3", .inForce), ("st-154/p-4", .inForce), ("st-155", .inForce), ("st-155/p-1", .inForce), ("st-155/p-2", .inForce), ("st-155/p-3", .inForce), ("st-156", .inForce), ("st-156/p-1", .inForce), ("st-156/p-2", .inForce), ("st-157", .inForce), ("st-158", .inForce), ("st-158/p-1", .inForce), ("st-158/p-2", .inForce), ("st-159", .inForce), ("st-159/p-1", .inForce), ("st-159/p-2", .inForce), ("st-160", .inForce), ("st-161", .inForce), ("st-162", .inForce), ("st-163", .inForce), ("st-164", .inForce), ("st-165", .inForce), ("st-166", .inForce), ("st-167", .inForce), ("st-168", .inForce), ("st-169", .inForce), ("st-170", .inForce), ("st-171", .inForce), ("st-172", .inForce), ("st-173", .inForce), ("st-174", .inForce), ("st-175", .inForce), ("st-175/p-1", .inForce), ("st-175/p-2", .inForce), ("st-175/p-3", .inForce), ("st-175/p-4", .inForce), ("st-176", .inForce), ("st-177", .inForce), ("st-177/p-1", .inForce), ("st-177/p-2", .inForce), ("st-177/p-3", .inForce), ("st-177/p-4", .inForce), ("st-178", .inForce), ("st-179", .inForce), ("st-180", .inForce), ("st-181", .inForce), ("st-182", .inForce), ("st-182/p-1", .inForce), ("st-182/p-2", .inForce), ("st-182/p-3", .inForce), ("st-182/p-4", .inForce), ("st-182/p-5", .inForce), ("st-182/p-6", .inForce), ("st-182/p-7", .inForce), ("st-182/p-8", .inForce), ("st-182/p-9", .inForce), ("st-182/p-10", .inForce), ("st-182/p-11", .inForce), ("st-182/p-12", .inForce), ("st-183", .inForce), ("st-183/p-1", .inForce), ("st-183/p-2", .inForce), ("st-183/p-3", .inForce), ("st-183/p-4", .inForce), ("st-183/p-5", .inForce), ("st-183/p-6", .inForce), ("st-184", .inForce), ("st-185", .inForce), ("st-186", .inForce), ("st-187", .inForce), ("st-188", .inForce), ("st-189", .inForce), ("st-190", .inForce), ("st-191", .inForce), ("st-192", .inForce), ("st-192/p-1", .inForce), ("st-192/p-2", .inForce), ("st-193", .inForce), ("st-193/p-1", .inForce), ("st-193/p-2", .inForce), ("st-193/p-3", .inForce), ("st-194", .inForce), ("st-194/p-1", .inForce), ("st-194/p-2", .inForce), ("st-194/p-3", .inForce), ("st-195", .inForce), ("st-196", .inForce), ("st-197", .inForce), ("st-198", .inForce), ("st-199", .inForce), ("st-200", .inForce), ("st-201", .inForce), ("st-202", .inForce), ("st-203", .inForce), ("st-204", .inForce), ("st-205", .inForce), ("st-206", .inForce), ("st-207", .inForce), ("st-208", .inForce), ("st-209", .inForce), ("st-210", .inForce), ("st-211", .inForce), ("st-212", .inForce), ("st-213", .inForce), ("st-214", .inForce), ("st-215", .inForce), ("st-215/p-1", .inForce), ("st-215/p-2", .inForce), ("st-216", .inForce), ("st-216/p-1", .inForce), ("st-216/p-2", .inForce), ("st-216/p-3", .inForce), ("st-217", .inForce), ("st-218", .inForce), ("st-219", .inForce), ("st-219/p-1", .inForce), ("st-219/p-2", .inForce), ("st-220", .inForce), ("st-220/p-1", .inForce), ("st-220/p-2", .inForce), ("st-221", .inForce), ("st-221/p-1", .inForce), ("st-221/p-2", .inForce), ("st-222", .inForce), ("st-222/p-1", .inForce), ("st-222/p-2", .inForce), ("st-222/p-3", .inForce), ("st-222/p-4", .inForce), ("st-223", .inForce), ("st-223/p-1", .inForce), ("st-223/p-2", .inForce), ("st-224", .inForce), ("st-224/p-1", .inForce), ("st-224/p-2", .inForce), ("st-225", .inForce), ("st-225/p-1", .inForce), ("st-225/p-2", .inForce), ("st-226", .inForce), ("st-226/p-1", .inForce), ("st-226/p-2", .inForce), ("st-227", .inForce), ("st-228", .inForce), ("st-229", .inForce), ("st-229/p-1", .inForce), ("st-229/p-2", .inForce), ("st-229/p-3", .inForce), ("st-230", .inForce), ("st-230/p-1", .inForce), ("st-230/p-2", .inForce), ("st-231", .inForce), ("st-231/p-1", .inForce), ("st-231/p-2", .inForce), ("st-232", .inForce), ("st-233", .inForce), ("st-234", .inForce), ("st-235", .inForce), ("st-236", .inForce), ("st-237", .inForce), ("st-238", .inForce), ("st-238/p-1", .inForce), ("st-238/p-2", .inForce), ("st-238/p-3", .inForce), ("st-239", .inForce), ("st-239/p-1", .inForce), ("st-239/p-2", .inForce), ("st-240", .inForce), ("st-240/p-1", .inForce), ("st-240/p-2", .inForce), ("st-240/p-3", .inForce), ("st-241", .inForce), ("st-242", .inForce), ("st-243", .inForce), ("st-244", .inForce), ("st-245", .inForce), ("st-246", .inForce), ("st-247", .inForce), ("st-247/p-1", .inForce), ("st-247/p-2", .inForce), ("st-248", .inForce), ("st-248/p-1", .inForce), ("st-248/p-2", .inForce), ("st-248/p-3", .inForce), ("st-248/p-4", .inForce), ("st-249", .inForce), ("st-249/p-1", .inForce), ("st-249/p-2", .inForce), ("st-249/p-3", .inForce), ("st-249/p-4", .inForce), ("st-250", .inForce), ("st-251", .inForce), ("st-251/p-1", .inForce), ("st-251/p-2", .inForce), ("st-252", .inForce), ("st-252/p-1", .inForce), ("st-252/p-2", .inForce), ("st-252/p-3", .inForce), ("st-252/p-4", .inForce), ("st-253", .inForce), ("st-253/p-1", .inForce), ("st-253/p-2", .inForce), ("st-253/p-3", .inForce), ("st-254", .inForce), ("st-254/p-1", .inForce), ("st-254/p-2", .inForce), ("st-255", .inForce), ("st-256", .inForce), ("st-256/p-1", .inForce), ("st-256/p-2", .inForce), ("st-257", .inForce), ("st-257/p-1", .inForce), ("st-257/p-2", .inForce), ("st-258", .inForce), ("st-259", .inForce), ("st-260", .inForce), ("st-261", .inForce), ("st-262", .inForce), ("st-263", .inForce), ("st-264", .inForce), ("st-265", .inForce), ("st-266", .inForce), ("st-267", .inForce), ("st-268", .inForce), ("st-269", .inForce), ("st-270", .inForce), ("st-271", .inForce), ("st-272", .inForce), ("st-273", .inForce), ("st-273/p-1", .inForce), ("st-273/p-2", .inForce), ("st-273/p-3", .inForce), ("st-273/p-4", .inForce), ("st-274", .inForce), ("st-275", .inForce), ("st-275/p-1", .inForce), ("st-275/p-2", .inForce), ("st-275/p-3", .inForce), ("st-275/p-4", .inForce), ("st-276", .inForce), ("st-277", .inForce), ("st-278", .inForce), ("st-279", .inForce), ("st-280", .inForce), ("st-280/p-1", .inForce), ("st-280/p-2", .inForce), ("st-280/p-3", .inForce), ("st-280/p-4", .inForce), ("st-280/p-5", .inForce), ("st-280/p-6", .inForce), ("st-280/p-7", .inForce), ("st-280/p-8", .inForce), ("st-280/p-9", .inForce), ("st-280/p-10", .inForce), ("st-280/p-11", .inForce), ("st-280/p-12", .inForce), ("st-281", .inForce), ("st-281/p-1", .inForce), ("st-281/p-2", .inForce), ("st-281/p-3", .inForce), ("st-281/p-4", .inForce), ("st-281/p-5", .inForce), ("st-281/p-6", .inForce), ("st-282", .inForce), ("st-283", .inForce), ("st-284", .inForce), ("st-285", .inForce), ("st-286", .inForce), ("st-287", .inForce), ("st-288", .inForce), ("st-289", .inForce), ("st-290", .inForce), ("st-290/p-1", .inForce), ("st-290/p-2", .inForce), ("st-291", .inForce), ("st-291/p-1", .inForce), ("st-291/p-2", .inForce), ("st-291/p-3", .inForce), ("st-292", .inForce), ("st-292/p-1", .inForce), ("st-292/p-2", .inForce), ("st-292/p-3", .inForce), ("st-293", .inForce), ("st-294", .inForce), ("st-295", .inForce), ("st-296", .inForce)]⟩
-noncomputable def «sfs-2018-1197».act : Act := ⟨"sfs-2018-1197", .inForce, 2018, [«sfs-2018-1197».a0]⟩
-
-noncomputable def «sfs-2018-1199».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1199».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1199».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1199».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1199».act : Act := ⟨"sfs-2018-1199", .inForce, 2018, [«sfs-2018-1199».a0, «sfs-2018-1199».a1, «sfs-2018-1199».a2, «sfs-2018-1199».a3]⟩
-
-noncomputable def «sfs-2018-1200».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-2/p-3", .inForce), ("st-2/p-4", .inForce), ("st-2/p-5", .inForce), ("st-3", .inForce), ("st-3/p-1", .inForce), ("st-3/p-2", .inForce), ("st-3/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a8 : Art := ⟨"9", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a9 : Art := ⟨"10", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a10 : Art := ⟨"11", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce), ("st-1/p-9", .inForce), ("st-1/p-10", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a11 : Art := ⟨"12", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a12 : Art := ⟨"13", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a13 : Art := ⟨"14", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a14 : Art := ⟨"14a", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-2/p-3", .inForce), ("st-2/p-4", .inForce), ("st-2/p-5", .inForce), ("st-3", .inForce), ("st-3/p-1", .inForce), ("st-3/p-2", .inForce), ("st-3/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a15 : Art := ⟨"14b", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a16 : Art := ⟨"14c", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a17 : Art := ⟨"14d", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a18 : Art := ⟨"15", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a19 : Art := ⟨"16", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a20 : Art := ⟨"16a", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a21 : Art := ⟨"16b", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a22 : Art := ⟨"16c", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a23 : Art := ⟨"17", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a24 : Art := ⟨"18", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a25 : Art := ⟨"19", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a26 : Art := ⟨"20", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a27 : Art := ⟨"21", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a28 : Art := ⟨"22", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a29 : Art := ⟨"23", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a30 : Art := ⟨"24", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a31 : Art := ⟨"25", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a32 : Art := ⟨"26", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a33 : Art := ⟨"27", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a34 : Art := ⟨"28", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1200».a35 : Art := ⟨"29", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1200».act : Act := ⟨"sfs-2018-1200", .inForce, 2018, [«sfs-2018-1200».a0, «sfs-2018-1200».a1, «sfs-2018-1200».a2, «sfs-2018-1200».a3, «sfs-2018-1200».a4, «sfs-2018-1200».a5, «sfs-2018-1200».a6, «sfs-2018-1200».a7, «sfs-2018-1200».a8, «sfs-2018-1200».a9, «sfs-2018-1200».a10, «sfs-2018-1200».a11, «sfs-2018-1200».a12, «sfs-2018-1200».a13, «sfs-2018-1200».a14, «sfs-2018-1200».a15, «sfs-2018-1200».a16, «sfs-2018-1200».a17, «sfs-2018-1200».a18, «sfs-2018-1200».a19, «sfs-2018-1200».a20, «sfs-2018-1200».a21, «sfs-2018-1200».a22, «sfs-2018-1200».a23, «sfs-2018-1200».a24, «sfs-2018-1200».a25, «sfs-2018-1200».a26, «sfs-2018-1200».a27, «sfs-2018-1200».a28, «sfs-2018-1200».a29, «sfs-2018-1200».a30, «sfs-2018-1200».a31, «sfs-2018-1200».a32, «sfs-2018-1200».a33, «sfs-2018-1200».a34, «sfs-2018-1200».a35]⟩
-
-noncomputable def «sfs-2018-1202».a0 : Art := ⟨"1:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a1 : Art := ⟨"1:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a2 : Art := ⟨"2:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a3 : Art := ⟨"2:2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a4 : Art := ⟨"2:3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a5 : Art := ⟨"3:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a6 : Art := ⟨"3:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a7 : Art := ⟨"3:3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce), ("st-1/p-9", .inForce), ("st-1/p-10", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a8 : Art := ⟨"3:4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a9 : Art := ⟨"3:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a10 : Art := ⟨"3:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a11 : Art := ⟨"3:7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a12 : Art := ⟨"3:8", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a13 : Art := ⟨"3:9", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a14 : Art := ⟨"3:10", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a15 : Art := ⟨"3:11", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a16 : Art := ⟨"3:12", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a17 : Art := ⟨"3:13", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a18 : Art := ⟨"3:14", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a19 : Art := ⟨"3:15", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a20 : Art := ⟨"3:16", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a21 : Art := ⟨"3:17", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a22 : Art := ⟨"3:18", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a23 : Art := ⟨"3:19", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a24 : Art := ⟨"3:20", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a25 : Art := ⟨"3:21", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a26 : Art := ⟨"3:22", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a27 : Art := ⟨"3:23", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a28 : Art := ⟨"4:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a29 : Art := ⟨"4:2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a30 : Art := ⟨"4:3", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a31 : Art := ⟨"4:4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a32 : Art := ⟨"4:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a33 : Art := ⟨"4:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a34 : Art := ⟨"4:7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a35 : Art := ⟨"4:8", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a36 : Art := ⟨"5:1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a37 : Art := ⟨"5:2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a38 : Art := ⟨"5:3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a39 : Art := ⟨"5:4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a40 : Art := ⟨"5:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a41 : Art := ⟨"5:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a42 : Art := ⟨"5:7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a43 : Art := ⟨"5:8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a44 : Art := ⟨"5:9", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a45 : Art := ⟨"6:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a46 : Art := ⟨"6:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a47 : Art := ⟨"6:3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a48 : Art := ⟨"7:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a49 : Art := ⟨"7:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a50 : Art := ⟨"7:3", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a51 : Art := ⟨"7:4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».a52 : Art := ⟨"7:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1202».act : Act := ⟨"sfs-2018-1202", .inForce, 2018, [«sfs-2018-1202».a0, «sfs-2018-1202».a1, «sfs-2018-1202».a2, «sfs-2018-1202».a3, «sfs-2018-1202».a4, «sfs-2018-1202».a5, «sfs-2018-1202».a6, «sfs-2018-1202».a7, «sfs-2018-1202».a8, «sfs-2018-1202».a9, «sfs-2018-1202».a10, «sfs-2018-1202».a11, «sfs-2018-1202».a12, «sfs-2018-1202».a13, «sfs-2018-1202».a14, «sfs-2018-1202».a15, «sfs-2018-1202».a16, «sfs-2018-1202».a17, «sfs-2018-1202».a18, «sfs-2018-1202».a19, «sfs-2018-1202».a20, «sfs-2018-1202».a21, «sfs-2018-1202».a22, «sfs-2018-1202».a23, «sfs-2018-1202».a24, «sfs-2018-1202».a25, «sfs-2018-1202».a26, «sfs-2018-1202».a27, «sfs-2018-1202».a28, «sfs-2018-1202».a29, «sfs-2018-1202».a30, «sfs-2018-1202».a31, «sfs-2018-1202».a32, «sfs-2018-1202».a33, «sfs-2018-1202».a34, «sfs-2018-1202».a35, «sfs-2018-1202».a36, «sfs-2018-1202».a37, «sfs-2018-1202».a38, «sfs-2018-1202».a39, «sfs-2018-1202».a40, «sfs-2018-1202».a41, «sfs-2018-1202».a42, «sfs-2018-1202».a43, «sfs-2018-1202».a44, «sfs-2018-1202».a45, «sfs-2018-1202».a46, «sfs-2018-1202».a47, «sfs-2018-1202».a48, «sfs-2018-1202».a49, «sfs-2018-1202».a50, «sfs-2018-1202».a51, «sfs-2018-1202».a52]⟩
-
-noncomputable def «sfs-2018-1211».act : Act := ⟨"sfs-2018-1211", .repealed, 2018, []⟩
-
-noncomputable def «sfs-2018-1212».a0 : Art := ⟨"1:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a1 : Art := ⟨"1:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a2 : Art := ⟨"2:1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a3 : Art := ⟨"2:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a4 : Art := ⟨"3:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a5 : Art := ⟨"3:2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a6 : Art := ⟨"3:3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a7 : Art := ⟨"3:4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a8 : Art := ⟨"3:5", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a9 : Art := ⟨"3:6", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a10 : Art := ⟨"3:7", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a11 : Art := ⟨"3:8", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a12 : Art := ⟨"3:8a", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a13 : Art := ⟨"3:9", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a14 : Art := ⟨"3:10", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a15 : Art := ⟨"4:1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a16 : Art := ⟨"4:2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a17 : Art := ⟨"4:3", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a18 : Art := ⟨"4:4", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a19 : Art := ⟨"4:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a20 : Art := ⟨"4:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a21 : Art := ⟨"5:1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a22 : Art := ⟨"5:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a23 : Art := ⟨"5:3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a24 : Art := ⟨"5:4", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a25 : Art := ⟨"5:5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a26 : Art := ⟨"5:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a27 : Art := ⟨"6:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a28 : Art := ⟨"6:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a29 : Art := ⟨"6:3", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a30 : Art := ⟨"6:4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a31 : Art := ⟨"6:5", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a32 : Art := ⟨"6:6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a33 : Art := ⟨"6:7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a34 : Art := ⟨"6:8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a35 : Art := ⟨"7:1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a36 : Art := ⟨"7:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a37 : Art := ⟨"7:3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a38 : Art := ⟨"8:1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a39 : Art := ⟨"8:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a40 : Art := ⟨"9:1", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a41 : Art := ⟨"9:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a42 : Art := ⟨"10:1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a43 : Art := ⟨"10:2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».a44 : Art := ⟨"10:3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1212».act : Act := ⟨"sfs-2018-1212", .inForce, 2018, [«sfs-2018-1212».a0, «sfs-2018-1212».a1, «sfs-2018-1212».a2, «sfs-2018-1212».a3, «sfs-2018-1212».a4, «sfs-2018-1212».a5, «sfs-2018-1212».a6, «sfs-2018-1212».a7, «sfs-2018-1212».a8, «sfs-2018-1212».a9, «sfs-2018-1212».a10, «sfs-2018-1212».a11, «sfs-2018-1212».a12, «sfs-2018-1212».a13, «sfs-2018-1212».a14, «sfs-2018-1212».a15, «sfs-2018-1212».a16, «sfs-2018-1212».a17, «sfs-2018-1212».a18, «sfs-2018-1212».a19, «sfs-2018-1212».a20, «sfs-2018-1212».a21, «sfs-2018-1212».a22, «sfs-2018-1212».a23, «sfs-2018-1212».a24, «sfs-2018-1212».a25, «sfs-2018-1212».a26, «sfs-2018-1212».a27, «sfs-2018-1212».a28, «sfs-2018-1212».a29, «sfs-2018-1212».a30, «sfs-2018-1212».a31, «sfs-2018-1212».a32, «sfs-2018-1212».a33, «sfs-2018-1212».a34, «sfs-2018-1212».a35, «sfs-2018-1212».a36, «sfs-2018-1212».a37, «sfs-2018-1212».a38, «sfs-2018-1212».a39, «sfs-2018-1212».a40, «sfs-2018-1212».a41, «sfs-2018-1212».a42, «sfs-2018-1212».a43, «sfs-2018-1212».a44]⟩
-
 noncomputable def «sfs-2018-1217».a0 : Art := ⟨"1:1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-2/p-3", .inForce)]⟩
 noncomputable def «sfs-2018-1217».a1 : Art := ⟨"1:2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
 noncomputable def «sfs-2018-1217».a2 : Art := ⟨"1:3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce), ("st-7", .inForce)]⟩
@@ -944,22 +793,9 @@ noncomputable def «sfs-2018-1500».act : Act := ⟨"sfs-2018-1500", .inForce, 2
 
 noncomputable def «sfs-2018-1501».act : Act := ⟨"sfs-2018-1501", .repealed, 2018, []⟩
 
-noncomputable def «sfs-2018-1510».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1510».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1510».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1510».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1510».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1510».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1510».act : Act := ⟨"sfs-2018-1510", .inForce, 2018, [«sfs-2018-1510».a0, «sfs-2018-1510».a1, «sfs-2018-1510».a2, «sfs-2018-1510».a3, «sfs-2018-1510».a4, «sfs-2018-1510».a5]⟩
+noncomputable def «sfs-2018-1510».act : Act := ⟨"sfs-2018-1510", .repealed, 2018, []⟩
 
-noncomputable def «sfs-2018-1511».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1511».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1511».act : Act := ⟨"sfs-2018-1511", .inForce, 2018, [«sfs-2018-1511».a0, «sfs-2018-1511».a1, «sfs-2018-1511».a2, «sfs-2018-1511».a3, «sfs-2018-1511».a4, «sfs-2018-1511».a5, «sfs-2018-1511».a6]⟩
+noncomputable def «sfs-2018-1511».act : Act := ⟨"sfs-2018-1511", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1519».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-2018-1519».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
@@ -1066,41 +902,14 @@ noncomputable def «sfs-2018-1533».a31 : Art := ⟨"22", .inForce, [("st-1", .i
 noncomputable def «sfs-2018-1533».a32 : Art := ⟨"23", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1533».act : Act := ⟨"sfs-2018-1533", .inForce, 2018, [«sfs-2018-1533».a0, «sfs-2018-1533».a1, «sfs-2018-1533».a2, «sfs-2018-1533».a3, «sfs-2018-1533».a4, «sfs-2018-1533».a5, «sfs-2018-1533».a6, «sfs-2018-1533».a7, «sfs-2018-1533».a8, «sfs-2018-1533».a9, «sfs-2018-1533».a10, «sfs-2018-1533».a11, «sfs-2018-1533».a12, «sfs-2018-1533».a13, «sfs-2018-1533».a14, «sfs-2018-1533».a15, «sfs-2018-1533».a16, «sfs-2018-1533».a17, «sfs-2018-1533».a18, «sfs-2018-1533».a19, «sfs-2018-1533».a20, «sfs-2018-1533».a21, «sfs-2018-1533».a22, «sfs-2018-1533».a23, «sfs-2018-1533».a24, «sfs-2018-1533».a25, «sfs-2018-1533».a26, «sfs-2018-1533».a27, «sfs-2018-1533».a28, «sfs-2018-1533».a29, «sfs-2018-1533».a30, «sfs-2018-1533».a31, «sfs-2018-1533».a32]⟩
 
-noncomputable def «sfs-2018-1545».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a8 : Art := ⟨"9", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a9 : Art := ⟨"10", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a10 : Art := ⟨"11", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a11 : Art := ⟨"12", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a12 : Art := ⟨"13", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a13 : Art := ⟨"14", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a14 : Art := ⟨"15", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a15 : Art := ⟨"16", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a16 : Art := ⟨"17", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a17 : Art := ⟨"18", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a18 : Art := ⟨"19", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1545».a19 : Art := ⟨"20", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1545».act : Act := ⟨"sfs-2018-1545", .inForce, 2018, [«sfs-2018-1545».a0, «sfs-2018-1545».a1, «sfs-2018-1545».a2, «sfs-2018-1545».a3, «sfs-2018-1545».a4, «sfs-2018-1545».a5, «sfs-2018-1545».a6, «sfs-2018-1545».a7, «sfs-2018-1545».a8, «sfs-2018-1545».a9, «sfs-2018-1545».a10, «sfs-2018-1545».a11, «sfs-2018-1545».a12, «sfs-2018-1545».a13, «sfs-2018-1545».a14, «sfs-2018-1545».a15, «sfs-2018-1545».a16, «sfs-2018-1545».a17, «sfs-2018-1545».a18, «sfs-2018-1545».a19]⟩
+noncomputable def «sfs-2018-1545».act : Act := ⟨"sfs-2018-1545", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1548».act : Act := ⟨"sfs-2018-1548", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1549».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1549».act : Act := ⟨"sfs-2018-1549", .inForce, 2018, [«sfs-2018-1549».a0]⟩
 
-noncomputable def «sfs-2018-1578».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1578».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1578».act : Act := ⟨"sfs-2018-1578", .inForce, 2018, [«sfs-2018-1578».a0, «sfs-2018-1578».a1, «sfs-2018-1578».a2, «sfs-2018-1578».a3, «sfs-2018-1578».a4, «sfs-2018-1578».a5, «sfs-2018-1578».a6]⟩
+noncomputable def «sfs-2018-1578».act : Act := ⟨"sfs-2018-1578", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1579».a0 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
 noncomputable def «sfs-2018-1579».a1 : Art := ⟨"22", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce)]⟩
@@ -1109,8 +918,7 @@ noncomputable def «sfs-2018-1579».a3 : Art := ⟨"25", .inForce, [("st-1", .in
 noncomputable def «sfs-2018-1579».a4 : Art := ⟨"56", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-2018-1579».act : Act := ⟨"sfs-2018-1579", .inForce, 2018, [«sfs-2018-1579».a0, «sfs-2018-1579».a1, «sfs-2018-1579».a2, «sfs-2018-1579».a3, «sfs-2018-1579».a4]⟩
 
-noncomputable def «sfs-2018-1580».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce)]⟩
-noncomputable def «sfs-2018-1580».act : Act := ⟨"sfs-2018-1580", .inForce, 2018, [«sfs-2018-1580».a0]⟩
+noncomputable def «sfs-2018-1580».act : Act := ⟨"sfs-2018-1580", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1589».act : Act := ⟨"sfs-2018-1589", .repealed, 2018, []⟩
 
@@ -1597,27 +1405,7 @@ noncomputable def «sfs-2018-1699».a39 : Art := ⟨"6:2", .inForce, [("st-1", .
 noncomputable def «sfs-2018-1699».a40 : Art := ⟨"6:3", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1699».act : Act := ⟨"sfs-2018-1699", .inForce, 2018, [«sfs-2018-1699».a0, «sfs-2018-1699».a1, «sfs-2018-1699».a2, «sfs-2018-1699».a3, «sfs-2018-1699».a4, «sfs-2018-1699».a5, «sfs-2018-1699».a6, «sfs-2018-1699».a7, «sfs-2018-1699».a8, «sfs-2018-1699».a9, «sfs-2018-1699».a10, «sfs-2018-1699».a11, «sfs-2018-1699».a12, «sfs-2018-1699».a13, «sfs-2018-1699».a14, «sfs-2018-1699».a15, «sfs-2018-1699».a16, «sfs-2018-1699».a17, «sfs-2018-1699».a18, «sfs-2018-1699».a19, «sfs-2018-1699».a20, «sfs-2018-1699».a21, «sfs-2018-1699».a22, «sfs-2018-1699».a23, «sfs-2018-1699».a24, «sfs-2018-1699».a25, «sfs-2018-1699».a26, «sfs-2018-1699».a27, «sfs-2018-1699».a28, «sfs-2018-1699».a29, «sfs-2018-1699».a30, «sfs-2018-1699».a31, «sfs-2018-1699».a32, «sfs-2018-1699».a33, «sfs-2018-1699».a34, «sfs-2018-1699».a35, «sfs-2018-1699».a36, «sfs-2018-1699».a37, «sfs-2018-1699».a38, «sfs-2018-1699».a39, «sfs-2018-1699».a40]⟩
 
-noncomputable def «sfs-2018-1720».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a8 : Art := ⟨"9", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a9 : Art := ⟨"10", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a10 : Art := ⟨"11", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a11 : Art := ⟨"12", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a12 : Art := ⟨"13", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a13 : Art := ⟨"14", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a14 : Art := ⟨"15", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a15 : Art := ⟨"16", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a16 : Art := ⟨"17", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a17 : Art := ⟨"18", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a18 : Art := ⟨"19", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-1720».a19 : Art := ⟨"20", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1720».act : Act := ⟨"sfs-2018-1720", .inForce, 2018, [«sfs-2018-1720».a0, «sfs-2018-1720».a1, «sfs-2018-1720».a2, «sfs-2018-1720».a3, «sfs-2018-1720».a4, «sfs-2018-1720».a5, «sfs-2018-1720».a6, «sfs-2018-1720».a7, «sfs-2018-1720».a8, «sfs-2018-1720».a9, «sfs-2018-1720».a10, «sfs-2018-1720».a11, «sfs-2018-1720».a12, «sfs-2018-1720».a13, «sfs-2018-1720».a14, «sfs-2018-1720».a15, «sfs-2018-1720».a16, «sfs-2018-1720».a17, «sfs-2018-1720».a18, «sfs-2018-1720».a19]⟩
+noncomputable def «sfs-2018-1720».act : Act := ⟨"sfs-2018-1720", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1738».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1738».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
@@ -1844,19 +1632,16 @@ noncomputable def «sfs-2018-1974».a8 : Art := ⟨"9", .inForce, [("st-1", .inF
 noncomputable def «sfs-2018-1974».a9 : Art := ⟨"10", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1974».act : Act := ⟨"sfs-2018-1974", .inForce, 2018, [«sfs-2018-1974».a0, «sfs-2018-1974».a1, «sfs-2018-1974».a2, «sfs-2018-1974».a3, «sfs-2018-1974».a4, «sfs-2018-1974».a5, «sfs-2018-1974».a6, «sfs-2018-1974».a7, «sfs-2018-1974».a8, «sfs-2018-1974».a9]⟩
 
-noncomputable def «sfs-2018-1978».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1978».act : Act := ⟨"sfs-2018-1978", .inForce, 2018, [«sfs-2018-1978».a0]⟩
+noncomputable def «sfs-2018-1978».act : Act := ⟨"sfs-2018-1978", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1981».act : Act := ⟨"sfs-2018-1981", .repealed, 2018, []⟩
 
-noncomputable def «sfs-2018-1990».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1990».act : Act := ⟨"sfs-2018-1990", .inForce, 2018, [«sfs-2018-1990».a0]⟩
+noncomputable def «sfs-2018-1990».act : Act := ⟨"sfs-2018-1990", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-1991».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-1991».act : Act := ⟨"sfs-2018-1991", .inForce, 2018, [«sfs-2018-1991».a0]⟩
 
-noncomputable def «sfs-2018-1992».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-1992».act : Act := ⟨"sfs-2018-1992", .inForce, 2018, [«sfs-2018-1992».a0]⟩
+noncomputable def «sfs-2018-1992».act : Act := ⟨"sfs-2018-1992", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-2014».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce)]⟩
 noncomputable def «sfs-2018-2014».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
@@ -1919,39 +1704,7 @@ noncomputable def «sfs-2018-2024».act : Act := ⟨"sfs-2018-2024", .inForce, 2
 noncomputable def «sfs-2018-2052».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2018-2052».act : Act := ⟨"sfs-2018-2052", .inForce, 2018, [«sfs-2018-2052».a0]⟩
 
-noncomputable def «sfs-2018-2053».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a3 : Art := ⟨"3a", .repealed, []⟩
-noncomputable def «sfs-2018-2053».a4 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce), ("st-1/p-9", .inForce), ("st-1/p-10", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a5 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a6 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a7 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a8 : Art := ⟨"8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a9 : Art := ⟨"9", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a10 : Art := ⟨"9a", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a11 : Art := ⟨"9b", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a12 : Art := ⟨"9c", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-2/p-3", .inForce), ("st-2/p-4", .inForce), ("st-2/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a13 : Art := ⟨"9d", .repealed, []⟩
-noncomputable def «sfs-2018-2053».a14 : Art := ⟨"10", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a15 : Art := ⟨"11", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a16 : Art := ⟨"12", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-3", .inForce), ("st-3/p-1", .inForce), ("st-3/p-2", .inForce), ("st-3/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a17 : Art := ⟨"13", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a18 : Art := ⟨"14", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a19 : Art := ⟨"15", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a20 : Art := ⟨"16", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a21 : Art := ⟨"17", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a22 : Art := ⟨"18", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a23 : Art := ⟨"19", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a24 : Art := ⟨"20", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a25 : Art := ⟨"21", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a26 : Art := ⟨"22", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a27 : Art := ⟨"23", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a28 : Art := ⟨"24", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a29 : Art := ⟨"25", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a30 : Art := ⟨"26", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce), ("st-1/p-8", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2018-2053».a31 : Art := ⟨"27", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2018-2053».act : Act := ⟨"sfs-2018-2053", .inForce, 2018, [«sfs-2018-2053».a0, «sfs-2018-2053».a1, «sfs-2018-2053».a2, «sfs-2018-2053».a3, «sfs-2018-2053».a4, «sfs-2018-2053».a5, «sfs-2018-2053».a6, «sfs-2018-2053».a7, «sfs-2018-2053».a8, «sfs-2018-2053».a9, «sfs-2018-2053».a10, «sfs-2018-2053».a11, «sfs-2018-2053».a12, «sfs-2018-2053».a13, «sfs-2018-2053».a14, «sfs-2018-2053».a15, «sfs-2018-2053».a16, «sfs-2018-2053».a17, «sfs-2018-2053».a18, «sfs-2018-2053».a19, «sfs-2018-2053».a20, «sfs-2018-2053».a21, «sfs-2018-2053».a22, «sfs-2018-2053».a23, «sfs-2018-2053».a24, «sfs-2018-2053».a25, «sfs-2018-2053».a26, «sfs-2018-2053».a27, «sfs-2018-2053».a28, «sfs-2018-2053».a29, «sfs-2018-2053».a30, «sfs-2018-2053».a31]⟩
+noncomputable def «sfs-2018-2053».act : Act := ⟨"sfs-2018-2053", .repealed, 2018, []⟩
 
 noncomputable def «sfs-2018-2069».act : Act := ⟨"sfs-2018-2069", .repealed, 2018, []⟩
 

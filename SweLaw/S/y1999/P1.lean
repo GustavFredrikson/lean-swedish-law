@@ -235,10 +235,7 @@ noncomputable def «sfs-1999-1354».act : Act := ⟨"sfs-1999-1354", .inForce, 1
 
 noncomputable def «sfs-1999-1365».act : Act := ⟨"sfs-1999-1365", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-1377».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-1377».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-1377».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-1377».act : Act := ⟨"sfs-1999-1377", .inForce, 1999, [«sfs-1999-1377».a0, «sfs-1999-1377».a1, «sfs-1999-1377».a2]⟩
+noncomputable def «sfs-1999-1377».act : Act := ⟨"sfs-1999-1377", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-1382».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1999-1382».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩

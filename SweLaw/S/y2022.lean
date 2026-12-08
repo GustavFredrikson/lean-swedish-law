@@ -1,6 +1,5 @@
 import SweLaw.S.y2022.P0
 import SweLaw.S.y2022.P1
-import SweLaw.S.y2022.P2
 import SweLaw.Kernel.Index
 
 namespace SweLaw.S.y2022

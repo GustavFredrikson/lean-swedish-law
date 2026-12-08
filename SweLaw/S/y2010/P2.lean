@@ -1338,16 +1338,7 @@ noncomputable def «sfs-2010-1138».act : Act := ⟨"sfs-2010-1138", .inForce, 2
 
 noncomputable def «sfs-2010-1155».act : Act := ⟨"sfs-2010-1155", .repealed, 2010, []⟩
 
-noncomputable def «sfs-2010-1157».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a1 : Art := ⟨"2", .repealed, []⟩
-noncomputable def «sfs-2010-1157».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».a8 : Art := ⟨"9", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2010-1157».act : Act := ⟨"sfs-2010-1157", .inForce, 2010, [«sfs-2010-1157».a0, «sfs-2010-1157».a1, «sfs-2010-1157».a2, «sfs-2010-1157».a3, «sfs-2010-1157».a4, «sfs-2010-1157».a5, «sfs-2010-1157».a6, «sfs-2010-1157».a7, «sfs-2010-1157».a8]⟩
+noncomputable def «sfs-2010-1157».act : Act := ⟨"sfs-2010-1157", .repealed, 2010, []⟩
 
 noncomputable def «sfs-2010-1164».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2010-1164».act : Act := ⟨"sfs-2010-1164", .inForce, 2010, [«sfs-2010-1164».a0]⟩

@@ -1,5 +1,4 @@
 import SweLaw.S.y2021.P0
-import SweLaw.S.y2021.P1
 import SweLaw.Kernel.Index
 
 namespace SweLaw.S.y2021

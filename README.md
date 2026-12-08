@@ -3,12 +3,12 @@
 The Swedish statute book (Svensk författningssamling, SFS) as Lean 4 code, so that a proof checker can verify what
 the statutes say about each other.
 
-The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **1,683
-references to repealed law in acts that are in force**, and proves each one. **607** of them are in provisions that
-still read as live law. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
+The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **919
+references to repealed or expired law in acts that are in force**, and proves each one. **300** of them are in
+provisions that still read as live law. These are reference anomalies, not proven legal contradictions. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
 repealed a year before the resolution act was written.
 
-Read [REPORT.md](REPORT.md) for the findings, ten clear examples, what they mean, and how reliable they are, or browse
+Read [REPORT.md](REPORT.md) for the findings, hand-checked examples, what they mean, and how reliable they are, or browse
 the interactive [Web Explorer](https://gustavfredrikson.github.io/lean-swedish-law/) (faults, blast radius, and
 statutory definitions).
 
@@ -27,7 +27,7 @@ These are kept strictly apart:
 
 - **Proved faults** ([`results/faults.csv`](results/faults.csv)). Given the reference as fixed rules read it, the Lean
   kernel proves that the cited act, paragraph or chapter is not in force. The theorem does not prove that the rules
-  read the words right. In a random sample of 80, they read it right in 78 (97.5%).
+  read the words right. In a fresh random sample of 50 live faults, they read it right in all 50.
 - **Unproved candidates** ([`results/candidates.jsonl`](results/candidates.jsonl)). References to a paragraph, stycke
   or punkt that is not in the text. Most are misreadings. They are not faults until a person checks them.
 - **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model. Any
@@ -38,10 +38,10 @@ These are kept strictly apart:
 | Layer | Where | What Lean checks |
 |---|---|---|
 | Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, reference and fault, with soundness lemmas |
-| Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
-| References | `SweLaw/R` (generated) | 87,797 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
-| Faults | `SweLaw/F` (generated) | 1,683 references to law that is no longer in force, each proved from the structure |
-| Definitions | `SweLaw/D` (generated) | 2,365 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,848 unique terms (258 defined across multiple acts), each proved to sit on an in-force stycke |
+| Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 4,732 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
+| References | `SweLaw/R` (generated) | 85,002 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
+| Faults | `SweLaw/F` (generated) | 919 references to law that is no longer in force, each proved from the structure |
+| Definitions | `SweLaw/D` (generated) | 2,296 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,809 unique terms (244 defined across multiple acts), each proved to sit on an in-force stycke |
 | Rules | `SweLaw/Rules` (handwritten) | End-to-end Rules-as-Code pilot: [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) linked to kernel-verified `Loc` coordinates, with 13 machine-checked theorems on entitlement, ceiling rounding, leap years, monotonicity, and the 20-day rest floor |
 | Time | `SweLaw/Time` (generated) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 11,437 SFS acts (`Date`, `inForceAt`, `TransitionalRule`), proved date-ordered via `decide +kernel` with historical handover theorems |
 
@@ -52,12 +52,14 @@ Lean's standard ones.
 
 | File | Holds |
 |---|---|
-| [`results/faults_live.csv`](results/faults_live.csv) | the 607 proved faults in provisions that still read as live law |
-| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 1,683 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, earlier law, treaty) |
+| [`results/faults_live.csv`](results/faults_live.csv) | the 300 proved faults in provisions that still read as live law |
+| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 919 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, redirected, past period, temporary act, earlier law, treaty) and a `checks` column |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of faults |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of faults |
-| [`results/definitions.csv`](results/definitions.csv) | 2,365 statutory definitions extracted by fixed rules, with quoted text, scope, and Lean module |
-| [`results/defined_terms.csv`](results/defined_terms.csv) | 1,848 unique defined terms ranked by how many distinct statutes define them (258 defined in 2+ acts) |
+| [`results/definitions.csv`](results/definitions.csv) | 2,296 statutory definitions extracted by fixed rules, with quoted text, scope, and Lean module |
+| [`results/defined_terms.csv`](results/defined_terms.csv) | 1,809 unique defined terms ranked by how many distinct statutes define them (244 defined in 2+ acts) |
+| [`results/redirects.csv`](results/redirects.csv) | general redirect rules found in the text, and the replaced acts they cover |
+| [`data/time_limits.csv`](data/time_limits.csv) | the "tidsbestämd" end date of each act in force, from Riksdagen open data (fetched 8 December 2026) |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
 

@@ -15,15 +15,26 @@ git status                                                    # nothing should h
 `tools/run_all.sh` runs these steps:
 
 1. `tools/sfs_parse.py` reads `laws.csv` and every paragraph file into `build/structure.jsonl`: acts, chapters,
-   paragraphs, stycken, punkter, and "har upphävts" statuses.
+   paragraphs, stycken, punkter, and "har upphävts" statuses. An act whose "tidsbestämd" date in
+   `data/time_limits.csv` has passed is read as no longer in force.
 2. `tools/sfs_refs.py` reads every cross-reference out of the words by fixed rules into `build/refs.jsonl`, and
    resolves each one against the structure.
 3. `tools/gen_lean.py` writes `SweLaw/S`, `SweLaw/R`, `SweLaw/F`, the fault lists and `results/summary.json`.
-4. `tools/classify.py` adds the `context` column (live, past period, temporary act, earlier law, treaty), and writes
-   `results/faults_live.csv`, `results/by_cited_act.csv` and `results/by_citing_act.csv`.
-5. `tools/sfs_defs.py` extracts statutory definitions into `SweLaw/D`, `SweLaw/Defs.lean`, `results/definitions.csv`
+4. `tools/redirects.py` finds general redirect rules ("Om det i lag eller annan författning hänvisas till ... som har
+   ersatts genom ...") and writes `results/redirects.csv`.
+5. `tools/classify.py` adds the `context` column (live, redirected, past period, temporary act, earlier law, treaty)
+   and the `checks` column, and writes `results/faults_live.csv`, `results/by_cited_act.csv` and
+   `results/by_citing_act.csv`.
+6. `tools/sfs_defs.py` extracts statutory definitions into `SweLaw/D`, `SweLaw/Defs.lean`, `results/definitions.csv`
    and `results/defined_terms.csv`.
-6. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
+7. `tools/sfs_time.py` writes the lifespans in `SweLaw/Time` and `results/temporal_faults.csv`, and
+   `tools/build_site.py` writes the data for the web explorer in `docs/`.
+8. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
+
+`data/time_limits.csv` is the one input that does not come from the sweden-law clone, because that source does not
+carry the field. It was fetched from Riksdagen's dokumentstatus records on 8 December 2026 with
+`tools/fetch_time_limits.py`, the only step that needs network access. It is committed, so the pipeline above runs
+offline.
 
 Every step is deterministic: the same source commit gives the same files, so `git status` after a run shows no
 changes.

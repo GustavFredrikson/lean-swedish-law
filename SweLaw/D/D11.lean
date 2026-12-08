@@ -2,7 +2,6 @@ import SweLaw.Kernel.Def
 import SweLaw.S.y1973
 import SweLaw.S.y1979
 import SweLaw.S.y1988
-import SweLaw.S.y1989
 import SweLaw.S.y1991
 import SweLaw.S.y1993
 import SweLaw.S.y1994
@@ -12,7 +11,6 @@ import SweLaw.S.y1997
 import SweLaw.S.y1998
 import SweLaw.S.y1999
 import SweLaw.S.y2000
-import SweLaw.S.y2002
 import SweLaw.S.y2005
 import SweLaw.S.y2006
 import SweLaw.S.y2007
@@ -33,80 +31,11 @@ import SweLaw.S.y2022
 import SweLaw.S.y2023
 import SweLaw.S.y2024
 import SweLaw.S.y2025
-import SweLaw.S.y2026
 
 namespace SweLaw.D.D11
 open SweLaw
 
 noncomputable def defs : List Def := [
-  ⟨"utvinningsavfall", .act, ⟨SweLaw.S.y2013.cat, 40, "sfs-2013-319", some 3, "4", "st-1", some 0⟩, "Med utvinningsavfall avses i denna förordning avfall som har uppkommit som en direkt följd av prospektering, utvinning eller bearbetning eller som en direkt följd av lagring av utvunnet material in..."⟩,
-  ⟨"utvinningsavfallsanläggning", .act, ⟨SweLaw.S.y2013.cat, 40, "sfs-2013-319", some 8, "9", "st-1", some 0⟩, "Med utvinningsavfallsanläggning avses i denna förordning ett avfallsmagasin, ett avfallsupplag eller ett annat område som är avsett för uppsamling eller bortskaffande av utvinningsavfall i fast ell..."⟩,
-  ⟨"utvinningsavfallsanläggnings strukturella integritet", .act, ⟨SweLaw.S.y2013.cat, 40, "sfs-2013-319", some 11, "12", "st-5", some 4⟩, "utvinningsavfallsanläggnings strukturella integritet: en utvinningsavfallsanläggnings förmåga att hålla kvar utvinningsavfall inom anläggningen på avsett sätt."⟩,
-  ⟨"utökat exportintyg", .act, ⟨SweLaw.S.y2021.cat, 105, "sfs-2021-988", some 2, "1:3", "st-2", some 4⟩, "I denna förordning avses med utökat exportintyg ett intyg som innehåller information utöver vad som anges i artikel 60 i förordning (EU) 2017/745 eller artikel 55 i förordning (EU) 2017/746. Förord..."⟩,
-  ⟨"va-anläggning", .act, ⟨SweLaw.S.y2006.cat, 47, "sfs-2006-412", some 1, "2", "st-5", some 4⟩, "va-anläggning: en anläggning som har till ändamål att tillgodose behov av vattentjänster för bostadshus eller annan bebyggelse,"⟩,
-  ⟨"va-installation", .act, ⟨SweLaw.S.y2006.cat, 47, "sfs-2006-412", some 1, "2", "st-11", some 10⟩, "va-installation: ledningar och därmed förbundna anordningar som inte ingår i en allmän va-anläggning men som har ordnats för en eller flera fastigheters vattenförsörjning eller avlopp och är koppla..."⟩,
-  ⟨"valfrihetssystem", .act, ⟨SweLaw.S.y2010.cat, 51, "sfs-2010-536", some 0, "1", "st-2", some 1⟩, "Med valfrihetssystem avses i denna lag ett förfarande med löpande annonsering efter leverantörer till ett system där den enskilde som ska nyttja en tjänst har rätt att välja den leverantör som ska..."⟩,
-  ⟨"valperiod", .act, ⟨SweLaw.S.y2014.cat, 72, "sfs-2014-801", some 2, "1:3", "st-2", some 1⟩, "- valperiod: Den period som motsvarar tiden från det att en nyvald riksdag har samlats till dess den närmast därefter valda riksdagen samlas."⟩,
-  ⟨"valuteringsdag", .act, ⟨SweLaw.S.y2010.cat, 72, "sfs-2010-751", some 4, "1:4", "st-49", some 48⟩, "valuteringsdag: den referenstidpunkt som används av en betaltjänstleverantör för att beräkna räntan på de medel som debiterats eller krediterats ett betalkonto. Lag (2026:1068)."⟩,
-  ⟨"vanadin", .act, ⟨SweLaw.S.y2013.cat, 31, "sfs-2013-253", some 14, "15", "st-12", some 11⟩, "vanadin: vanadin och vanadinföreningar uttryckt som vanadin."⟩,
-  ⟨"vapenmagasin", .act, ⟨SweLaw.S.y2026.cat, 45, "sfs-2026-408", some 8, "1:9", "st-1", some 0⟩, "Med vapenmagasin avses i denna lag ett löstagbart magasin för ett halvautomatiskt skjutvapen med centralantändning, under förutsättning att magasinet kan innehålla"⟩,
-  ⟨"vara", .act, ⟨SweLaw.S.y1989.cat, 178, "sfs-1989-978", some 2, "3", "st-1", some 0⟩, "Med vara avses i denna lag lösa saker, gas, elektrisk kraft och vatten."⟩,
-  ⟨"vara", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 293, "14:2", "st-4", some 3⟩, "vara: ett föremål som under produktionen får en särskild form, yta eller design, vilken i större utsträckning än dess kemiska sammansättning bestämmer dess funktion,"⟩,
-  ⟨"vara", .act, ⟨SweLaw.S.y2008.cat, 51, "sfs-2008-486", some 2, "3", "st-15", some 14⟩, "vara: lös sak, med eller utan digitala delar,"⟩,
-  ⟨"vara", .act, ⟨SweLaw.S.y2022.cat, 38, "sfs-2022-260", some 1, "1:2", "st-11", some 10⟩, "vara: lös sak, med eller utan digitala delar,"⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2021.cat, 114, "sfs-2021-1000", some 6, "7", "st-4", some 3⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2021.cat, 115, "sfs-2021-1001", some 14, "15", "st-4", some 3⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2021.cat, 112, "sfs-2021-998", some 10, "11", "st-4", some 3⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2021.cat, 113, "sfs-2021-999", some 6, "7", "st-4", some 3⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2022.cat, 120, "sfs-2022-1274", some 6, "1:7", "st-4", some 3⟩, "- vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2022.cat, 121, "sfs-2022-1276", some 10, "11", "st-2", some 1⟩, "- vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här,"⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2023.cat, 13, "sfs-2023-132", some 6, "7", "st-2", some 1⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här,"⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2023.cat, 14, "sfs-2023-133", some 5, "6", "st-2", some 1⟩, "vara etablerad i Sverige: att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här,"⟩,
-  ⟨"vara etablerad i sverige", .act, ⟨SweLaw.S.y2025.cat, 58, "sfs-2025-813", some 2, "3", "st-1", some 0⟩, "Med vara etablerad i Sverige avses i denna förordning att ha hemvist eller säte i Sverige och bedriva en yrkesmässig verksamhet här."⟩,
-  ⟨"vara med digitala delar", .act, ⟨SweLaw.S.y2008.cat, 51, "sfs-2008-486", some 2, "3", "st-16", some 15⟩, "vara med digitala delar: lös sak som är integrerad eller sammankopplad med ett digitalt innehåll eller en digital tjänst på ett sådant sätt att avsaknaden av det digitala innehållet eller den digit..."⟩,
-  ⟨"vara med digitala delar", .act, ⟨SweLaw.S.y2022.cat, 38, "sfs-2022-260", some 1, "1:2", "st-12", some 11⟩, "vara med digitala delar: lös sak som är integrerad eller sammankopplad med ett digitalt innehåll eller en digital tjänst på ett sådant sätt att avsaknaden av det digitala innehållet eller den digit..."⟩,
-  ⟨"varor", .act, ⟨SweLaw.S.y1993.cat, 230, "sfs-1993-1322", some 1, "2", "st-1", some 0⟩, "Med varor avses i denna förordning varor som inte är livsmedel och som tillhandahålls i näringsverksamhet och som är avsedda för konsumenter eller som kan antas komma att användas av konsumenter. F..."⟩,
-  ⟨"varor som innehåller kvicksilver", .act, ⟨SweLaw.S.y1998.cat, 130, "sfs-1998-944", some 13, "8", "st-2", some 1⟩, "Med varor som innehåller kvicksilver avses i denna förordning varor och utrustning där kvicksilver används eller har tillsatts. Förordning (2009:14)."⟩,
-  ⟨"vatten i övergångszon", .act, ⟨SweLaw.S.y2010.cat, 128, "sfs-2010-1341", some 2, "3", "st-2", some 1⟩, "vatten i övergångszon: ytvatten i närheten av flodutlopp som delvis är av salthaltig karaktär till följd av närheten till kustvatten men som på ett väsentligt sätt påverkas av sötvattenströmmar,"⟩,
-  ⟨"vattenanläggning", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 229, "11:4", "st-2", some 1⟩, "vattenanläggning: en anläggning, som har kommit till genom en vattenverksamhet, tillsammans med manöveranordningar som hör till en sådan anläggning,"⟩,
-  ⟨"vattenbruk", .chapter, ⟨SweLaw.S.y2013.cat, 29, "sfs-2013-251", some 30, "3:1", "st-1", some 0⟩, "Med vattenbruk avses i detta kapitel detsamma som i Europaparlamentets och rådets förordning (EU) nr 1380/2013 av den 11 december 2013 om den gemensamma fiskeripolitiken, om ändring av rådets föror..."⟩,
-  ⟨"vattenbruksföretag", .act, ⟨SweLaw.S.y2022.cat, 146, "sfs-2022-1461", some 3, "1:4", "st-15", some 14⟩, "- vattenbruksföretag: företag som bedriver vattenbruk, och"⟩,
-  ⟨"vattendrag", .act, ⟨SweLaw.S.y2022.cat, 184, "sfs-2022-1826", some 6, "1:7", "st-8", some 7⟩, "vattendrag: bäck, å, flod, älv, kanal eller damm."⟩,
-  ⟨"vattenförsörjning", .act, ⟨SweLaw.S.y2006.cat, 47, "sfs-2006-412", some 1, "2", "st-2", some 1⟩, "vattenförsörjning: tillhandahållande av vatten som är lämpligt för normal hushållsanvändning,"⟩,
-  ⟨"vattenmiljödirektivet", .act, ⟨SweLaw.S.y2010.cat, 128, "sfs-2010-1341", some 1, "2", "st-10", some 9⟩, "vattenmiljödirektivet: Europaparlamentets och rådets direktiv 2000/60/EG av den 23 oktober 2000 om upprättande av en ram för gemenskapens åtgärder på vattenpolitikens område, i lydelsen enligt komm..."⟩,
-  ⟨"vattenmyndighet", .act, ⟨SweLaw.S.y2008.cat, 24, "sfs-2008-218", some 1, "2", "st-1", some 0⟩, "Med vattenmyndighet avses i denna förordning detsamma som i 5 kap. 14 § miljöbalken."⟩,
-  ⟨"vattenområde", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 227, "11:2", "st-2", some 1⟩, "vattenområde: ett område som täcks av vatten vid högsta förutsebara vattenstånd, och"⟩,
-  ⟨"vattenområde", .chapter, ⟨SweLaw.S.y2013.cat, 29, "sfs-2013-251", some 31, "3:2", "st-1", some 0⟩, "Med vattenområde avses i detta kapitel detsamma som i 11 kap. 2 § miljöbalken. Förordning (2025:842)."⟩,
-  ⟨"vattenreglering", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 230, "11:5", "st-3", some 2⟩, "vattenreglering: ändring av vattenföringen i ett vattendrag till förmån för annan vattenverksamhet, och"⟩,
-  ⟨"vattenskoter", .act, ⟨SweLaw.S.y1993.cat, 182, "sfs-1993-1053", some 0, "1", "st-1", some 0⟩, "Med vattenskoter avses i denna förordning en farkost vars längd understiger fyra meter och som 1. har en förbränningsmotor med ett vattenjetaggregat som främsta drivkälla och 2. har utformats för a..."⟩,
-  ⟨"vattenskoter", .act, ⟨SweLaw.S.y2021.cat, 65, "sfs-2021-626", some 1, "2", "st-1", some 0⟩, "Med vattenskoter avses i denna lag en vattenfarkost vars skrovlängd understiger fyra meter och som 1. har ett vattenjetaggregat som främsta drivkälla, och 2. har utformats för att framföras av en e..."⟩,
-  ⟨"vattentjänster", .act, ⟨SweLaw.S.y2006.cat, 47, "sfs-2006-412", some 1, "2", "st-4", some 3⟩, "vattentjänster: vattenförsörjning och avlopp (va),"⟩,
-  ⟨"vattentäkt", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 230, "11:5", "st-2", some 1⟩, "vattentäkt: bortledande av ytvatten eller grundvatten för vattenförsörjning, värmeutvinning eller bevattning,"⟩,
-  ⟨"vattenverksamhet", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 228, "11:3", "st-1", some 0⟩, "Med vattenverksamhet avses i detta kapitel 1. uppförande, ändring, lagning eller utrivning av en anläggning i ett vattenområde, 2. fyllning eller pålning i ett vattenområde, 3. bortledande av vatte..."⟩,
-  ⟨"vattenverksamhet för produktion av vattenkraftsel", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 231, "11:6", "st-1", some 0⟩, "Med vattenverksamhet för produktion av vattenkraftsel avses i detta kapitel en vattenverksamhet som innebär vattenreglering, vattenbortledning, vattenöverledning eller annan påverkan på vattnets fl..."⟩,
-  ⟨"vattenöverledning", .chapter, ⟨SweLaw.S.y1998.cat, 107, "sfs-1998-808", some 230, "11:5", "st-4", some 3⟩, "vattenöverledning: vattenreglering genom överföring av ytvatten från ett vattenområde till ett annat."⟩,
-  ⟨"ventilationssystem", .act, ⟨SweLaw.S.y2006.cat, 108, "sfs-2006-985", some 2, "3", "st-9", some 8⟩, "ventilationssystem: ett installationssystem som tillför utomhusluft naturligt eller mekaniskt till ett utrymme, och"⟩,
-  ⟨"verifieringsförordningen", .act, ⟨SweLaw.S.y2020.cat, 120, "sfs-2020-1180", some 3, "1:4", "st-3", some 2⟩, "verifieringsförordningen: kommissionens genomförandeförordning (EU) 2018/2067 av den 19 december 2018 om verifiering av uppgifter och ackreditering av kontrollörer i enlighet med Europaparlamentets..."⟩,
-  ⟨"verifikation", .act, ⟨SweLaw.S.y2018.cat, 59, "sfs-2018-597", some 7, "2:3", "st-1", some 0⟩, "Med verifikation avses i denna lag de uppgifter som dokumenterar en ekonomisk händelse eller en vidtagen justering i bokföringen."⟩,
-  ⟨"verkligt värde", .chapter, ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 411, "17:2", "st-2", some 1⟩, "Med verkligt värde avses i detta kapitel detsamma som i 4 kap. 14 a § andra stycket årsredovisningslagen."⟩,
-  ⟨"verkligt värde", .chapter, ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 709, "24a:7", "st-1", some 0⟩, "Med verkligt värde avses i detta kapitel detsamma som i 4 kap. 14 a § andra stycket årsredovisningslagen (1995:1554). Lag (2018:1206)."⟩,
-  ⟨"verksamhet eller åtgärd för förnybar energi", .act, ⟨SweLaw.S.y2005.cat, 48, "sfs-2005-403", some 13, "1:8b", "st-1", some 0⟩, "Med verksamhet eller åtgärd för förnybar energi avses i denna lag detsamma som i lagen (2026:399) om verksamheter och åtgärder för förnybar energi. Lag (2026:405)."⟩,
-  ⟨"verksamhet eller åtgärd för förnybar energi", .act, ⟨SweLaw.S.y2006.cat, 125, "sfs-2006-1043", some 2, "2a", "st-4", some 3⟩, "verksamhet eller åtgärd för förnybar energi: detsamma som i lagen (2026:399) om verksamheter och åtgärder för förnybar energi. Förordning (2026:1048)."⟩,
-  ⟨"verksamhet eller åtgärd för förnybar energi", .act, ⟨SweLaw.S.y2026.cat, 44, "sfs-2026-399", some 4, "5", "st-1", some 0⟩, "Med verksamhet eller åtgärd för förnybar energi avses i denna lag en verksamhet eller en åtgärd som 1. innebär uppförande eller drift av a) en anläggning för produktion av förnybar energi, eller b)..."⟩,
-  ⟨"verksamhet med joniserande strålning", .act, ⟨SweLaw.S.y2018.cat, 43, "sfs-2018-396", some 6, "1:7", "st-1", some 0⟩, "Med verksamhet med joniserande strålning avses i denna lag att 1. tillverka, använda, lagra, bearbeta, återvinna, bortskaffa, förvärva, inneha, transportera, upplåta, saluföra, överlåta, till Sveri..."⟩,
-  ⟨"verksamhetsbidrag", .act, ⟨SweLaw.S.y2010.cat, 180, "sfs-2010-2008", some 2, "3", "st-7", some 6⟩, "verksamhetsbidrag: bidrag som ges till stöd för en specifik verksamhet efter särskild prövning och är förenat med resultatkrav."⟩,
-  ⟨"verksamhetsbidrag", .act, ⟨SweLaw.S.y2021.cat, 3, "sfs-2021-12", some 3, "4", "st-5", some 4⟩, "verksamhetsbidrag: bidrag som ges till stöd för en specifik verksamhet efter särskild prövning och som är förenat med resultatkrav."⟩,
-  ⟨"verksamhetsområde", .act, ⟨SweLaw.S.y2006.cat, 47, "sfs-2006-412", some 1, "2", "st-8", some 7⟩, "verksamhetsområde: det geografiska område inom vilket en eller flera vattentjänster har ordnats eller ska ordnas genom en allmän va-anläggning,"⟩,
-  ⟨"verksamhetspoäng", .act, ⟨SweLaw.S.y2011.cat, 129, "sfs-2011-1108", some 6, "2:1", "st-1", some 0⟩, "Med verksamhetspoäng avses i denna förordning ett mått på studieomfattningen eller valideringen inom kommunal vuxenutbildning. Förordning (2026:315)."⟩,
-  ⟨"verksamhetsutvecklingsbidrag", .act, ⟨SweLaw.S.y2016.cat, 169, "sfs-2016-1367", some 16, "13", "st-1", some 0⟩, "Med verksamhetsutvecklingsbidrag avses i denna förordning bidrag för att 1. anpassa en allmän samlingslokal, eller utomhusmiljön i nära anslutning till lokalen, till ungdomsverksamhet inom kultur-..."⟩,
-  ⟨"verksamhetsutövare", .act, ⟨SweLaw.S.y2020.cat, 119, "sfs-2020-1173", some 6, "5", "st-1", some 0⟩, "Med verksamhetsutövare avses i denna lag varje fysisk eller juridisk person som 1. i fråga om en anläggning eller en flygverksamhet a) driver verksamheten eller innehar anläggningen eller på annat..."⟩,
-  ⟨"verksamhetsändringsförordningen", .act, ⟨SweLaw.S.y2020.cat, 120, "sfs-2020-1180", some 3, "1:4", "st-6", some 5⟩, "verksamhetsändringsförordningen: kommissionens genomförandeförordning (EU) 2019/1842 av den 31 oktober 2019 om tillämpningsföreskrifter för Europaparlamentets och rådets direktiv 2003/87/EG vad gäl..."⟩,
-  ⟨"veterinär verksamhet", .act, ⟨SweLaw.S.y2025.cat, 39, "sfs-2025-683", some 1, "2", "st-1", some 0⟩, "Med veterinär verksamhet avses i denna förordning 1. beredskap för utbrott av smittsamma djursjukdomar, och 2. hälso- och sjukvård för alla djur i människans vård."⟩,
-  ⟨"vidarebosättningsförordningen", .act, ⟨SweLaw.S.y2005.cat, 83, "sfs-2005-716", some 6, "1:3c", "st-5", some 4⟩, "- vidarebosättningsförordningen: Europaparlamentets och rådets förordning (EU) 2024/1350 av den 14 maj 2024 om inrättande av en unionsram för vidarebosättning och inresa av humanitära skäl samt om..."⟩,
-  ⟨"viltvård", .act, ⟨SweLaw.S.y2021.cat, 3, "sfs-2021-12", some 3, "4", "st-3", some 2⟩, "viltvård: åtgärder som är förenliga med 4 § jaktlagen (1987:259),"⟩,
-  ⟨"virkesmätning", .act, ⟨SweLaw.S.y2005.cat, 143, "sfs-2005-1137", some 6, "7", "st-1", some 0⟩, "Med virkesmätning avses i denna lag att virkets volym och beskaffenhet bestäms."⟩,
-  ⟨"vis-förordningen", .act, ⟨SweLaw.S.y2005.cat, 83, "sfs-2005-716", some 16, "1:4g", "st-1", some 0⟩, "/Träder i kraft I:den dag som regeringen bestämmer/ Med VIS-förordningen avses i denna lag Europaparlamentets och rådets förordning (EG) nr 767/2008 av den 9 juli 2008 om Informationssystemet för v..."⟩,
-  ⟨"vissa särskilda utbildningsformer", .act, ⟨SweLaw.S.y2007.cat, 339, "sfs-2007-1436", some 2, "3", "st-3", some 2⟩, "vissa särskilda utbildningsformer: utbildning vid särskilda ungdomshem, särskild undervisning för elever som vårdas på sjukhus eller en institution som är knuten till ett sjukhus och internationell..."⟩,
   ⟨"vrak", .chapter, ⟨SweLaw.S.y1994.cat, 157, "sfs-1994-1009", some 206, "11a:1", "st-2", some 1⟩, "vrak:"⟩,
   ⟨"väg", .act, ⟨SweLaw.S.y2006.cat, 48, "sfs-2006-418", some 1, "2", "st-3", some 2⟩, "väg: en sådan väg, gata eller annan led som allmänt används för trafik med motorfordon,"⟩,
   ⟨"väg", .act, ⟨SweLaw.S.y2007.cat, 252, "sfs-2007-1157", some 3, "1:4", "st-4", some 3⟩, "väg: sådan väg, gata, torg och annan led eller plats som allmänt används för trafik med motorfordon."⟩,
@@ -192,7 +121,6 @@ noncomputable def defs : List Def := [
   ⟨"öppenvårdsapotek", .act, ⟨SweLaw.S.y2009.cat, 56, "sfs-2009-367", some 2, "3", "st-1", some 0⟩, "Med öppenvårdsapotek avses i denna lag en sådan inrättning för detaljhandel med läkemedel som bedrivs med tillstånd enligt 2 kap. 1 § lagen (2009:366) om handel med läkemedel."⟩,
   ⟨"öppenvårdsapotek", .act, ⟨SweLaw.S.y2009.cat, 83, "sfs-2009-730", some 4, "4", "st-3", some 2⟩, "Med öppenvårdsapotek avses i denna lag en sådan inrättning för detaljhandel med läkemedel som bedrivs med tillstånd enligt 2 kap. 1 § lagen (2009:366) om handel med läkemedel."⟩,
   ⟨"öppenvårdsapotek", .act, ⟨SweLaw.S.y2016.cat, 53, "sfs-2016-526", some 1, "2", "st-2", some 1⟩, "Med öppenvårdsapotek avses i denna lag en inrättning för detaljhandel med läkemedel som bedrivs med tillstånd enligt 2 kap. 1 § lagen (2009:366) om handel med läkemedel."⟩,
-  ⟨"östersjöområdet", .act, ⟨SweLaw.S.y2002.cat, 56, "sfs-2002-569", some 1, "2", "st-1", some 0⟩, "Med Östersjöområdet avses i denna förordning 1. vatten i ICES-område III d såsom detta beskrivs i bilaga 3 till rådets förordning (EEG) nr 3880/91 om avlämnande av statistikuppgifter om nominell få..."⟩,
   ⟨"östersjöområdet", .act, ⟨SweLaw.S.y2011.cat, 157, "sfs-2011-1494", some 2, "3", "st-1", some 0⟩, "Med Östersjöområdet avses i denna förordning 1. vatten i ICES statistiska delsektioner 24-32 (BAL 24-BAL 32) såsom dessa beskrivs i bilaga III till Europaparlamentets och rådets förordning (EG) nr..."⟩,
   ⟨"östersjöområdet", .act, ⟨SweLaw.S.y2014.cat, 59, "sfs-2014-509", some 6, "7", "st-1", some 0⟩, "Med Östersjöområdet avses i denna förordning allt vattenområde i den egentliga Östersjön, Bottniska viken och Finska viken samt inloppet till Östersjön upp till latitudparallellen genom Skagen i Sk..."⟩,
   ⟨"överföring av naturgas", .act, ⟨SweLaw.S.y2005.cat, 48, "sfs-2005-403", some 5, "1:6", "st-1", some 0⟩, "Med överföring av naturgas avses i denna lag överföring av naturgas för annans räkning genom såväl transmissionsledningar som distributionsledningar."⟩,
