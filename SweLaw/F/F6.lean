@@ -1,9 +1,9 @@
 import SweLaw.Kernel.Fault
 import SweLaw.S.d1920
-import SweLaw.S.d1930
 import SweLaw.S.d1940
 import SweLaw.S.d1950
 import SweLaw.S.d1960
+import SweLaw.S.y1970
 import SweLaw.S.y1972
 import SweLaw.S.y1973
 import SweLaw.S.y1974
@@ -29,6 +29,13 @@ namespace SweLaw.F.F6
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"09d88b4742a2", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-6", some 5⟩, "renhållningslagen (1979:596)", .actInactive SweLaw.S.y1979.cat 91 "sfs-1979-596", "SFS 1990:23 stycke 6 cites Renhållningslag (1979:596), which is repealed."⟩,
+  ⟨"1ab6480b5fe8", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-7", some 6⟩, "lagen (1981:1354)", .actInactive SweLaw.S.y1981.cat 149 "sfs-1981-1354", "SFS 1990:23 stycke 7 cites Lag (1981:1354) om allmänna värmesystem, which is repealed."⟩,
+  ⟨"2399bd8474fa", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-5", some 4⟩, "lagen (1970:244)", .actInactive SweLaw.S.y1970.cat 21 "sfs-1970-244", "SFS 1990:23 stycke 5 cites Lag (1970:244) om allmänna vatten och avloppsanläggningar, which is repealed."⟩,
+  ⟨"348f38242bb9", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-8", some 7⟩, "räddningstjänstlagen (1986:1102)", .actInactive SweLaw.S.y1986.cat 168 "sfs-1986-1102", "SFS 1990:23 stycke 8 cites Räddningstjänstlag (1986:1102), which is repealed."⟩,
+  ⟨"bd45954f6e2d", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-9", some 8⟩, "plan- och bygglagen (1987:10)", .actInactive SweLaw.S.y1987.cat 4 "sfs-1987-10", "SFS 1990:23 stycke 9 cites Plan- och bygglag (1987:10), which is repealed."⟩,
+  ⟨"df0a4d6dd174", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-11", some 10⟩, "förordningen (1990:24)", .actInactive SweLaw.S.y1990.cat 6 "sfs-1990-24", "SFS 1990:23 stycke 11 cites Förordning (1990:24) om allmänt pris- och hyresstopp, which is repealed."⟩,
+  ⟨"0ab4808d6454", .refToInactive, ⟨SweLaw.S.y1990.cat, 37, "sfs-1990-248", some 2, "3", "st-1", some 0⟩, "12 § lagen (1987:1069)", .actInactive SweLaw.S.y1987.cat 179 "sfs-1987-1069", "3 § SFS 1990:248 stycke 1 cites Lag (1987:1069) om tullfrihet m.m., which is repealed."⟩,
   ⟨"c0df54ccb9be", .refToInactive, ⟨SweLaw.S.y1990.cat, 37, "sfs-1990-248", some 1, "2", "st-1", some 0⟩, "6 § första stycket tullfrihetsförordningen (1987:1289)", .actInactive SweLaw.S.y1987.cat 214 "sfs-1987-1289", "2 § SFS 1990:248 stycke 1 cites Tullfrihetsförordning (1987:1289), which is repealed."⟩,
   ⟨"ee847d443a69", .refToInactive, ⟨SweLaw.S.y1990.cat, 7, "sfs-1990-38", some 0, "ingress", "st-1", some 0⟩, "3 § förordningen (1983:944)", .actInactive SweLaw.S.y1983.cat 114 "sfs-1983-944", "SFS 1990:38 stycke 1 cites Förordning (1983:944) om statsbidrag till kommunerna för stöd och hjälp i boendet, which is repealed."⟩,
   ⟨"b8df9f3b8b5e", .refToInactive, ⟨SweLaw.S.y1990.cat, 69, "sfs-1990-561", some 0, "1", "st-1", some 0⟩, "7 § andra stycket narkotikastrafflagen (1968:649)", .actInactive SweLaw.S.d1960.cat 470 "sfs-1968-649", "1 § SFS 1990:561 stycke 1 cites Förordning (1968:649) om vissa föreskrifter om tjänstebostäder för präster, which is repealed."⟩,
@@ -44,8 +51,8 @@ noncomputable def faults : List Fault := [
   ⟨"ce3f6b0eff87", .refToInactive, ⟨SweLaw.S.y1990.cat, 133, "sfs-1990-928", some 7, "7", "st-1", some 0⟩, "förordningen (1984:683)", .actInactive SweLaw.S.y1984.cat 120 "sfs-1984-683", "7 § SFS 1990:928 stycke 1 cites Förordning (1984:683) om statlig ersättning för mottagande av flyktingar och vissa andra utlänningar, which is repealed."⟩,
   ⟨"07bdc040a315", .refToInactive, ⟨SweLaw.S.y1991.cat, 0, "sfs-1991-1", some 0, "ingress", "st-15", some 14⟩, "8 § i skrivmaterielkungörelsen (1964:504)", .actInactive SweLaw.S.d1960.cat 209 "sfs-1964-504", "SFS 1991:1 stycke 15 cites Kungörelse (1964:504) om användning av skrivmateriel i statlig verksamhet (skrivmaterielkungörelse), which is repealed."⟩,
   ⟨"dd34ecb61a51", .refToInactive, ⟨SweLaw.S.y1991.cat, 0, "sfs-1991-1", some 0, "ingress", "st-1", some 0⟩, "skrivmaterielkungörelsen (1964:504)", .actInactive SweLaw.S.d1960.cat 209 "sfs-1964-504", "SFS 1991:1 stycke 1 cites Kungörelse (1964:504) om användning av skrivmateriel i statlig verksamhet (skrivmaterielkungörelse), which is repealed."⟩,
-  ⟨"0eb7aecd1e1f", .refToInactive, ⟨SweLaw.S.y1991.cat, 136, "sfs-1991-1136", some 7, "5", "st-1", some 0⟩, "sjukvårdslagen (1982:763)", .actInactive SweLaw.S.y1982.cat 116 "sfs-1982-763", "5 § SFS 1991:1136 stycke 1 cites Hälso- och sjukvårdslag (1982:763), which is repealed."⟩,
-  ⟨"1e6171cea883", .refToInactive, ⟨SweLaw.S.y1991.cat, 136, "sfs-1991-1136", some 1, "2", "st-1", some 0⟩, "sjukvårdslagen (1982:763)", .actInactive SweLaw.S.y1982.cat 116 "sfs-1982-763", "2 § SFS 1991:1136 stycke 1 cites Hälso- och sjukvårdslag (1982:763), which is repealed."⟩,
+  ⟨"0eb7aecd1e1f", .refToInactive, ⟨SweLaw.S.y1991.cat, 136, "sfs-1991-1136", some 7, "5", "st-1", some 0⟩, "hälso- och sjukvårdslagen (1982:763)", .actInactive SweLaw.S.y1982.cat 116 "sfs-1982-763", "5 § SFS 1991:1136 stycke 1 cites Hälso- och sjukvårdslag (1982:763), which is repealed."⟩,
+  ⟨"1e6171cea883", .refToInactive, ⟨SweLaw.S.y1991.cat, 136, "sfs-1991-1136", some 1, "2", "st-1", some 0⟩, "hälso- och sjukvårdslagen (1982:763)", .actInactive SweLaw.S.y1982.cat 116 "sfs-1982-763", "2 § SFS 1991:1136 stycke 1 cites Hälso- och sjukvårdslag (1982:763), which is repealed."⟩,
   ⟨"f3e0139eb046", .refToInactive, ⟨SweLaw.S.y1991.cat, 147, "sfs-1991-1200", some 2, "3", "st-1", some 0⟩, "förordningen (1981:673)", .actInactive SweLaw.S.y1981.cat 92 "sfs-1981-673", "3 § SFS 1991:1200 stycke 1 cites Förordning (1981:673) med vissa bestämmelser för statlig myndighets affärsdrivande verksamhet i utlandet, which is repealed."⟩,
   ⟨"811dd8811cfb", .refToInactive, ⟨SweLaw.S.y1991.cat, 17, "sfs-1991-123", some 0, "ingress", "st-1", some 0⟩, "10 § lagen (1985:635)", .actInactive SweLaw.S.y1985.cat 113 "sfs-1985-635", "SFS 1991:123 stycke 1 cites Lag (1985:635) om försörjningsberedskap på naturgasområdet, which is repealed."⟩,
   ⟨"f1a724244166", .refToInactive, ⟨SweLaw.S.y1991.cat, 17, "sfs-1991-123", some 0, "ingress", "st-1", some 0⟩, "9 § lagen (1984:1049)", .actInactive SweLaw.S.y1984.cat 173 "sfs-1984-1049", "SFS 1991:123 stycke 1 cites Lag (1984:1049) om beredskapslagring av olja och kol, which is repealed."⟩,
@@ -121,14 +128,7 @@ noncomputable def faults : List Fault := [
   ⟨"8863d13107aa", .refToInactive, ⟨SweLaw.S.y1992.cat, 51, "sfs-1992-284", some 2, "3", "st-1", some 0⟩, "9 och 20 §§ förordningen (1985:439)", .actInactive SweLaw.S.y1985.cat 71 "sfs-1985-439", "3 § SFS 1992:284 stycke 1 cites Förordning (1985:439) om statligt stöd till yrkesfisket m. m., which is repealed."⟩,
   ⟨"e6f19bf3a85e", .refToInactive, ⟨SweLaw.S.y1992.cat, 51, "sfs-1992-284", some 1, "2", "st-2", some 1⟩, "27 § förordningen (1985:439)", .actInactive SweLaw.S.y1985.cat 71 "sfs-1985-439", "2 § SFS 1992:284 stycke 2 cites Förordning (1985:439) om statligt stöd till yrkesfisket m. m., which is repealed."⟩,
   ⟨"d5f45dd940e1", .refToInactive, ⟨SweLaw.S.y1992.cat, 52, "sfs-1992-285", some 71, "59", "st-1", some 0⟩, "6 kap. 8 § gruvlagen (1974:342)", .actInactive SweLaw.S.y1974.cat 44 "sfs-1974-342", "59 § SFS 1992:285 stycke 1 cites Gruvlag (1974:342), which is repealed."⟩,
-  ⟨"ba12ca296333", .refToInactive, ⟨SweLaw.S.y1992.cat, 62, "sfs-1992-320", some 1, "2", "st-1", some 0⟩, "2 kap. 1 § lagen (1981:691)", .actInactive SweLaw.S.y1981.cat 96 "sfs-1981-691", "2 § SFS 1992:320 stycke 1 cites Lag (1981:691) om socialavgifter, which is repealed."⟩,
-  ⟨"ceaeec248d87", .refToInactive, ⟨SweLaw.S.y1992.cat, 62, "sfs-1992-320", some 0, "1", "st-1", some 0⟩, "4 kap. 10 § lagen (1981:691)", .actInactive SweLaw.S.y1981.cat 96 "sfs-1981-691", "1 § SFS 1992:320 stycke 1 cites Lag (1981:691) om socialavgifter, which is repealed."⟩,
-  ⟨"b9cd0cfbcd24", .refToInactive, ⟨SweLaw.S.y1992.cat, 66, "sfs-1992-360", some 0, "ingress", "st-1", some 0⟩, "lagen (1939:608)", .actInactive SweLaw.S.d1930.cat 112 "sfs-1939-608", "SFS 1992:360 stycke 1 cites Lag (1939:608) om enskilda vägar, which is repealed."⟩,
-  ⟨"ff2bd0d4d133", .refToInactive, ⟨SweLaw.S.y1992.cat, 6, "sfs-1992-47", some 0, "ingress", "st-1", some 0⟩, "frihandelsförordningen (1987:1185)", .actInactive SweLaw.S.y1987.cat 199 "sfs-1987-1185", "SFS 1992:47 stycke 1 cites Frihandelsförordning (1987:1185), which is repealed."⟩,
-  ⟨"f6f6548ef091", .refToInactive, ⟨SweLaw.S.y1992.cat, 7, "sfs-1992-48", some 0, "ingress", "st-1", some 0⟩, "frihandelsförordningen (1987:1185)", .actInactive SweLaw.S.y1987.cat 199 "sfs-1987-1185", "SFS 1992:48 stycke 1 cites Frihandelsförordning (1987:1185), which is repealed."⟩,
-  ⟨"377711ef6533", .refToInactive, ⟨SweLaw.S.y1992.cat, 95, "sfs-1992-589", some 0, "ingress", "st-2", some 1⟩, "lagen (1992:138)", .actInactive SweLaw.S.y1992.cat 24 "sfs-1992-138", "SFS 1992:589 stycke 2 cites Lag (1992:138) om tillämpning av avtal mellan Sverige, Norge och EEG om civil luftfart, which is repealed."⟩,
-  ⟨"27be8a581065", .refToInactive, ⟨SweLaw.S.y1992.cat, 0, "sfs-1992-6", some 0, "ingress", "st-1", some 0⟩, "1 § lagen (1991:435)", .actInactive SweLaw.S.y1991.cat 55 "sfs-1991-435", "SFS 1992:6 stycke 1 cites Lag (1991:435) med vissa bestämmelser om internationellt samarbete på brottmålsområdet, which is repealed."⟩,
-  ⟨"468d1ade4220", .refToInactive, ⟨SweLaw.S.y1992.cat, 0, "sfs-1992-6", some 0, "ingress", "st-3", some 2⟩, "2 § lagen (1991:435)", .actInactive SweLaw.S.y1991.cat 55 "sfs-1991-435", "SFS 1992:6 stycke 3 cites Lag (1991:435) med vissa bestämmelser om internationellt samarbete på brottmålsområdet, which is repealed."⟩]
+  ⟨"ba12ca296333", .refToInactive, ⟨SweLaw.S.y1992.cat, 62, "sfs-1992-320", some 1, "2", "st-1", some 0⟩, "2 kap. 1 § lagen (1981:691)", .actInactive SweLaw.S.y1981.cat 96 "sfs-1981-691", "2 § SFS 1992:320 stycke 1 cites Lag (1981:691) om socialavgifter, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

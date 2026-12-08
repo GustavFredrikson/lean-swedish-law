@@ -3,6 +3,7 @@ import SweLaw.S.d1920
 import SweLaw.S.d1940
 import SweLaw.S.d1960
 import SweLaw.S.y1973
+import SweLaw.S.y1976
 import SweLaw.S.y1981
 import SweLaw.S.y1983
 import SweLaw.S.y1984
@@ -13,7 +14,6 @@ import SweLaw.S.y1989
 import SweLaw.S.y1990
 import SweLaw.S.y1991
 import SweLaw.S.y1992
-import SweLaw.S.y1993
 import SweLaw.S.y1994
 import SweLaw.S.y1995
 import SweLaw.S.y1996
@@ -24,12 +24,31 @@ import SweLaw.S.y2001
 import SweLaw.S.y2002
 import SweLaw.S.y2003
 import SweLaw.S.y2007
-import SweLaw.S.y2017
 
 namespace SweLaw.F.F10
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"5e5fe2c86044", .refToInactive, ⟨SweLaw.S.y1997.cat, 25, "sfs-1997-159", some 11, "12", "st-6", some 8⟩, "8 kap. 3 § tredje stycket vallagen", .actInactive SweLaw.S.y1997.cat 23 "sfs-1997-157", "12 § SFS 1997:159 stycke 6 cites Vallag (1997:157), which is repealed."⟩,
+  ⟨"66cab96e0a4e", .refToInactive, ⟨SweLaw.S.y1997.cat, 25, "sfs-1997-159", some 11, "12", "st-1", some 0⟩, "vallagen (1997:157)", .actInactive SweLaw.S.y1997.cat 23 "sfs-1997-157", "12 § SFS 1997:159 stycke 1 cites Vallag (1997:157), which is repealed."⟩,
+  ⟨"81dd658fba8a", .refToInactive, ⟨SweLaw.S.y1997.cat, 25, "sfs-1997-159", some 0, "1", "st-2", some 1⟩, "vallagen (1997:157)", .actInactive SweLaw.S.y1997.cat 23 "sfs-1997-157", "1 § SFS 1997:159 stycke 2 cites Vallag (1997:157), which is repealed."⟩,
+  ⟨"ec3ccbf8628d", .refToInactive, ⟨SweLaw.S.y1997.cat, 25, "sfs-1997-159", some 11, "12", "st-2", some 1⟩, "17 kap. 3-7 §§ vallagen", .actInactive SweLaw.S.y1997.cat 23 "sfs-1997-157", "12 § SFS 1997:159 stycke 2 cites Vallag (1997:157), which is repealed."⟩,
+  ⟨"fd9da9a88599", .refToInactive, ⟨SweLaw.S.y1997.cat, 25, "sfs-1997-159", some 10, "11", "st-3", some 2⟩, "vallagen (1997:157)", .actInactive SweLaw.S.y1997.cat 23 "sfs-1997-157", "11 § SFS 1997:159 stycke 3 cites Vallag (1997:157), which is repealed."⟩,
+  ⟨"bb459ba0b2b9", .refToInactive, ⟨SweLaw.S.y1997.cat, 30, "sfs-1997-190", some 0, "ingress", "st-1", some 0⟩, "9 § lagen (1984:1049)", .actInactive SweLaw.S.y1984.cat 173 "sfs-1984-1049", "SFS 1997:190 stycke 1 cites Lag (1984:1049) om beredskapslagring av olja och kol, which is repealed."⟩,
+  ⟨"c20374405b50", .refToInactive, ⟨SweLaw.S.y1997.cat, 36, "sfs-1997-223", some 0, "ingress", "st-1", some 0⟩, "lagen (1976:891)", .actInactive SweLaw.S.y1976.cat 98 "sfs-1976-891", "SFS 1997:223 stycke 1 cites Lag (1976:891) om val av ledamöter i länsstyrelses styrelse, which is repealed."⟩,
+  ⟨"41e9070618cf", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 1, "2", "st-1", some 0⟩, "lagen (1997:238)", .actInactive SweLaw.S.y1997.cat 37 "sfs-1997-238", "2 § SFS 1997:240 stycke 1 cites Lag (1997:238) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"440929e49a69", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 6, "6", "st-1", some 0⟩, "arbetslöshetsförsäkring och lagen (1973:371)", .actInactive SweLaw.S.y1973.cat 31 "sfs-1973-371", "6 § SFS 1997:240 stycke 1 cites Lag (1973:371) om kontant arbetsmarknadsstöd, which is repealed."⟩,
+  ⟨"5129af8458e9", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 5, "5a", "st-1", some 0⟩, "3 b § lagen (1973:370)", .actInactive SweLaw.S.y1973.cat 30 "sfs-1973-370", "5a § SFS 1997:240 stycke 1 cites Lag (1973:370) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"8ffc66ff4cba", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 5, "5a", "st-1", some 0⟩, "lagen (1997:238)", .actInactive SweLaw.S.y1997.cat 37 "sfs-1997-238", "5a § SFS 1997:240 stycke 1 cites Lag (1997:238) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"9ef85ca126bf", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 6, "6", "st-1", some 0⟩, "66 § lagen (1997:238)", .actInactive SweLaw.S.y1997.cat 37 "sfs-1997-238", "6 § SFS 1997:240 stycke 1 cites Lag (1997:238) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"b26792d9cfcb", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 5, "5a", "st-1", some 0⟩, "lagen (1973:371)", .actInactive SweLaw.S.y1973.cat 31 "sfs-1973-371", "5a § SFS 1997:240 stycke 1 cites Lag (1973:371) om kontant arbetsmarknadsstöd, which is repealed."⟩,
+  ⟨"ee4b018b9f36", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 4, "5", "st-1", some 0⟩, "1 § lagen (1973:371)", .actInactive SweLaw.S.y1973.cat 31 "sfs-1973-371", "5 § SFS 1997:240 stycke 1 cites Lag (1973:371) om kontant arbetsmarknadsstöd, which is repealed."⟩,
+  ⟨"f9870bfcc83a", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 6, "6", "st-1", some 0⟩, "lagen (1973:370)", .actInactive SweLaw.S.y1973.cat 30 "sfs-1973-370", "6 § SFS 1997:240 stycke 1 cites Lag (1973:370) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"fad181a59d7a", .refToInactive, ⟨SweLaw.S.y1997.cat, 39, "sfs-1997-240", some 4, "5", "st-1", some 0⟩, "lagen (1973:370)", .actInactive SweLaw.S.y1973.cat 30 "sfs-1973-370", "5 § SFS 1997:240 stycke 1 cites Lag (1973:370) om arbetslöshetsförsäkring, which is repealed."⟩,
+  ⟨"11955b666a10", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 6, "7", "st-1", some 0⟩, "lagen (2001:761)", .actInactive SweLaw.S.y2001.cat 103 "sfs-2001-761", "7 § SFS 1997:297 stycke 1 cites Lag (2001:761) om bostadstillägg till pensionärer m.fl., which is repealed."⟩,
+  ⟨"326c6172dad4", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 6, "7", "st-1", some 0⟩, "lagen (2001:1227)", .actInactive SweLaw.S.y2001.cat 149 "sfs-2001-1227", "7 § SFS 1997:297 stycke 1 cites Lag (2001:1227) om självdeklarationer och kontrolluppgifter, which is repealed."⟩,
+  ⟨"4ab04551ccc0", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 6, "7", "st-1", some 0⟩, "lagen (1994:309)", .actInactive SweLaw.S.y1994.cat 45 "sfs-1994-309", "7 § SFS 1997:297 stycke 1 cites Lag (1994:309) om hustrutillägg i vissa fall då make uppbär folkpension, which is repealed."⟩,
+  ⟨"61c04cd14e81", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 6, "7", "st-1", some 0⟩, "förordningen (1994:7)", .actInactive SweLaw.S.y1994.cat 2 "sfs-1994-7", "7 § SFS 1997:297 stycke 1 cites Förordning (1994:7) om flyttningsbidrag, which is repealed."⟩,
   ⟨"678c3ab96a92", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 7, "8", "st-1", some 0⟩, "4 kap. 1 § socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "8 § SFS 1997:297 stycke 1 cites Socialtjänstlag (2001:453), which is repealed."⟩,
   ⟨"edbb23f8e446", .refToInactive, ⟨SweLaw.S.y1997.cat, 45, "sfs-1997-297", some 7, "8", "st-1", some 0⟩, "2 a kap. 9 § skollagen (1985:1100)", .actInactive SweLaw.S.y1985.cat 210 "sfs-1985-1100", "8 § SFS 1997:297 stycke 1 cites Skollag (1985:1100), which is repealed."⟩,
   ⟨"6a18e6a3c9dd", .refToInactive, ⟨SweLaw.S.y1997.cat, 8, "sfs-1997-40", some 7, "8", "st-1", some 0⟩, "6-9, 13 och 15 §§ verksförordningen (1995:1322)", .actInactive SweLaw.S.y1995.cat 166 "sfs-1995-1322", "8 § SFS 1997:40 stycke 1 cites Verksförordning (1995:1322), which is repealed."⟩,
@@ -66,6 +85,7 @@ noncomputable def faults : List Fault := [
   ⟨"2d365ff9e40d", .refToInactive, ⟨SweLaw.S.y1998.cat, 198, "sfs-1998-1544", some 0, "ingress", "st-1", some 0⟩, "8 kap. 2 § studiestödslagen (1973:349)", .actInactive SweLaw.S.y1973.cat 29 "sfs-1973-349", "SFS 1998:1544 stycke 1 cites Studiestödslag (1973:349), which is repealed."⟩,
   ⟨"22c8b7e1cc7a", .refToInactive, ⟨SweLaw.S.y1998.cat, 205, "sfs-1998-1592", some 9, "10", "st-1", some 0⟩, "41 kap. 1 § första stycket 1 kyrkolagen (1992:300)", .actInactive SweLaw.S.y1992.cat 56 "sfs-1992-300", "10 § SFS 1998:1592 stycke 1 cites Kyrkolag (1992:300), which is repealed."⟩,
   ⟨"2beaf136482f", .refToInactive, ⟨SweLaw.S.y1998.cat, 205, "sfs-1998-1592", some 6, "7", "st-2", some 1⟩, "kyrkolagen (1992:300)", .actInactive SweLaw.S.y1992.cat 56 "sfs-1992-300", "7 § SFS 1998:1592 stycke 2 cites Kyrkolag (1992:300), which is repealed."⟩,
+  ⟨"3335ba558716", .refToInactive, ⟨SweLaw.S.y1998.cat, 205, "sfs-1998-1592", some 9, "10", "st-3", some 2⟩, "41 kap. 11 och 28 §§ kyrkolagen", .actInactive SweLaw.S.y1992.cat 56 "sfs-1992-300", "10 § SFS 1998:1592 stycke 3 cites Kyrkolag (1992:300), which is repealed."⟩,
   ⟨"7643681228a3", .refToInactive, ⟨SweLaw.S.y1998.cat, 205, "sfs-1998-1592", some 8, "9", "st-1", some 0⟩, "38 kap. 1 § kyrkolagen (1992:300)", .actInactive SweLaw.S.y1992.cat 56 "sfs-1992-300", "9 § SFS 1998:1592 stycke 1 cites Kyrkolag (1992:300), which is repealed."⟩,
   ⟨"f2997b18eefb", .refToInactive, ⟨SweLaw.S.y1998.cat, 205, "sfs-1998-1592", some 5, "6", "st-1", some 0⟩, "kyrkolagen (1992:300)", .actInactive SweLaw.S.y1992.cat 56 "sfs-1992-300", "6 § SFS 1998:1592 stycke 1 cites Kyrkolag (1992:300), which is repealed."⟩,
   ⟨"646bc2e813ad", .refToInactive, ⟨SweLaw.S.y1998.cat, 232, "sfs-1998-1739", some 0, "1", "st-1", some 0⟩, "förordningen (1990:642)", .actInactive SweLaw.S.y1990.cat 85 "sfs-1990-642", "1 § SFS 1998:1739 stycke 1 cites Förordning (1990:642) om regionalpolitiskt företagsstöd, which is repealed."⟩,
@@ -108,28 +128,7 @@ noncomputable def faults : List Fault := [
   ⟨"fcec67ecc1c8", .refToInactive, ⟨SweLaw.S.y1998.cat, 110, "sfs-1998-813", some 6, "7", "st-1", some 0⟩, "vattenlagen (1983:291)", .actInactive SweLaw.S.y1983.cat 34 "sfs-1983-291", "7 § SFS 1998:813 stycke 1 cites Vattenlag (1983:291), which is repealed."⟩,
   ⟨"6da7cd59f008", .refToInactive, ⟨SweLaw.S.y1998.cat, 115, "sfs-1998-899", some 94, "47", "st-1", some 0⟩, "miljöskyddslagen (1969:387)", .actInactive SweLaw.S.d1960.cat 509 "sfs-1969-387", "47 § SFS 1998:899 stycke 1 cites Miljöskyddslag (1969:387), which is repealed."⟩,
   ⟨"69d0c0b23024", .refToInactive, ⟨SweLaw.S.y1998.cat, 127, "sfs-1998-940", some 79, "6:50", "st-1", some 0⟩, "förordningen (2007:846)", .actInactive SweLaw.S.y2007.cat 128 "sfs-2007-846", "6 kap. 50 § SFS 1998:940 stycke 1 cites Förordning (2007:846) om fluorerade växthusgaser och ozonnedbrytande ämnen, which is repealed."⟩,
-  ⟨"bb3f72a4d4e7", .refToInactive, ⟨SweLaw.S.y1998.cat, 130, "sfs-1998-944", some 38, "17", "st-1", some 0⟩, "15, 16 eller 16 a §", .inactive ⟨SweLaw.S.y1998.cat, 130, "sfs-1998-944", some 37, "16a", "", none⟩, "17 § SFS 1998:944 stycke 1 cites 16a § SFS 1998:944, a paragraph that har upphävts."⟩,
-  ⟨"a2af0064d67c", .refToInactive, ⟨SweLaw.S.y1999.cat, 134, "sfs-1999-1075", some 0, "ingress", "st-1", some 0⟩, "36 § lagen (1996:1030)", .actInactive SweLaw.S.y1996.cat 176 "sfs-1996-1030", "SFS 1999:1075 stycke 1 cites Lag (1996:1030) om underhållsstöd, which is repealed."⟩,
-  ⟨"3e881d8e0b3e", .refToInactive, ⟨SweLaw.S.y1999.cat, 135, "sfs-1999-1076", some 0, "ingress", "st-1", some 0⟩, "8 kap. 2 § studiestödslagen (1973:349)", .actInactive SweLaw.S.y1973.cat 29 "sfs-1973-349", "SFS 1999:1076 stycke 1 cites Studiestödslag (1973:349), which is repealed."⟩,
-  ⟨"fe1e2527e800", .refToInactive, ⟨SweLaw.S.y1999.cat, 138, "sfs-1999-1134", some 57, "30", "st-1", some 0⟩, "4, 5 och 7 och 9 §", .inactive ⟨SweLaw.S.y1999.cat, 138, "sfs-1999-1134", some 5, "5", "", none⟩, "30 § SFS 1999:1134 stycke 1 cites 5 § SFS 1999:1134, a paragraph that har upphävts."⟩,
-  ⟨"0234d3de0700", .refToInactive, ⟨SweLaw.S.y1999.cat, 141, "sfs-1999-1155", some 0, "1", "st-1", some 0⟩, "lagen (1999:568)", .actInactive SweLaw.S.y1999.cat 70 "sfs-1999-568", "1 § SFS 1999:1155 stycke 1 cites Lag (1999:568) om utlandsstyrkan inom Försvarsmakten, which is repealed."⟩,
-  ⟨"0cf54ba74668", .refToInactive, ⟨SweLaw.S.y1999.cat, 141, "sfs-1999-1155", some 16, "17", "st-1", some 0⟩, "6 och 7 §§ lagen (1999:568)", .actInactive SweLaw.S.y1999.cat 70 "sfs-1999-568", "17 § SFS 1999:1155 stycke 1 cites Lag (1999:568) om utlandsstyrkan inom Försvarsmakten, which is repealed."⟩,
-  ⟨"9a591760e203", .refToInactive, ⟨SweLaw.S.y1999.cat, 141, "sfs-1999-1155", some 12, "13", "st-1", some 0⟩, "5 § lagen (1999:568)", .actInactive SweLaw.S.y1999.cat 70 "sfs-1999-568", "13 § SFS 1999:1155 stycke 1 cites Lag (1999:568) om utlandsstyrkan inom Försvarsmakten, which is repealed."⟩,
-  ⟨"b3f9a0bcd815", .refToInactive, ⟨SweLaw.S.y1999.cat, 141, "sfs-1999-1155", some 10, "11", "st-2", some 1⟩, "5 § lagen (1999:568)", .actInactive SweLaw.S.y1999.cat 70 "sfs-1999-568", "11 § SFS 1999:1155 stycke 2 cites Lag (1999:568) om utlandsstyrkan inom Försvarsmakten, which is repealed."⟩,
-  ⟨"00406ab4ab30", .refToInactive, ⟨SweLaw.S.y1999.cat, 147, "sfs-1999-1178", some 0, "ingress", "st-1", some 0⟩, "4 kap. 3 § lagen (1981:691)", .actInactive SweLaw.S.y1981.cat 96 "sfs-1981-691", "SFS 1999:1178 stycke 1 cites Lag (1981:691) om socialavgifter, which is repealed."⟩,
-  ⟨"783d837cd0f9", .refToInactive, ⟨SweLaw.S.y1999.cat, 153, "sfs-1999-1230", some 155, "5:11", "st-1", some 0⟩, "13 § lagen (1998:1602)", .actInactive SweLaw.S.y1998.cat 209 "sfs-1998-1602", "5 kap. 11 § SFS 1999:1230 stycke 1 cites Lag (1998:1602) om uppskov med beskattningen vid andelsöverlåtelser inom koncerner, which is repealed."⟩,
-  ⟨"a2409fc85c54", .refToInactive, ⟨SweLaw.S.y1999.cat, 153, "sfs-1999-1230", some 39, "4:2", "st-1", some 0⟩, "14 § lagen (1987:668)", .actInactive SweLaw.S.y1987.cat 118 "sfs-1987-668", "4 kap. 2 § SFS 1999:1230 stycke 1 cites Lag (1987:668) om införande av lagen (1987:667) om ekonomiska föreningar, which is repealed."⟩,
-  ⟨"0c3f84a152fb", .refToInactive, ⟨SweLaw.S.y1999.cat, 159, "sfs-1999-1354", some 10, "11", "st-3", some 6⟩, "lagen (2017:1200)", .actInactive SweLaw.S.y2017.cat 109 "sfs-2017-1200", "11 § SFS 1999:1354 stycke 3 cites Lag (2017:1200) om skatt på flygresor, which is repealed."⟩,
-  ⟨"fd92383dc692", .refToInactive, ⟨SweLaw.S.y1999.cat, 165, "sfs-1999-1395", some 72, "4:11", "st-1", some 0⟩, "22-25 §§", .inactive ⟨SweLaw.S.y1999.cat, 165, "sfs-1999-1395", some 83, "4:22", "", none⟩, "4 kap. 11 § SFS 1999:1395 stycke 1 cites 4 kap. 22 § SFS 1999:1395, a paragraph that har upphävts."⟩,
-  ⟨"7da37bdd0a29", .refToInactive, ⟨SweLaw.S.y1999.cat, 167, "sfs-1999-1419", some 0, "ingress", "st-1", some 0⟩, "1 kap. 5 § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 1999:1419 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
-  ⟨"37840ca8f1c0", .refToInactive, ⟨SweLaw.S.y1999.cat, 168, "sfs-1999-1420", some 0, "ingress", "st-1", some 0⟩, "7 § lagen (1998:675)", .actInactive SweLaw.S.y1998.cat 92 "sfs-1998-675", "SFS 1999:1420 stycke 1 cites Lag (1998:675) om införande av lagen (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
-  ⟨"4d84599f3880", .refToInactive, ⟨SweLaw.S.y1999.cat, 168, "sfs-1999-1420", some 0, "ingress", "st-1", some 0⟩, "lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 1999:1420 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
-  ⟨"aca96aa22f72", .refToInactive, ⟨SweLaw.S.y1999.cat, 3, "sfs-1999-18", some 4, "5", "st-1", some 0⟩, "1 kap. 6 § lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "5 § SFS 1999:18 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
-  ⟨"bb6338520a73", .refToInactive, ⟨SweLaw.S.y1999.cat, 3, "sfs-1999-18", some 0, "1", "st-1", some 0⟩, "lagen (1994:308)", .actInactive SweLaw.S.y1994.cat 44 "sfs-1994-308", "1 § SFS 1999:18 stycke 1 cites Lag (1994:308) om bostadstillägg till pensionärer, which is repealed."⟩,
-  ⟨"c362c1168fef", .refToInactive, ⟨SweLaw.S.y1999.cat, 3, "sfs-1999-18", some 4, "5", "st-1", some 0⟩, "7 § lagen (1994:308)", .actInactive SweLaw.S.y1994.cat 44 "sfs-1994-308", "5 § SFS 1999:18 stycke 1 cites Lag (1994:308) om bostadstillägg till pensionärer, which is repealed."⟩,
-  ⟨"d6c84fc37b83", .refToInactive, ⟨SweLaw.S.y1999.cat, 3, "sfs-1999-18", some 1, "2", "st-1", some 0⟩, "4 § lagen (1994:308)", .actInactive SweLaw.S.y1994.cat 44 "sfs-1994-308", "2 § SFS 1999:18 stycke 1 cites Lag (1994:308) om bostadstillägg till pensionärer, which is repealed."⟩,
-  ⟨"a948e0adb005", .refToInactive, ⟨SweLaw.S.y1999.cat, 30, "sfs-1999-212", some 0, "ingress", "st-1", some 0⟩, "9 § lagen (1984:1049)", .actInactive SweLaw.S.y1984.cat 173 "sfs-1984-1049", "SFS 1999:212 stycke 1 cites Lag (1984:1049) om beredskapslagring av olja och kol, which is repealed."⟩,
-  ⟨"3f4b17d4201b", .refToInactive, ⟨SweLaw.S.y1999.cat, 38, "sfs-1999-247", some 0, "ingress", "st-1", some 0⟩, "22 § tredje stycket lagen (1993:737)", .actInactive SweLaw.S.y1993.cat 129 "sfs-1993-737", "SFS 1999:247 stycke 1 cites Lag (1993:737) om bostadsbidrag, which is repealed."⟩]
+  ⟨"bb3f72a4d4e7", .refToInactive, ⟨SweLaw.S.y1998.cat, 130, "sfs-1998-944", some 38, "17", "st-1", some 0⟩, "15, 16 eller 16 a §", .inactive ⟨SweLaw.S.y1998.cat, 130, "sfs-1998-944", some 37, "16a", "", none⟩, "17 § SFS 1998:944 stycke 1 cites 16a § SFS 1998:944, a paragraph that har upphävts."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

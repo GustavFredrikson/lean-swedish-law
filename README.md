@@ -3,8 +3,8 @@
 The Swedish statute book (Svensk författningssamling, SFS) as Lean 4 code, so that a proof checker can verify what
 the statutes say about each other.
 
-The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **1,642
-references to repealed law in acts that are in force**, and proves each one. **589** of them are in provisions that
+The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **1,683
+references to repealed law in acts that are in force**, and proves each one. **607** of them are in provisions that
 still read as live law. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
 repealed a year before the resolution act was written.
 
@@ -37,8 +37,8 @@ These are kept strictly apart:
 |---|---|---|
 | Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, reference and fault, with soundness lemmas |
 | Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
-| References | `SweLaw/R` (generated) | 85,184 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken"), each proved to point at something that exists and is in force |
-| Faults | `SweLaw/F` (generated) | 1,642 references to law that is no longer in force, each proved from the structure |
+| References | `SweLaw/R` (generated) | 87,797 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
+| Faults | `SweLaw/F` (generated) | 1,683 references to law that is no longer in force, each proved from the structure |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
 Lean's standard ones.
@@ -47,8 +47,8 @@ Lean's standard ones.
 
 | File | Holds |
 |---|---|
-| [`results/faults_live.csv`](results/faults_live.csv) | the 589 proved faults in provisions that still read as live law |
-| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 1,642 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, earlier law, treaty) |
+| [`results/faults_live.csv`](results/faults_live.csv) | the 607 proved faults in provisions that still read as live law |
+| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 1,683 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, earlier law, treaty) |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of faults |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of faults |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |

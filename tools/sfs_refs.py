@@ -34,7 +34,7 @@ PAR_REF = re.compile(
     rf"(?<![\d:/.])(?<!§\s)(?<!§)(?:(?P<kap>{DES})\s?kap\.?\s?)?(?P<pars>{DES}(?:{SEP}{DES})*)\s?§§?(?:\s{STY})?")
 STY_ONLY = re.compile(rf"(?<!§\s)(?<![a-zåäö])(?P<st0>{ORDRE}(?:{SEP}{ORDRE})*)\s(?:stycket|styckena)"
                       rf"(?:\s(?P<pk0>\d+(?:{SEP}\d+)*)(?![\d§]|\s?kap|\s?§))?")
-ACT_REF = re.compile(r"(?<![A-ZÅÄÖ])\b(?P<w>[a-zåäö][a-zåäö-]*)\s\((?P<sfs>\d{4}:\d+)\)")
+ACT_REF = re.compile(r"(?<![A-ZÅÄÖ])\b(?P<w>[a-zåäö][a-zåäö-]*(?:\s+och\s+[a-zåäö-]+)?)\s\((?P<sfs>\d{4}:\d+)\)")
 NAMED = {
     "brottsbalken": "1962:700", "rättegångsbalken": "1942:740", "föräldrabalken": "1949:381",
     "ärvdabalken": "1958:637", "jordabalken": "1970:994", "äktenskapsbalken": "1987:230",
@@ -42,10 +42,18 @@ NAMED = {
     "handelsbalken": "1736:0123 2", "byggningabalken": "1736:0123 1", "giftermålsbalken": "1920:405",
     "regeringsformen": "1974:152", "tryckfrihetsförordningen": "1949:105", "yttrandefrihetsgrundlagen": "1991:1469",
     "successionsordningen": "1810:0926", "riksdagsordningen": "2014:801",
+    # Globally unique Swedish statutes (only one SFS act has ever carried this short name)
+    "inkomstskattelagen": "1999:1229", "skatteförfarandelagen": "2011:1244",
+    "offentlighets- och sekretesslagen": "2009:400", "fastighetsbildningslagen": "1970:988",
+    "ellagen": "1997:857", "spellagen": "2018:1138", "upphovsrättslagen": "1960:729",
+}
+GENERIC_LAW = {
+    "lagen", "balken", "formen", "ordningen", "grundlagen", "förordningen",
+    "kungörelsen", "stadgan", "instruktionen", "reglementet", "taxan",
 }
 TAIL_INTERNAL = re.compile(r"^\s*(?:i\s+|av\s+)?(?:denna|detta)\s+(?:lag|förordning|balk|kungörelse|grundlag|ordning|"
                            r"stadga|instruktion|reglemente|kapitel|förordnings?|tillkännagivande)\b")
-TAIL_NAMED = re.compile(r"^\s*(?:i\s+|av\s+)?(?P<name>[a-zåäö-]+)(?:\s\((?P<sfs>\d{4}:\d+)\))?")
+TAIL_NAMED = re.compile(r"^\s*(?:i\s+|av\s+)?(?P<name>[a-zåäö-]+(?:\s+och\s+[a-zåäö-]+)?)(?:\s\((?P<sfs>\d{4}:\d+)\))?")
 TAIL_AMBIG = re.compile(r"^\s*(?:i\s+|av\s+)?(?:den|dess|samma|nämnda|sistnämnda|förstnämnda|förutnämnda|denne|"
                         r"nya|gamla|ofvanberörda|af|bilaga|bilagan|artikel|tidigare|äldre|sådan|motsvarande|lagen|förordningen|kungörelsen|"
                         r"Europaparlamentets|rådets|kommissionens|konventionen|avtalet|protokollet|direktivet)\b")
@@ -161,6 +169,17 @@ def main():
     for a in acts.values():
         if a["status"] != "inForce":
             continue
+        # Per-act SFS bindings: if this act introduces "skollagen (2010:800)" (and no other SFS under that name),
+        # subsequent bare mentions of "skollagen" in the same act resolve unambiguously to that SFS number.
+        act_bindings = defaultdict(set)
+        for src_text in [a["title"]] + [
+            re.sub(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b", r"\1\2", st)
+            for x in a["arts"] if x["status"] == "inForce" for st in x["stycken"]
+        ]:
+            for bm in ACT_REF.finditer(src_text):
+                bw = bm.group("w").lower()
+                if LAW_WORD.search(bw) and bw not in GENERIC_LAW:
+                    act_bindings[bw].add(bm.group("sfs"))
         for x in a["arts"]:
             if x["status"] != "inForce":
                 continue
@@ -219,13 +238,16 @@ def main():
                             kap = x["kap"]
                     else:
                         tn = TAIL_NAMED.match(tail)
-                        name = tn.group("name") if tn else ""
+                        name = tn.group("name").lower() if tn else ""
                         if tn and tn.group("sfs") and LAW_WORD.search(name):
                             dst_sfs, scope = tn.group("sfs"), "sfs"
                             words += " " + tail[:tn.end()].lstrip()
                             taken_acts.append((tail_offset, tail_offset + tn.end()))
                         elif tn and name in NAMED:
                             dst_sfs, scope = NAMED[name], "named"
+                            words += " " + tail[:tn.end()].lstrip()
+                        elif tn and LAW_WORD.search(name) and name not in GENERIC_LAW and len(act_bindings.get(name, ())) == 1:
+                            dst_sfs, scope = next(iter(act_bindings[name])), "named"
                             words += " " + tail[:tn.end()].lstrip()
                         elif TAIL_AMBIG.match(tail) or (tn and LAW_WORD.search(name)):
                             stats["skip_ambiguous"] += 1
