@@ -2,12 +2,12 @@ import SweLaw.Kernel.Fault
 import SweLaw.S.d1930
 import SweLaw.S.d1950
 import SweLaw.S.d1960
-import SweLaw.S.y1970
 import SweLaw.S.y1971
 import SweLaw.S.y1972
 import SweLaw.S.y1973
 import SweLaw.S.y1974
 import SweLaw.S.y1976
+import SweLaw.S.y1977
 import SweLaw.S.y1978
 import SweLaw.S.y1979
 import SweLaw.S.y1980
@@ -27,6 +27,13 @@ namespace SweLaw.F.F5
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"24365abc12c0", .refToInactive, ⟨SweLaw.S.y1988.cat, 400, "sfs-1988-1547", some 0, "ingress", "st-1", some 0⟩, "8 kap. 2 § studiestödslagen (1973:349)", .actInactive SweLaw.S.y1973.cat 29 "sfs-1973-349", "SFS 1988:1547 stycke 1 cites Studiestödslag (1973:349), which is repealed."⟩,
+  ⟨"506207d193fd", .refToInactive, ⟨SweLaw.S.y1988.cat, 407, "sfs-1988-1574", some 0, "ingress", "st-1", some 0⟩, "lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "SFS 1988:1574 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
+  ⟨"d4f8003b0fb6", .refToInactive, ⟨SweLaw.S.y1988.cat, 39, "sfs-1988-170", some 1, "2", "st-1", some 0⟩, "3 § första stycket 2 förordningen (1977:642)", .actInactive SweLaw.S.y1977.cat 75 "sfs-1977-642", "2 § SFS 1988:170 stycke 1 cites Förordning (1977:642) om den svenska fiskezonens omfattning, which is repealed."⟩,
+  ⟨"7701025a98db", .refToInactive, ⟨SweLaw.S.y1988.cat, 57, "sfs-1988-244", some 1, "2", "st-6", some 5⟩, "lagen (1987:813)", .actInactive SweLaw.S.y1987.cat 137 "sfs-1987-813", "2 § SFS 1988:244 stycke 6 cites Lag (1987:813) om homosexuella sambor, which is repealed."⟩,
+  ⟨"4c369ebcd3e3", .refToInactive, ⟨SweLaw.S.y1988.cat, 96, "sfs-1988-349", some 0, "ingress", "st-1", some 0⟩, "4 § förordningen (1983:944)", .actInactive SweLaw.S.y1983.cat 114 "sfs-1983-944", "SFS 1988:349 stycke 1 cites Förordning (1983:944) om statsbidrag till kommunerna för stöd och hjälp i boendet, which is repealed."⟩,
+  ⟨"95d1945df440", .refToInactive, ⟨SweLaw.S.y1988.cat, 98, "sfs-1988-351", some 0, "ingress", "st-1", some 0⟩, "valutalagen (1939:350)", .actInactive SweLaw.S.d1930.cat 111 "sfs-1939-350", "SFS 1988:351 stycke 1 cites Valutalag (1939:350), which is repealed."⟩,
+  ⟨"c50445e232e8", .refToInactive, ⟨SweLaw.S.y1988.cat, 110, "sfs-1988-377", some 1, "2", "st-1", some 0⟩, "8 § lagen (1978:487)", .actInactive SweLaw.S.y1978.cat 61 "sfs-1978-487", "2 § SFS 1988:377 stycke 1 cites Lag (1978:487) om pliktexemplar av skrifter och ljud- och bildupptagningar, which is repealed."⟩,
   ⟨"81defb629fa8", .refToInactive, ⟨SweLaw.S.y1988.cat, 121, "sfs-1988-512", some 3, "4", "st-12", some 13⟩, "4 kap. 3 § förordningen (1986:572)", .actInactive SweLaw.S.y1986.cat 102 "sfs-1986-572", "4 § SFS 1988:512 stycke 12 cites Förordning (1986:572) med vissa tillämpningsföreskrifter till skollagen (1985:1100), which is repealed."⟩,
   ⟨"9f72dce04f14", .refToInactive, ⟨SweLaw.S.y1988.cat, 121, "sfs-1988-512", some 0, "1", "st-1", some 0⟩, "4 kap. 19 § skollagen (1985:1100)", .actInactive SweLaw.S.y1985.cat 210 "sfs-1985-1100", "1 § SFS 1988:512 stycke 1 cites Skollag (1985:1100), which is repealed."⟩,
   ⟨"ed66dd9a0006", .refToInactive, ⟨SweLaw.S.y1988.cat, 121, "sfs-1988-512", some 3, "4", "st-12", some 13⟩, "skollagen (1985:1100)", .actInactive SweLaw.S.y1985.cat 210 "sfs-1985-1100", "4 § SFS 1988:512 stycke 12 cites Skollag (1985:1100), which is repealed."⟩,
@@ -37,7 +44,7 @@ noncomputable def faults : List Fault := [
   ⟨"72f528aee16b", .refToInactive, ⟨SweLaw.S.y1988.cat, 186, "sfs-1988-700", some 2, "3", "st-1", some 0⟩, "12 § lagen (1987:1069)", .actInactive SweLaw.S.y1987.cat 179 "sfs-1987-1069", "3 § SFS 1988:700 stycke 1 cites Lag (1987:1069) om tullfrihet m.m., which is repealed."⟩,
   ⟨"f9d17d535a1d", .refToInactive, ⟨SweLaw.S.y1988.cat, 186, "sfs-1988-700", some 3, "4", "st-2", some 1⟩, "12 § lagen (1987:1069)", .actInactive SweLaw.S.y1987.cat 179 "sfs-1987-1069", "4 § SFS 1988:700 stycke 2 cites Lag (1987:1069) om tullfrihet m.m., which is repealed."⟩,
   ⟨"a416f0e5c20d", .refToInactive, ⟨SweLaw.S.y1988.cat, 246, "sfs-1988-893", some 0, "ingress", "st-1", some 0⟩, "4 § förordningen (1986:566)", .actInactive SweLaw.S.y1986.cat 101 "sfs-1986-566", "SFS 1988:893 stycke 1 cites Förordning (1986:566) om statsbidrag till lönekostnader för vissa förskolekonsulenter och talpedagoger, which is repealed."⟩,
-  ⟨"646fad860cf4", .refToInactive, ⟨SweLaw.S.y1988.cat, 255, "sfs-1988-932", some 3, "4", "st-1", some 0⟩, "bygglagen (1987:10)", .actInactive SweLaw.S.y1987.cat 4 "sfs-1987-10", "4 § SFS 1988:932 stycke 1 cites Plan- och bygglag (1987:10), which is repealed."⟩,
+  ⟨"646fad860cf4", .refToInactive, ⟨SweLaw.S.y1988.cat, 255, "sfs-1988-932", some 3, "4", "st-1", some 0⟩, "plan- och bygglagen (1987:10)", .actInactive SweLaw.S.y1987.cat 4 "sfs-1987-10", "4 § SFS 1988:932 stycke 1 cites Plan- och bygglag (1987:10), which is repealed."⟩,
   ⟨"d28ccd177224", .refToInactive, ⟨SweLaw.S.y1988.cat, 255, "sfs-1988-932", some 0, "1", "st-1", some 0⟩, "lagen (1978:438)", .actInactive SweLaw.S.y1978.cat 53 "sfs-1978-438", "1 § SFS 1988:932 stycke 1 cites Lag (1978:438) om huvudmannaskap för viss kollektiv persontrafik, which is repealed."⟩,
   ⟨"2c79cf40af34", .refToInactive, ⟨SweLaw.S.y1988.cat, 257, "sfs-1988-934", some 0, "1", "st-1", some 0⟩, "lagen (1978:438)", .actInactive SweLaw.S.y1978.cat 53 "sfs-1978-438", "1 § SFS 1988:934 stycke 1 cites Lag (1978:438) om huvudmannaskap för viss kollektiv persontrafik, which is repealed."⟩,
   ⟨"07beaca40ab6", .refToInactive, ⟨SweLaw.S.y1988.cat, 265, "sfs-1988-972", some 24, "25", "st-1", some 0⟩, "polisförordningen (1984:730)", .actInactive SweLaw.S.y1984.cat 126 "sfs-1984-730", "25 § SFS 1988:972 stycke 1 cites Polisförordning (1984:730), which is repealed."⟩,
@@ -119,14 +126,7 @@ noncomputable def faults : List Fault := [
   ⟨"58d29abd83a0", .refToInactive, ⟨SweLaw.S.y1990.cat, 204, "sfs-1990-1479", some 0, "ingress", "st-1", some 0⟩, "2 kap. 4 § första stycket 1 skollagen (1985:1100)", .actInactive SweLaw.S.y1985.cat 210 "sfs-1985-1100", "SFS 1990:1479 stycke 1 cites Skollag (1985:1100), which is repealed."⟩,
   ⟨"87f8cef41b02", .refToInactive, ⟨SweLaw.S.y1990.cat, 3, "sfs-1990-18", some 0, "ingress", "st-1", some 0⟩, "departementsförordningen (1982:1177)", .actInactive SweLaw.S.y1982.cat 182 "sfs-1982-1177", "SFS 1990:18 stycke 1 cites Departementsförordning (1982:1177), which is repealed."⟩,
   ⟨"72940ae0769d", .refToInactive, ⟨SweLaw.S.y1990.cat, 30, "sfs-1990-197", some 0, "ingress", "st-1", some 0⟩, "10 § lagen (1985:635)", .actInactive SweLaw.S.y1985.cat 113 "sfs-1985-635", "SFS 1990:197 stycke 1 cites Lag (1985:635) om försörjningsberedskap på naturgasområdet, which is repealed."⟩,
-  ⟨"ed944b4bde73", .refToInactive, ⟨SweLaw.S.y1990.cat, 30, "sfs-1990-197", some 0, "ingress", "st-1", some 0⟩, "9 § lagen (1984:1049)", .actInactive SweLaw.S.y1984.cat 173 "sfs-1984-1049", "SFS 1990:197 stycke 1 cites Lag (1984:1049) om beredskapslagring av olja och kol, which is repealed."⟩,
-  ⟨"09d88b4742a2", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-6", some 5⟩, "renhållningslagen (1979:596)", .actInactive SweLaw.S.y1979.cat 91 "sfs-1979-596", "SFS 1990:23 stycke 6 cites Renhållningslag (1979:596), which is repealed."⟩,
-  ⟨"1ab6480b5fe8", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-7", some 6⟩, "lagen (1981:1354)", .actInactive SweLaw.S.y1981.cat 149 "sfs-1981-1354", "SFS 1990:23 stycke 7 cites Lag (1981:1354) om allmänna värmesystem, which is repealed."⟩,
-  ⟨"2399bd8474fa", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-5", some 4⟩, "lagen (1970:244)", .actInactive SweLaw.S.y1970.cat 21 "sfs-1970-244", "SFS 1990:23 stycke 5 cites Lag (1970:244) om allmänna vatten och avloppsanläggningar, which is repealed."⟩,
-  ⟨"348f38242bb9", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-8", some 7⟩, "räddningstjänstlagen (1986:1102)", .actInactive SweLaw.S.y1986.cat 168 "sfs-1986-1102", "SFS 1990:23 stycke 8 cites Räddningstjänstlag (1986:1102), which is repealed."⟩,
-  ⟨"bd45954f6e2d", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-9", some 8⟩, "bygglagen (1987:10)", .actInactive SweLaw.S.y1987.cat 4 "sfs-1987-10", "SFS 1990:23 stycke 9 cites Plan- och bygglag (1987:10), which is repealed."⟩,
-  ⟨"df0a4d6dd174", .refToInactive, ⟨SweLaw.S.y1990.cat, 5, "sfs-1990-23", some 0, "ingress", "st-11", some 10⟩, "förordningen (1990:24)", .actInactive SweLaw.S.y1990.cat 6 "sfs-1990-24", "SFS 1990:23 stycke 11 cites Förordning (1990:24) om allmänt pris- och hyresstopp, which is repealed."⟩,
-  ⟨"0ab4808d6454", .refToInactive, ⟨SweLaw.S.y1990.cat, 37, "sfs-1990-248", some 2, "3", "st-1", some 0⟩, "12 § lagen (1987:1069)", .actInactive SweLaw.S.y1987.cat 179 "sfs-1987-1069", "3 § SFS 1990:248 stycke 1 cites Lag (1987:1069) om tullfrihet m.m., which is repealed."⟩]
+  ⟨"ed944b4bde73", .refToInactive, ⟨SweLaw.S.y1990.cat, 30, "sfs-1990-197", some 0, "ingress", "st-1", some 0⟩, "9 § lagen (1984:1049)", .actInactive SweLaw.S.y1984.cat 173 "sfs-1984-1049", "SFS 1990:197 stycke 1 cites Lag (1984:1049) om beredskapslagring av olja och kol, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

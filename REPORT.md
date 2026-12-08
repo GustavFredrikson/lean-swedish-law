@@ -5,13 +5,13 @@
 
 ## Summary
 
-- **1,642 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
+- **1,683 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
   kernel proves from the structure of the statute book that the cited act is repealed, or the cited paragraph "har
   upphävts", or the cited chapter was repealed as a whole.
-- **589 of them are in provisions that still read as live law**, spread over 335 acts in force. The other 1,053 are in
+- **607 of them are in provisions that still read as live law**, spread over 337 acts in force. The other 1,076 are in
   provisions that are spent or historical by nature (a past tax year, a transitional act, a treaty, a right granted
   under the old law). Those are kept, but counted apart.
-- **85,184 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
+- **87,797 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
 - **The reading is right about 97% of the time.** In a fresh random sample of 80 live faults, the fixed rules read the
   reference right in 78 (97.5%, 95% CI 91.3–99.3%). In 69 of the 80 (86.3%, CI 77.0–92.1%), the reference is also stale
   in substance, not only in form. The check was done by an AI assistant reading the source text. No lawyer has
@@ -19,12 +19,12 @@
 
 | Where the citing provision sits | Faults | Cited act repealed | Cited § or chapter repealed |
 |---|---:|---:|---:|
-| **Live law** (none of the rules below apply) | **589** | 515 | 74 |
-| Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 484 | 478 | 6 |
-| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 327 | 316 | 11 |
-| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 128 | 120 | 8 |
-| Treaty (dubbelbeskattningsavtal and other agreements, which cite the laws of their day) | 114 | 114 | 0 |
-| **All** | **1,642** | 1,540 | 102 |
+| **Live law** (none of the rules below apply) | **607** | 529 | 78 |
+| Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 489 | 477 | 12 |
+| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 341 | 330 | 11 |
+| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 130 | 122 | 8 |
+| Treaty (dubbelbeskattningsavtal and other agreements, which cite the laws of their day) | 116 | 116 | 0 |
+| **All** | **1,683** | 1,574 | 109 |
 
 The split is made by fixed rules on the citing act's title and the citing text (`tools/classify.py`). Lean does not
 prove it. The live list is [`results/faults_live.csv`](results/faults_live.csv). The full list, with a `context`
@@ -95,13 +95,14 @@ check first, at no cost.
 1. **Structure.** Every act in force is read into acts, chapters, paragraphs, stycken and punkter, each with its
    status. That gives 5,303 acts, 106,829 paragraphs, and 295,660 stycken and punkter. Lean checks that each catalogue
    bucket lists exactly the acts declared in it.
-2. **References.** Fixed rules (regular expressions, no language model) read 141,578 references out of the words. For
-   example: "3 kap. 5 § andra stycket", "1–5 §§", "lagen (2011:1244)", "brottsbalken". A reference is used only when the
+2. **References.** Fixed rules (regular expressions, no language model) read 144,159 references out of the words. For
+   example: "3 kap. 5 § andra stycket", "1–5 §§", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen", and bare
+   act names unambiguously bound to an SFS number elsewhere in the same act. A reference is used only when the
    rules can tell for certain which act it means. That leaves out "i den lagen", "lagen om ..." with no number, EU acts,
    lists of another act's paragraphs, repealing clauses, and any reference in a stycke that speaks of an earlier
    wording ("i dess lydelse före"). "5 § lagen (2011:1244)" counts once, as a reference to the paragraph.
-3. **Proof.** For the 85,184 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
-   punkt exists and is in force. For the 1,642 faults, `decide +kernel` proves from the structure that the cited thing
+3. **Proof.** For the 87,797 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
+   punkt exists and is in force. For the 1,683 faults, `decide +kernel` proves from the structure that the cited thing
    is not in force.
 
 A theorem proves the fault **given the reading**. It does not prove that the rules read the reference right, or that
@@ -126,8 +127,8 @@ Applied to the 589 live faults, this means roughly 510 (CI 450–545) are refere
 
 ### Kept apart: not proved
 
-- **Unproved candidates** (`results/candidates.jsonl`, 131). These are references to a paragraph (16) or a stycke or
-  punkt (115) that is not in the text. A hand-read sample found that most were misreadings. Typical causes are a list
+- **Unproved candidates** (`results/candidates.jsonl`, 138). These are references to a paragraph (20) or a stycke or
+  punkt (118) that is not in the text. A hand-read sample found that most were misreadings. Typical causes are a list
   of another act's paragraphs, a chain cut in the wrong place, or a list printed across several blocks. They are not
   faults until someone checks them.
 - **Broken punkt numbering** (a skipped or doubled number) was tested and dropped. Every hit in the sample was a
@@ -160,8 +161,7 @@ Riksdagen open data (Källa: Sveriges riksdag). This port is independent, and Le
 
 ## Next steps
 
-1. Check the 131 candidates against the official text, and promote the confirmed ones.
+1. Check the 138 candidates against the official text, and promote the confirmed ones.
 2. Read transitional provisions, so that a reference kept alive for old cases is not counted as live.
-3. Resolve more acts cited by name without a number ("inkomstskattelagen", "skatteförfarandelagen").
-4. Add a definitions layer: "Med X avses i denna lag ..." can be read by fixed rules.
-5. Offer the port to Lexifina's global-law effort.
+3. Add a definitions layer: "Med X avses i denna lag ..." can be read by fixed rules.
+4. Offer the port to Lexifina's global-law effort.
