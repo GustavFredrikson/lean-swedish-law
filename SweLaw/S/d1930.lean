@@ -1,0 +1,13 @@
+import SweLaw.S.d1930.P0
+import SweLaw.Kernel.Index
+
+namespace SweLaw.S.d1930
+open SweLaw
+
+/-- Every act of the bucket `d1930` held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«sfs-1930-17».act, «sfs-1930-33».act, «sfs-1930-54».act, «sfs-1930-105».act, «sfs-1930-106».act, «sfs-1930-173».act, «sfs-1930-217».act, «sfs-1930-267».act, «sfs-1930-369».act, «sfs-1931-68».act, «sfs-1931-152».act, «sfs-1931-155».act, «sfs-1931-404».act, «sfs-1931-429».act, «sfs-1932-55».act, «sfs-1932-130».act, «sfs-1932-131».act, «sfs-1932-169».act, «sfs-1932-212».act, «sfs-1932-242».act, «sfs-1932-452».act, «sfs-1932-540».act, «sfs-1932-570».act, «sfs-1933-28».act, «sfs-1933-78».act, «sfs-1933-132».act, «sfs-1933-269».act, «sfs-1933-270».act, «sfs-1933-282».act, «sfs-1933-315».act, «sfs-1933-359».act, «sfs-1933-395».act, «sfs-1933-421».act, «sfs-1933-483».act, «sfs-1933-518».act, «sfs-1933-519».act, «sfs-1933-520».act, «sfs-1933-521».act, «sfs-1933-614».act, «sfs-1933-618».act, «sfs-1933-668».act, «sfs-1934-36».act, «sfs-1934-53».act, «sfs-1934-59».act, «sfs-1934-65».act, «sfs-1934-67».act, «sfs-1934-68».act, «sfs-1934-69».act, «sfs-1934-105».act, «sfs-1934-119».act, «sfs-1934-300».act, «sfs-1934-328».act, «sfs-1934-437».act, «sfs-1934-447».act, «sfs-1934-515».act, «sfs-1935-3».act, «sfs-1935-22».act, «sfs-1935-44».act, «sfs-1935-45».act, «sfs-1935-46».act, «sfs-1935-47».act, «sfs-1935-77».act, «sfs-1935-101».act, «sfs-1935-103».act, «sfs-1935-113».act, «sfs-1935-119».act, «sfs-1935-544».act, «sfs-1935-567».act, «sfs-1935-568».act, «sfs-1935-575».act, «sfs-1935-576».act, «sfs-1935-596».act, «sfs-1935-609».act, «sfs-1936-13».act, «sfs-1936-45».act, «sfs-1936-79».act, «sfs-1936-81».act, «sfs-1936-82».act, «sfs-1936-83».act, «sfs-1936-88».act, «sfs-1936-282».act, «sfs-1936-320».act, «sfs-1936-356».act, «sfs-1936-567».act, «sfs-1936-590».act, «sfs-1936-627».act, «sfs-1937-73».act, «sfs-1937-81».act, «sfs-1937-179».act, «sfs-1937-313».act, «sfs-1937-346».act, «sfs-1937-540».act, «sfs-1937-591».act, «sfs-1937-810».act, «sfs-1937-882».act, «sfs-1937-977».act, «sfs-1938-107».act, «sfs-1938-121».act, «sfs-1938-159».act, «sfs-1938-189».act, «sfs-1938-216».act, «sfs-1938-274».act, «sfs-1938-279».act, «sfs-1938-470».act, «sfs-1938-677».act, «sfs-1939-6».act, «sfs-1939-159».act, «sfs-1939-174».act, «sfs-1939-175».act, «sfs-1939-208».act, «sfs-1939-299».act, «sfs-1939-350».act, «sfs-1939-608».act, «sfs-1939-609».act, «sfs-1939-707».act, «sfs-1939-727».act, «sfs-1939-741».act, «sfs-1939-783».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete SweLaw.S.d1930.cat : SweLaw.Act under SweLaw.S.d1930
+
+end SweLaw.S.d1930

@@ -1,0 +1,13 @@
+import SweLaw.S.y1980.P0
+import SweLaw.Kernel.Index
+
+namespace SweLaw.S.y1980
+open SweLaw
+
+/-- Every act of the bucket `y1980` held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«sfs-1980-2».act, «sfs-1980-3».act, «sfs-1980-5».act, «sfs-1980-11».act, «sfs-1980-12».act, «sfs-1980-20».act, «sfs-1980-32».act, «sfs-1980-38».act, «sfs-1980-50».act, «sfs-1980-63».act, «sfs-1980-64».act, «sfs-1980-70».act, «sfs-1980-77».act, «sfs-1980-94».act, «sfs-1980-100».act, «sfs-1980-116».act, «sfs-1980-122».act, «sfs-1980-123».act, «sfs-1980-133».act, «sfs-1980-140».act, «sfs-1980-152».act, «sfs-1980-261».act, «sfs-1980-287».act, «sfs-1980-301».act, «sfs-1980-303».act, «sfs-1980-307».act, «sfs-1980-343».act, «sfs-1980-361».act, «sfs-1980-369».act, «sfs-1980-371».act, «sfs-1980-376».act, «sfs-1980-377».act, «sfs-1980-384».act, «sfs-1980-387».act, «sfs-1980-393».act, «sfs-1980-394».act, «sfs-1980-398».act, «sfs-1980-400».act, «sfs-1980-402».act, «sfs-1980-411».act, «sfs-1980-415».act, «sfs-1980-416».act, «sfs-1980-424».act, «sfs-1980-431».act, «sfs-1980-438».act, «sfs-1980-440».act, «sfs-1980-447».act, «sfs-1980-456».act, «sfs-1980-483».act, «sfs-1980-489».act, «sfs-1980-497».act, «sfs-1980-507».act, «sfs-1980-535».act, «sfs-1980-541».act, «sfs-1980-547».act, «sfs-1980-548».act, «sfs-1980-556».act, «sfs-1980-565».act, «sfs-1980-571».act, «sfs-1980-572».act, «sfs-1980-578».act, «sfs-1980-589».act, «sfs-1980-598».act, «sfs-1980-607».act, «sfs-1980-612».act, «sfs-1980-613».act, «sfs-1980-616».act, «sfs-1980-620».act, «sfs-1980-621».act, «sfs-1980-624».act, «sfs-1980-628».act, «sfs-1980-631».act, «sfs-1980-640».act, «sfs-1980-657».act, «sfs-1980-659».act, «sfs-1980-696».act, «sfs-1980-705».act, «sfs-1980-719».act, «sfs-1980-743».act, «sfs-1980-747».act, «sfs-1980-749».act, «sfs-1980-754».act, «sfs-1980-759».act, «sfs-1980-770».act, «sfs-1980-772».act, «sfs-1980-789».act, «sfs-1980-803».act, «sfs-1980-806».act, «sfs-1980-845».act, «sfs-1980-846».act, «sfs-1980-848».act, «sfs-1980-849».act, «sfs-1980-863».act, «sfs-1980-864».act, «sfs-1980-865».act, «sfs-1980-872».act, «sfs-1980-894».act, «sfs-1980-896».act, «sfs-1980-900».act, «sfs-1980-953».act, «sfs-1980-954».act, «sfs-1980-966».act, «sfs-1980-995».act, «sfs-1980-996».act, «sfs-1980-1021».act, «sfs-1980-1024».act, «sfs-1980-1030».act, «sfs-1980-1035».act, «sfs-1980-1068».act, «sfs-1980-1070».act, «sfs-1980-1097».act, «sfs-1980-1102».act, «sfs-1980-1103».act, «sfs-1980-1128».act, «sfs-1980-1131».act, «sfs-1980-1132».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete SweLaw.S.y1980.cat : SweLaw.Act under SweLaw.S.y1980
+
+end SweLaw.S.y1980

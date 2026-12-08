@@ -1,0 +1,13 @@
+import SweLaw.S.y2012.P0
+import SweLaw.Kernel.Index
+
+namespace SweLaw.S.y2012
+open SweLaw
+
+/-- Every act of the bucket `y2012` held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«sfs-2012-1».act, «sfs-2012-30».act, «sfs-2012-31».act, «sfs-2012-34».act, «sfs-2012-39».act, «sfs-2012-42».act, «sfs-2012-75».act, «sfs-2012-113».act, «sfs-2012-114».act, «sfs-2012-121».act, «sfs-2012-140».act, «sfs-2012-144».act, «sfs-2012-145».act, «sfs-2012-146».act, «sfs-2012-161».act, «sfs-2012-169».act, «sfs-2012-175».act, «sfs-2012-179».act, «sfs-2012-208».act, «sfs-2012-210».act, «sfs-2012-211».act, «sfs-2012-237».act, «sfs-2012-238».act, «sfs-2012-259».act, «sfs-2012-263».act, «sfs-2012-273».act, «sfs-2012-275».act, «sfs-2012-278».act, «sfs-2012-316».act, «sfs-2012-318».act, «sfs-2012-331».act, «sfs-2012-332».act, «sfs-2012-346».act, «sfs-2012-354».act, «sfs-2012-358».act, «sfs-2012-363».act, «sfs-2012-365».act, «sfs-2012-409».act, «sfs-2012-419».act, «sfs-2012-453».act, «sfs-2012-455».act, «sfs-2012-488».act, «sfs-2012-492».act, «sfs-2012-503».act, «sfs-2012-509».act, «sfs-2012-515».act, «sfs-2012-516».act, «sfs-2012-517».act, «sfs-2012-520».act, «sfs-2012-533».act, «sfs-2012-540».act, «sfs-2012-545».act, «sfs-2012-546».act, «sfs-2012-558».act, «sfs-2012-559».act, «sfs-2012-560».act, «sfs-2012-561».act, «sfs-2012-562».act, «sfs-2012-565».act, «sfs-2012-566».act, «sfs-2012-595».act, «sfs-2012-596».act, «sfs-2012-605».act, «sfs-2012-606».act, «sfs-2012-611».act, «sfs-2012-623».act, «sfs-2012-631».act, «sfs-2012-638».act, «sfs-2012-653».act, «sfs-2012-656».act, «sfs-2012-663».act, «sfs-2012-666».act, «sfs-2012-667».act, «sfs-2012-669».act, «sfs-2012-671».act, «sfs-2012-674».act, «sfs-2012-694».act, «sfs-2012-699».act, «sfs-2012-700».act, «sfs-2012-707».act, «sfs-2012-708».act, «sfs-2012-735».act, «sfs-2012-741».act, «sfs-2012-742».act, «sfs-2012-749».act, «sfs-2012-772».act, «sfs-2012-806».act, «sfs-2012-810».act, «sfs-2012-811».act, «sfs-2012-821».act, «sfs-2012-824».act, «sfs-2012-826».act, «sfs-2012-828».act, «sfs-2012-838».act, «sfs-2012-843».act, «sfs-2012-848».act, «sfs-2012-852».act, «sfs-2012-854».act, «sfs-2012-858».act, «sfs-2012-861».act, «sfs-2012-865».act, «sfs-2012-866».act, «sfs-2012-870».act, «sfs-2012-872».act, «sfs-2012-873».act, «sfs-2012-880».act, «sfs-2012-881».act, «sfs-2012-882».act, «sfs-2012-883».act, «sfs-2012-884».act, «sfs-2012-969».act, «sfs-2012-970».act, «sfs-2012-976».act, «sfs-2012-978».act, «sfs-2012-989».act, «sfs-2012-990».act, «sfs-2012-992».act, «sfs-2012-993».act, «sfs-2012-994».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete SweLaw.S.y2012.cat : SweLaw.Act under SweLaw.S.y2012
+
+end SweLaw.S.y2012

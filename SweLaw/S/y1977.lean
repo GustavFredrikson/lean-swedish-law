@@ -1,0 +1,13 @@
+import SweLaw.S.y1977.P0
+import SweLaw.Kernel.Index
+
+namespace SweLaw.S.y1977
+open SweLaw
+
+/-- Every act of the bucket `y1977` held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«sfs-1977-11».act, «sfs-1977-12».act, «sfs-1977-13».act, «sfs-1977-20».act, «sfs-1977-21».act, «sfs-1977-32».act, «sfs-1977-34».act, «sfs-1977-35».act, «sfs-1977-37».act, «sfs-1977-53».act, «sfs-1977-55».act, «sfs-1977-67».act, «sfs-1977-68».act, «sfs-1977-75».act, «sfs-1977-76».act, «sfs-1977-85».act, «sfs-1977-105».act, «sfs-1977-175».act, «sfs-1977-178».act, «sfs-1977-179».act, «sfs-1977-180».act, «sfs-1977-216».act, «sfs-1977-218».act, «sfs-1977-263».act, «sfs-1977-265».act, «sfs-1977-266».act, «sfs-1977-267».act, «sfs-1977-268».act, «sfs-1977-269».act, «sfs-1977-284».act, «sfs-1977-292».act, «sfs-1977-293».act, «sfs-1977-305».act, «sfs-1977-306».act, «sfs-1977-344».act, «sfs-1977-358».act, «sfs-1977-360».act, «sfs-1977-386».act, «sfs-1977-387».act, «sfs-1977-393».act, «sfs-1977-396».act, «sfs-1977-419».act, «sfs-1977-433».act, «sfs-1977-439».act, «sfs-1977-440».act, «sfs-1977-458».act, «sfs-1977-459».act, «sfs-1977-461».act, «sfs-1977-475».act, «sfs-1977-476».act, «sfs-1977-477».act, «sfs-1977-480».act, «sfs-1977-484».act, «sfs-1977-486».act, «sfs-1977-494».act, «sfs-1977-495».act, «sfs-1977-496».act, «sfs-1977-497».act, «sfs-1977-502».act, «sfs-1977-523».act, «sfs-1977-535».act, «sfs-1977-547».act, «sfs-1977-551».act, «sfs-1977-553».act, «sfs-1977-566».act, «sfs-1977-575».act, «sfs-1977-577».act, «sfs-1977-580».act, «sfs-1977-581».act, «sfs-1977-585».act, «sfs-1977-595».act, «sfs-1977-622».act, «sfs-1977-623».act, «sfs-1977-625».act, «sfs-1977-628».act, «sfs-1977-642».act, «sfs-1977-654».act, «sfs-1977-722».act, «sfs-1977-729».act, «sfs-1977-740».act, «sfs-1977-741».act, «sfs-1977-743».act, «sfs-1977-752».act, «sfs-1977-754».act, «sfs-1977-774».act, «sfs-1977-785».act, «sfs-1977-792».act, «sfs-1977-818».act, «sfs-1977-819».act, «sfs-1977-827».act, «sfs-1977-937».act, «sfs-1977-945».act, «sfs-1977-951».act, «sfs-1977-965».act, «sfs-1977-975».act, «sfs-1977-981».act, «sfs-1977-987».act, «sfs-1977-994».act, «sfs-1977-1005».act, «sfs-1977-1008».act, «sfs-1977-1009».act, «sfs-1977-1016».act, «sfs-1977-1025».act, «sfs-1977-1066».act, «sfs-1977-1118».act, «sfs-1977-1119».act, «sfs-1977-1123».act, «sfs-1977-1127».act, «sfs-1977-1160».act, «sfs-1977-1166».act, «sfs-1977-1188».act, «sfs-1977-1194».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete SweLaw.S.y1977.cat : SweLaw.Act under SweLaw.S.y1977
+
+end SweLaw.S.y1977
