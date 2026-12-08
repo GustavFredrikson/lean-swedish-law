@@ -16,7 +16,7 @@ and the closing amendment marker ("Lag (2019:907)."); a block that starts "1. " 
 A paragraph whose words are "har upphävts" / "upphävd" is repealed. A chapter heading "N kap. har upphävts" records
 the chapter as repealed.
 """
-import csv, json, os, re, sys
+import csv, glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(ROOT), "sweden-law")
@@ -29,6 +29,7 @@ PAR_HEAD = re.compile(r"^(\d+\s?[a-z]?)\s§\s*(.*)$", re.S)
 DATED = re.compile(r"/(Upphör att gälla|Träder i kraft) [UI]:[0-9-]+/\s*")
 TRAILER = re.compile(r"^(Lag|Förordning|Kungörelse|Instruktion|Stadga|Reglemente|Tillkännagivande|Kungl\. Maj:ts \w+|"
                      r"Förordningen|Lagen|Cirkulär|Brev|Resolution)\s*\(\d{4}:[0-9a-z .]+\)\.?$", re.I)
+REPEALED_PAR = re.compile(r"^\d+\s?[a-z]?\s§\s+(har upphävts|Har upphävts|upphävd|Upphävd|har upphört|Har upphört)")
 REPEALED = re.compile(r"^(har upphävts|Har upphävts|upphävd|Upphävd|har upphört|Har upphört|upphävs|Upphävs)")
 PUNKT = re.compile(r"^(\d+)\s?([a-z])?\.\s")
 CHAP_REPEALED = re.compile(r"^#+\s*(\d+\s?[a-z]?)\s*kap\.?\s+(har upphävts|upphävd|har upphört)", re.I)
@@ -172,6 +173,16 @@ def main():
                     elif len(parts) != 1:
                         continue
                     heads, body = read_par(os.path.join(d, rel))
+                    # dated versions ("3~2.md") beside the file: if the file says "har upphävts" but a version is
+                    # still law, read that version instead (e.g. 1949:381 19 kap. 3 §, re-enacted by 2026:490)
+                    stem = os.path.join(d, rel)[:-3]
+                    vers = sorted(glob.glob(glob.escape(stem) + "~*.md"))
+                    if vers and any(REPEALED_PAR.match(DATED.sub("", b)) for b in body[:2]):
+                        for v in reversed(vers):
+                            vh, vb = read_par(v)
+                            if not any(REPEALED_PAR.match(DATED.sub("", b)) for b in vb[:2]):
+                                heads, body = [h for h in vh if not CHAP_REPEALED.match(h)], vb
+                                break
                     for h in heads:
                         cm = CHAP_REPEALED.match(h)
                         if cm:

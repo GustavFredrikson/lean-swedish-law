@@ -2,42 +2,43 @@
  "acts_in_catalogue": 11437,
  "acts_in_force": 5303,
  "paragraphs_in_force_acts": 106829,
- "stycken_and_punkter": 295610,
- "references_read": 142029,
- "references_proved_ok": 85306,
+ "stycken_and_punkter": 295660,
+ "references_read": 141578,
+ "references_proved_ok": 85184,
  "references_by_result": {
-  "noArt": 1242,
-  "ok": 135047,
-  "inactive": 269,
+  "noArt": 1241,
+  "ok": 134795,
+  "inactive": 254,
   "unknownAct": 136,
-  "actInactive": 2912,
-  "notInSource": 2152,
-  "noSub": 264,
+  "actInactive": 2730,
+  "notInSource": 2150,
+  "noSub": 265,
   "future": 7
  },
- "faults": 1986,
+ "faults": 1642,
  "unproved_candidates": {
-  "noArt": 21,
+  "noArt": 16,
   "noSub": 115
  },
  "faults_by_kind": {
-  "reference/refToInactive/inactive": 111,
-  "reference/refToInactive/actInactive": 1875
+  "reference/refToInactive/inactive": 102,
+  "reference/refToInactive/actInactive": 1540
  },
  "modules": {
   "S": 67,
-  "R": 214,
-  "F": 20
+  "R": 213,
+  "F": 17
  },
  "faults_by_context": {
-  "live": 788,
-  "temporary": 553,
-  "past_period": 482,
-  "treaty": 163
+  "live": 589,
+  "temporary": 327,
+  "past_period": 484,
+  "earlier_law": 128,
+  "treaty": 114
  },
  "live_faults_by_result": {
-  "inactive": 89,
-  "actInactive": 699
+  "inactive": 74,
+  "actInactive": 515
  },
- "live_citing_acts": 417
+ "live_citing_acts": 335
 }

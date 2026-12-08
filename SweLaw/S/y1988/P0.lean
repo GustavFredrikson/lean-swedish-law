@@ -1516,7 +1516,7 @@ noncomputable def «sfs-1988-1612».act : Act := ⟨"sfs-1988-1612", .inForce, 1
 noncomputable def «sfs-1988-1614».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1988-1614».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1988-1614».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1988-1614».a3 : Art := ⟨"4", .repealed, []⟩
+noncomputable def «sfs-1988-1614».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1988-1614».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1988-1614».act : Act := ⟨"sfs-1988-1614", .inForce, 1988, [«sfs-1988-1614».a0, «sfs-1988-1614».a1, «sfs-1988-1614».a2, «sfs-1988-1614».a3, «sfs-1988-1614».a4]⟩
 

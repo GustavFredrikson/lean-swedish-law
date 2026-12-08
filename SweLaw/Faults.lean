@@ -15,6 +15,3 @@ import SweLaw.F.F13
 import SweLaw.F.F14
 import SweLaw.F.F15
 import SweLaw.F.F16
-import SweLaw.F.F17
-import SweLaw.F.F18
-import SweLaw.F.F19
