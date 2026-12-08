@@ -10,13 +10,7 @@ noncomputable def «sfs-1999-3».act : Act := ⟨"sfs-1999-3", .inForce, 1999, [
 
 noncomputable def «sfs-1999-9».act : Act := ⟨"sfs-1999-9", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-18».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-18».act : Act := ⟨"sfs-1999-18", .inForce, 1999, [«sfs-1999-18».a0, «sfs-1999-18».a1, «sfs-1999-18».a2, «sfs-1999-18».a3, «sfs-1999-18».a4, «sfs-1999-18».a5]⟩
+noncomputable def «sfs-1999-18».act : Act := ⟨"sfs-1999-18", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-32».act : Act := ⟨"sfs-1999-32", .repealed, 1999, []⟩
 
@@ -214,8 +208,7 @@ noncomputable def «sfs-1999-208».act : Act := ⟨"sfs-1999-208", .repealed, 19
 
 noncomputable def «sfs-1999-209».act : Act := ⟨"sfs-1999-209", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-212».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce), ("st-7", .inForce), ("st-8", .inForce), ("st-9", .inForce)]⟩
-noncomputable def «sfs-1999-212».act : Act := ⟨"sfs-1999-212", .inForce, 1999, [«sfs-1999-212».a0]⟩
+noncomputable def «sfs-1999-212».act : Act := ⟨"sfs-1999-212", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-213».act : Act := ⟨"sfs-1999-213", .repealed, 1999, []⟩
 
@@ -244,18 +237,7 @@ noncomputable def «sfs-1999-221».act : Act := ⟨"sfs-1999-221", .inForce, 199
 
 noncomputable def «sfs-1999-233».act : Act := ⟨"sfs-1999-233", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-234».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1999-234».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-234».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-234».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-234».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce), ("st-2/p-1", .inForce), ("st-2/p-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1999-234».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-234».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-234».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1999-234».a8 : Art := ⟨"9", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-234».a9 : Art := ⟨"10", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-234».a10 : Art := ⟨"11", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce)]⟩
-noncomputable def «sfs-1999-234».act : Act := ⟨"sfs-1999-234", .inForce, 1999, [«sfs-1999-234».a0, «sfs-1999-234».a1, «sfs-1999-234».a2, «sfs-1999-234».a3, «sfs-1999-234».a4, «sfs-1999-234».a5, «sfs-1999-234».a6, «sfs-1999-234».a7, «sfs-1999-234».a8, «sfs-1999-234».a9, «sfs-1999-234».a10]⟩
+noncomputable def «sfs-1999-234».act : Act := ⟨"sfs-1999-234", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-241».act : Act := ⟨"sfs-1999-241", .repealed, 1999, []⟩
 
@@ -268,9 +250,7 @@ noncomputable def «sfs-1999-250».act : Act := ⟨"sfs-1999-250", .repealed, 19
 
 noncomputable def «sfs-1999-256».act : Act := ⟨"sfs-1999-256", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-264».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-264».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-264».act : Act := ⟨"sfs-1999-264", .inForce, 1999, [«sfs-1999-264».a0, «sfs-1999-264».a1]⟩
+noncomputable def «sfs-1999-264».act : Act := ⟨"sfs-1999-264", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-265».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1999-265».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce)]⟩
@@ -477,15 +457,7 @@ noncomputable def «sfs-1999-608».act : Act := ⟨"sfs-1999-608", .repealed, 19
 
 noncomputable def «sfs-1999-610».act : Act := ⟨"sfs-1999-610", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-613».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-613».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-613».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-1999-613».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce)]⟩
-noncomputable def «sfs-1999-613».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-613».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-613».a6 : Art := ⟨"7", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-613».a7 : Art := ⟨"8", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-613».act : Act := ⟨"sfs-1999-613", .inForce, 1999, [«sfs-1999-613».a0, «sfs-1999-613».a1, «sfs-1999-613».a2, «sfs-1999-613».a3, «sfs-1999-613».a4, «sfs-1999-613».a5, «sfs-1999-613».a6, «sfs-1999-613».a7]⟩
+noncomputable def «sfs-1999-613».act : Act := ⟨"sfs-1999-613", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-614».act : Act := ⟨"sfs-1999-614", .repealed, 1999, []⟩
 
@@ -721,13 +693,7 @@ noncomputable def «sfs-1999-678».act : Act := ⟨"sfs-1999-678", .inForce, 199
 
 noncomputable def «sfs-1999-704».act : Act := ⟨"sfs-1999-704", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-707».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-707».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-707».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-707».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-707».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-707».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-707».act : Act := ⟨"sfs-1999-707", .inForce, 1999, [«sfs-1999-707».a0, «sfs-1999-707».a1, «sfs-1999-707».a2, «sfs-1999-707».a3, «sfs-1999-707».a4, «sfs-1999-707».a5]⟩
+noncomputable def «sfs-1999-707».act : Act := ⟨"sfs-1999-707", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-710».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-1/p-7", .inForce)]⟩
 noncomputable def «sfs-1999-710».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
@@ -898,8 +864,7 @@ noncomputable def «sfs-1999-799».act : Act := ⟨"sfs-1999-799", .repealed, 19
 
 noncomputable def «sfs-1999-836».act : Act := ⟨"sfs-1999-836", .repealed, 1999, []⟩
 
-noncomputable def «sfs-1999-855».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-855».act : Act := ⟨"sfs-1999-855", .inForce, 1999, [«sfs-1999-855».a0]⟩
+noncomputable def «sfs-1999-855».act : Act := ⟨"sfs-1999-855", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-856».act : Act := ⟨"sfs-1999-856", .repealed, 1999, []⟩
 
@@ -954,13 +919,7 @@ noncomputable def «sfs-1999-892».act : Act := ⟨"sfs-1999-892", .inForce, 199
 noncomputable def «sfs-1999-902».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-1999-902».act : Act := ⟨"sfs-1999-902", .inForce, 1999, [«sfs-1999-902».a0]⟩
 
-noncomputable def «sfs-1999-903».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-903».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce), ("st-1/p-4", .inForce), ("st-1/p-5", .inForce), ("st-1/p-6", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-1999-903».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-903».a3 : Art := ⟨"4", .repealed, []⟩
-noncomputable def «sfs-1999-903».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-903».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1999-903».act : Act := ⟨"sfs-1999-903", .inForce, 1999, [«sfs-1999-903».a0, «sfs-1999-903».a1, «sfs-1999-903».a2, «sfs-1999-903».a3, «sfs-1999-903».a4, «sfs-1999-903».a5]⟩
+noncomputable def «sfs-1999-903».act : Act := ⟨"sfs-1999-903", .repealed, 1999, []⟩
 
 noncomputable def «sfs-1999-932».act : Act := ⟨"sfs-1999-932", .repealed, 1999, []⟩
 

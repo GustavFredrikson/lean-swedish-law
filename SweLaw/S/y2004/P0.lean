@@ -1087,8 +1087,7 @@ noncomputable def «sfs-2004-368».act : Act := ⟨"sfs-2004-368", .repealed, 20
 
 noncomputable def «sfs-2004-371».act : Act := ⟨"sfs-2004-371", .repealed, 2004, []⟩
 
-noncomputable def «sfs-2004-375».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce), ("st-7", .inForce)]⟩
-noncomputable def «sfs-2004-375».act : Act := ⟨"sfs-2004-375", .inForce, 2004, [«sfs-2004-375».a0]⟩
+noncomputable def «sfs-2004-375».act : Act := ⟨"sfs-2004-375", .repealed, 2004, []⟩
 
 noncomputable def «sfs-2004-411».act : Act := ⟨"sfs-2004-411", .repealed, 2004, []⟩
 
@@ -1204,15 +1203,9 @@ noncomputable def «sfs-2004-491».act : Act := ⟨"sfs-2004-491", .inForce, 200
 
 noncomputable def «sfs-2004-501».act : Act := ⟨"sfs-2004-501", .repealed, 2004, []⟩
 
-noncomputable def «sfs-2004-505».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-505».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2004-505».act : Act := ⟨"sfs-2004-505", .inForce, 2004, [«sfs-2004-505».a0, «sfs-2004-505».a1]⟩
+noncomputable def «sfs-2004-505».act : Act := ⟨"sfs-2004-505", .repealed, 2004, []⟩
 
-noncomputable def «sfs-2004-506».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-506».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-506».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-506».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-506».act : Act := ⟨"sfs-2004-506", .inForce, 2004, [«sfs-2004-506».a0, «sfs-2004-506».a1, «sfs-2004-506».a2, «sfs-2004-506».a3]⟩
+noncomputable def «sfs-2004-506».act : Act := ⟨"sfs-2004-506", .repealed, 2004, []⟩
 
 noncomputable def «sfs-2004-519».act : Act := ⟨"sfs-2004-519", .repealed, 2004, []⟩
 
@@ -1968,12 +1961,7 @@ noncomputable def «sfs-2004-1200».act : Act := ⟨"sfs-2004-1200", .repealed, 
 
 noncomputable def «sfs-2004-1205».act : Act := ⟨"sfs-2004-1205", .repealed, 2004, []⟩
 
-noncomputable def «sfs-2004-1222».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-1222».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-1222».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-1222».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-1222».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2004-1222».act : Act := ⟨"sfs-2004-1222", .inForce, 2004, [«sfs-2004-1222».a0, «sfs-2004-1222».a1, «sfs-2004-1222».a2, «sfs-2004-1222».a3, «sfs-2004-1222».a4]⟩
+noncomputable def «sfs-2004-1222».act : Act := ⟨"sfs-2004-1222", .repealed, 2004, []⟩
 
 noncomputable def «sfs-2004-1225».act : Act := ⟨"sfs-2004-1225", .repealed, 2004, []⟩
 

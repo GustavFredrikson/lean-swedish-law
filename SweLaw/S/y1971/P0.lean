@@ -72,11 +72,7 @@ noncomputable def «sfs-1971-130».act : Act := ⟨"sfs-1971-130", .inForce, 197
 
 noncomputable def «sfs-1971-133».act : Act := ⟨"sfs-1971-133", .repealed, 1971, []⟩
 
-noncomputable def «sfs-1971-139».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1971-139».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1971-139».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-1971-139».a3 : Art := ⟨"4", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-1971-139».act : Act := ⟨"sfs-1971-139", .inForce, 1971, [«sfs-1971-139».a0, «sfs-1971-139».a1, «sfs-1971-139».a2, «sfs-1971-139».a3]⟩
+noncomputable def «sfs-1971-139».act : Act := ⟨"sfs-1971-139", .repealed, 1971, []⟩
 
 noncomputable def «sfs-1971-171».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce)]⟩
 noncomputable def «sfs-1971-171».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩

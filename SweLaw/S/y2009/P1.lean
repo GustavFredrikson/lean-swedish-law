@@ -3,11 +3,6 @@ import SweLaw.Kernel.Basic
 namespace SweLaw.S.y2009
 open SweLaw
 
-noncomputable def «sfs-2009-1240».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce)]⟩
-noncomputable def «sfs-2009-1240».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
-noncomputable def «sfs-2009-1240».a2 : Art := ⟨"3", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2009-1240».act : Act := ⟨"sfs-2009-1240", .inForce, 2009, [«sfs-2009-1240».a0, «sfs-2009-1240».a1, «sfs-2009-1240».a2]⟩
-
 noncomputable def «sfs-2009-1243».act : Act := ⟨"sfs-2009-1243", .repealed, 2009, []⟩
 
 noncomputable def «sfs-2009-1248».a0 : Art := ⟨"ingress", .inForce, [("st-1", .inForce)]⟩

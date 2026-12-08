@@ -1,157 +1,203 @@
 # Report: a formal audit of references in the Swedish statute book
 
 8 December 2026. Source: `lexifina/sweden-law` at commit `773972bb09`. It holds the SFS acts in force on 28 October
-2026, as consolidated by Regeringskansliet (SFST) and published as Riksdagen open data.
+2026, as consolidated by Regeringskansliet (SFST) and published as Riksdagen open data. The "tidsbestämd" end dates of
+time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 December 2026
+([`data/time_limits.csv`](data/time_limits.csv)).
 
 ## Summary
 
-- **1,683 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
-  kernel proves from the structure of the statute book that the cited act is repealed, or the cited paragraph "har
-  upphävts", or the cited chapter was repealed as a whole.
-- **607 of them are in provisions that still read as live law**, spread over 337 acts in force. The other 1,076 are in
-  provisions that are spent or historical by nature (a past tax year, a transitional act, a treaty, a right granted
-  under the old law). Those are kept, but counted apart.
-- **87,797 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
-- **The reading is right about 97% of the time.** In a fresh random sample of 80 live faults, the fixed rules read the
-  reference right in 78 (97.5%, 95% CI 91.3–99.3%). In 69 of the 80 (86.3%, CI 77.0–92.1%), the reference is also stale
-  in substance, not only in form. The check was done by an AI assistant reading the source text. No lawyer has
+- **919 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
+  kernel proves from the structure of the statute book that the cited act is repealed or has expired, or the cited
+  paragraph "har upphävts", or the cited chapter was repealed as a whole.
+- **300 of them are in provisions that still read as live law**, spread over 211 acts in force. The other 619 are in
+  provisions that are spent or historical by nature, or covered by a general redirect rule. Those are kept, but
+  counted apart.
+- **85,002 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
+- **These are reference anomalies, not proven legal contradictions.** The rules read the reference right in all 50
+  of a fresh random sample of live faults (95% CI 92.9–100%). But only about half of them (25 of 50, CI 37–63%) are
+  defects that a drafter should fix. The rest are legacy references: they name old law on purpose, for old cases, old
+  loans or a spent support scheme. The check was done by an AI assistant reading the source text. No lawyer has
   reviewed it.
 
-| Where the citing provision sits | Faults | Cited act repealed | Cited § or chapter repealed |
+| Where the citing provision sits | Faults | Cited act repealed or expired | Cited § or chapter repealed |
 |---|---:|---:|---:|
-| **Live law** (none of the rules below apply) | **607** | 529 | 78 |
-| Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 489 | 477 | 12 |
-| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 341 | 330 | 11 |
-| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 130 | 122 | 8 |
+| **Live law** (none of the rules below apply) | **300** | 236 | 64 |
+| Redirected: a general rule makes references to the old act read as references to its successor | 20 | 20 | 0 |
+| Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 285 | 274 | 11 |
+| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 79 | 74 | 5 |
+| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 119 | 112 | 7 |
 | Treaty (dubbelbeskattningsavtal and other agreements, which cite the laws of their day) | 116 | 116 | 0 |
-| **All** | **1,683** | 1,574 | 109 |
+| **All** | **919** | 832 | 87 |
 
-The split is made by fixed rules on the citing act's title and the citing text (`tools/classify.py`). Lean does not
-prove it. The live list is [`results/faults_live.csv`](results/faults_live.csv). The full list, with a `context`
-column, is [`results/faults.csv`](results/faults.csv).
+The split is made by fixed rules on the citing act's title and text and on the redirect rules found in the statute
+book (`tools/classify.py`, `tools/redirects.py`). Lean does not prove it. The live list is
+[`results/faults_live.csv`](results/faults_live.csv). The full list, with `context` and `checks` columns, is
+[`results/faults.csv`](results/faults.csv).
 
-## Ten clear examples in live law
+### What changed since v0.1.0
 
-Each was read against the source text, including the repealing act's transitional provisions.
+v0.1.0 reported 1,642 faults, 589 of them live. Two errors made those numbers too high. An outside check of the
+ten examples, read against Riksdagen's own records, found both.
 
-1. **Ransoneringslagen (1978:268) 55 §** says "offentlighets- och sekretesslagen (1980:100)". That is the new law's
-   name with the old law's number. Sekretesslagen (1980:100) was replaced by offentlighets- och sekretesslagen
-   (2009:400). The paragraph was last amended in 2009 (2009:424), and the number was left as it was.
+- **Expired acts were counted as in force.** 571 of the 5,303 acts that the source lists as in force are
+  time-limited ("tidsbestämd") to a day that has passed. 453 of them are förordningar, and the median end date is
+  1 October 2001. They are no longer law, but the source has no field for that. Their references are now left out,
+  and a reference *to* one of them now counts as a reference to law that has ended. That leaves 4,732 acts in force.
+  Two of the ten v0.1.0 examples came from such acts: lag (2008:854), which ended on 1 January 2015, and the
+  Norrbotten county instruction (1988:972), which ended on 1 July 1991.
+- **Redirect rules were not read.** Many replacing acts say that references to the old act shall be read as
+  references to the new one. For example, lagen (2010:111) om införande av socialförsäkringsbalken 1 kap. 7 § and
+  2 kap. 4 § do this, and so do offentlighets- och sekretesslagen's övergångsbestämmelser, punkt 2. The rules now
+  find 147 such provisions, which cover 144 replaced acts, and mark the faults they cover as "redirected".
+
+## Examples, checked against the text
+
+Each example was read against the source text, including the repealing act's transitional provisions.
+
+### Reference defects
+
+1. **Lagen (2015:1016) om resolution 18 kap. 20 § and 19 kap. 16 §** require Riksgäldskontoret to set the board's
+   rules of procedure "i enlighet med 8 kap. 6 § aktiebolagslagen (2005:551)". That § was repealed on 1 August 2014
+   (2014:539), before the resolution act was written. *Stale when written.*
 2. **Lagen (1994:1547) om tullfrihet m.m. 8 and 9 §§** apply "4 kap. 5, 16, 17 och 24–43 §§ tullagen (2016:253)".
-   Tullagen 4 kap. was repealed as a whole on 7 November 2024 (2024:753).
-3. **Lagen (2015:1016) om resolution 18 kap. 20 § and 19 kap. 16 §** cite aktiebolagslagen 8 kap. 6 §. That § was
-   repealed on 1 August 2014 (2014:539), before the resolution act was written.
-4. **Järnvägsmarknadslagen (2022:365) 2 kap. 5 §** cites lagen (1996:764) om företagsrekonstruktion. It was replaced
-   by lagen (2022:964) on 1 August 2022, two months after the railway act came into force.
-5. **Utsökningsbalken 5 kap. 6 §** measures funeral money by the prisbasbelopp "enligt lagen (1962:381) om allmän
-   försäkring". That act was replaced by socialförsäkringsbalken in 2011.
-6. **Offentlighets- och sekretesslagen (2009:400) 28 kap. 7 a §** gives secrecy in cases about vårdnadsbidrag under
-   lagen (2008:307), which was repealed on 1 January 2017.
-7. **Lagen (2008:854) om åtgärder för att utreda vissa samhällsfarliga brott 1 §** lists crimes under lagen
-   (2003:148) om straff för terroristbrott, lagen (2002:444), lagen (2010:299) and lagen (1990:409) om skydd för
-   företagshemligheter. All four have been replaced (by terroristbrottslagen (2022:666) and lagen (2018:558)).
-   Lagen (1952:98) 1 § has the same terroristbrott reference.
-8. **Skollagen (2010:800) 6 a kap. 8 §** cites "9 kap. 5 § vapenlagen (1996:67)". Vapenlagen (2026:408) replaced it
-   on 1 June 2026.
-9. **Förordningen (2015:284) med instruktion för Socialstyrelsen 18 §** gives its council "ärenden om tillstånd till
-   ingående av äktenskap enligt 15 kap. 1 § äktenskapsbalken". That § was repealed on 1 July 2026 (2026:947), though
-   permissions granted before then still count.
-10. **Förordningen (1988:972) med instruktion för länsstyrelsen i Norrbottens län** cites 16 repealed acts, among them
-    the förvaltningslag (1986:223), allmänna ordningsstadgan (1956:617) and lagen (1976:600) om offentlig anställning.
-    It is formally in force but has not been kept up to date.
+   Tullagen 4 kap. was repealed as a whole on 7 November 2024 (2024:753), when the customs powers moved to
+   tullbefogenhetslagen (2024:710).
+3. **Skollagen (2010:800) 6 a kap. 8 §** cites "9 kap. 5 § vapenlagen (1996:67)". Vapenlagen (2026:408) replaced it
+   on 1 June 2026, and the matching rule in 5 kap. 23 § was updated to "18 kap. 12 § vapenlagen (2026:408)".
+   *Inconsistent update.*
+4. **Lagen (1996:810) om registrering av riksdagsledamöters åtaganden och ekonomiska intressen 16 §** applies the
+   rules on correction and damages "i personuppgiftslagen (1998:204)". That act was repealed on 25 May 2018, and the
+   same act cites its successor, lagen (2018:218), elsewhere. *Inconsistent update.*
+5. **Lagen (2005:807) om ersättning för viss mervärdesskatt för kommuner, regioner, kommunalförbund och
+   samordningsförbund 17 §** refers to "mervärdesskattelagen (1994:200)". It was replaced by mervärdesskattelagen
+   (2023:200) on 1 July 2023, which the same act cites elsewhere. *Inconsistent update.*
+6. **Miljötillsynsförordningen (2011:13) 3 kap. 5 §** cites "3 § 2 förordningen (2018:1939) om invasiva främmande
+   arter". That förordning was replaced on 15 May 2026 (2026:311), which the same förordning cites elsewhere.
+   *Inconsistent update.*
+7. **Ransoneringslagen (1978:268) 55 §** says "offentlighets- och sekretesslagen (1980:100)". That is the new law's
+   name with the old law's number. Sekretesslagen (1980:100) was replaced by offentlighets- och sekretesslagen
+   (2009:400), and the paragraph was last amended in 2009 (2009:424). The outside check found the same wording in the
+   printed SFS 2009:424. OSL's redirect rule limits the legal effect, so this one is counted as "redirected", not
+   live. *Name and number mismatch.*
+
+### Legacy references: stale in form, meaning kept
+
+8. **Järnvägsmarknadslagen (2022:365) 2 kap. 5 §** cites lagen (1996:764) om företagsrekonstruktion, replaced by
+   lagen (2022:964) on 1 August 2022. The old act still applies to reconstructions begun before then, so the
+   reference works for old cases but misses new ones.
+9. **Utsökningsbalken 5 kap. 6 §** measures funeral money by the prisbasbelopp "enligt lagen (1962:381) om allmän
+   försäkring". Lagen (2010:111) 2 kap. 4 § makes that mean prisbasbelopp under socialförsäkringsbalken. *Redirected.*
+10. **Offentlighets- och sekretesslagen (2009:400) 28 kap. 7 a §** gives secrecy in cases about vårdnadsbidrag under
+    lagen (2008:307), which has been repealed. Secrecy can still matter for old cases. The outside check also reports
+    that SFS 2015:757 gives an earlier repeal date than Riksdagen's register. That is not verified here.
+11. **Förordningen (2015:284) med instruktion för Socialstyrelsen 18 §** gives its council "ärenden om tillstånd till
+    ingående av äktenskap enligt 15 kap. 1 § äktenskapsbalken". That § was repealed on 1 July 2026 (2026:947), but
+    transitional rules keep some applications and earlier permissions alive.
+
+## Mechanical checks
+
+Each fault carries tags in the `checks` column. They come from fixed rules and are not proved.
+
+| Check | Rule | Live | All |
+|---|---|---:|---:|
+| `invalid_at_enactment` | the citing paragraph got its present wording after the cited act, § or chapter ended | 70 | 131 |
+| `inconsistent_update` | the citing act cites the repealed act here, and its successor elsewhere | 18 | 81 |
+| `name_id_mismatch` | the name before the SFS number is the successor's name, not the cited act's | 0 | 1 |
+
+These tags point at likely defects, but they don't prove them. A förordning from 2026 that lists the covid support
+schemes of 2020–2021 is "stale when written" on purpose (förordningen (2026:162) 11 kap. 8 §).
+
+The other categories in the outside check's list are handled like this:
+- *Reference to a repealed act or section*: the `result` column.
+- *Redirected by transitional law*: the "redirected" context.
+- *Historical applicability*: the "earlier law" context, which is partial.
+- *Expired source act*: excluded.
+- *Incorrect source metadata*: not detected.
 
 ## Conclusions
 
-**Most stale references come from a replaced act, not from a renumbered paragraph.** 515 of the 589 live faults
-(87%) cite a whole act that has been repealed, and in all 515 the act has a named successor. Only 74 cite a repealed
-paragraph or chapter of an act that is still in force, and 28 of those are inside the citing act itself.
+**These are anomalies to check, not errors to count.** Half of the live faults in the sample are real defects. The
+other half name old law on purpose, so the same mechanical result covers both. A reader has to look at each one.
+Treat the 300 as a worklist, with roughly 150 (CI 110–190) defects in it.
 
-**References stay stale for a long time.** The median cited act was repealed 18 years ago. 347 of the 515 were
-repealed 15 or more years ago, and 75 within the last 5 years. In 132 cases, the citing act has been amended since
-the cited act was repealed, and the reference was left as it was.
+**Most stale references come from a replaced act.** 236 of the 300 live faults (79%) cite a whole act that has been
+repealed or has expired. In 216 of them the act has a named successor. Only 64 cite a repealed paragraph or chapter
+of an act that is still in force, and 27 of those are inside the citing act itself.
 
-**Förordningar carry most of them.** 429 of the 589 live faults (73%) are in förordningar or kungörelser, which make
-up 58% of the acts in force. A government ordinance is easy to leave in force after its subject has moved on. The
-worst cases are old agency instructions and support schemes, such as länsstyrelsen i Norrbottens län (1988:972, 16),
-arbetslivsutveckling (1992:1333, 13) and Post- och telestyrelsens finansiering (2003:398, 13).
+**References stay stale for a long time.** The median cited act ended 14 years ago. 107 of the 236 ended 15 or more
+years ago, and 64 within the last 5 years. In 70 live cases the citing paragraph was reworded after the cited law
+ended, and the reference was carried along.
 
-**The faults are concentrated.** 235 of the 335 citing acts have exactly one live fault. The 20 worst acts hold 135
-(23%). On the cited side, konkurrenslagen (1993:20) is cited 44 times, almost all from the 1993 block-exemption
-förordningar, which are formally still in force. Next come verksförordningen (1995:1322, 16), förvaltningslagen
-(1986:223, 14), skollagen (1985:1100, 13) and the 1973 laws on arbetslöshetsförsäkring and kontant
-arbetsmarknadsstöd (10 each).
+**Förordningar carry most of them.** 209 of the 300 live faults (70%) are in förordningar or kungörelser, which make
+up 61% of the acts in force.
 
-**The 1980s and 1990s are the worst decades.** Per 1,000 resolved references, acts from the 1980s have 17.4 live
-faults and acts from the 1990s 11.4. Acts from the 2010s have 2.1, and acts from the 2020s 1.9. The 2020s are not
-clean, though: examples 4, 8 and 9 above are all recent.
+**The faults are spread thin.** 168 of the 211 citing acts have exactly one live fault, and the 20 worst acts hold
+85 (28%). The repealed acts cited most often are skattebetalningslagen (1997:483, 11), vattenlagen (1983:291, 9),
+taxeringslagen (1956:623, 8), personuppgiftslagen (1998:204, 6) and mervärdesskattelagen (1994:200, 5). Other acts make 9 live
+references to repealed paragraphs of skollagen (2010:800).
 
-**What this means.** The proved faults are not misprints that make a law unreadable. In most of them a reader can
-see what was meant, and transitional rules often keep the old act alive for old cases. They are places where the
-statute book asks the reader to look up a text that no longer applies. A drafter who updates an act could run this
-check first, at no cost.
+**Acts from the 1970s and 1980s are the worst.** Per 1,000 resolved references, acts from the 1980s have 8.3 live
+faults and acts from the 1970s 6.3. Acts from the 2010s have 1.7, and acts from the 2020s 2.8. The 2020s figure is
+higher than the 2010s because recent replacements, like vapenlagen and mervärdesskattelagen, have not yet been
+followed up everywhere.
+
+**Expiry matters as much as repeal.** One act in nine that the source calls "in force" has in fact ended. Any
+analysis of Swedish law built on consolidated texts alone will count those acts as law.
 
 ## How the faults are found and what is proved
 
 1. **Structure.** Every act in force is read into acts, chapters, paragraphs, stycken and punkter, each with its
-   status. That gives 5,303 acts, 106,829 paragraphs, and 295,660 stycken and punkter. Lean checks that each catalogue
+   status. That gives 4,732 acts, 102,278 paragraphs, and 282,141 stycken and punkter. Lean checks that each catalogue
    bucket lists exactly the acts declared in it.
-2. **References.** Fixed rules (regular expressions, no language model) read 144,159 references out of the words. For
-   example: "3 kap. 5 § andra stycket", "1–5 §§", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen", and bare
-   act names unambiguously bound to an SFS number elsewhere in the same act. A reference is used only when the
+2. **References.** Fixed rules (regular expressions, no language model) read 139,116 references out of the words. For
+   example: "3 kap. 5 § andra stycket", "1–5 §§", "lagen (2011:1244)", "brottsbalken". A reference is used only when the
    rules can tell for certain which act it means. That leaves out "i den lagen", "lagen om ..." with no number, EU acts,
    lists of another act's paragraphs, repealing clauses, and any reference in a stycke that speaks of an earlier
    wording ("i dess lydelse före"). "5 § lagen (2011:1244)" counts once, as a reference to the paragraph.
-3. **Proof.** For the 87,797 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
-   punkt exists and is in force. For the 1,683 faults, `decide +kernel` proves from the structure that the cited thing
+3. **Proof.** For the 85,002 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
+   punkt exists and is in force. For the 919 faults, `decide +kernel` proves from the structure that the cited thing
    is not in force.
 
-A theorem proves the fault **given the reading**. It does not prove that the rules read the reference right, or that
-the source text is right.
+A theorem proves the fault **given the reading and the source's statuses**. It does not prove that the rules read
+the reference right, that the source text and dates are right, or that the reference matters legally.
 
 ### How reliable the reading is
 
-Three random samples of live faults were checked by an AI assistant reading the source text. No lawyer reviewed them.
+Random samples of live faults were checked by an AI assistant reading the source text. No lawyer reviewed them.
 
-- **Samples A (100) and B (100)** were used to find and fix mistakes in the rules. The fixes were: repealing and
-  commencement clauses ("upphävs", "träder i kraft") are no longer read as references; a punkt list after a § ("3 § 2,
-  5 och 7") is no longer read as paragraphs; acts not yet in force are no longer faults; a paragraph that "har
-  upphävts" but has a dated version still in force is now read as in force.
-- **Sample C (80)** was drawn after those fixes and was not used to tune the rules.
-  - **Reading right:** 78 of 80, 97.5% (Wilson 95% CI 91.3–99.3%). Both misses were punkt lists read as paragraphs
-    ("15 kap. 3 § 2, 5 §", "6 a § 1, 4, 5 och 7 och 9 §"). The first is now fixed.
-  - **Stale in substance:** 69 of 80, 86.3% (CI 77.0–92.1%). The other 9 are right readings in provisions that are
-    spent in practice, for example a transitional rule that keeps the old act alive for old cases, or a provision that
-    names the earlier law on purpose in a way the rules did not catch.
-
-Applied to the 589 live faults, this means roughly 510 (CI 450–545) are references that are stale in substance.
+- **Samples A, B and C (v0.1.0)** were used to find and fix mistakes in the rules. They did not catch the expired
+  acts, because the text of an expired act looks like the text of an act in force.
+- **Sample D (50, drawn from the 300 live faults of this release)**:
+  - **Reading right:** 50 of 50 (Wilson 95% CI 92.9–100%).
+  - **Defect:** 25 of 50 (CI 36.6–63.4%). The reference points at ended law in a provision that is still meant to
+    apply, for example jäv under förvaltningslagen (1986:223) in a rule last changed in 2015, or rules on läkarintyg
+    that point to a 2007 förordning replaced in 2012.
+  - **Legacy:** 25 of 50. The provision names the old law on purpose, for loans granted, support decided or claims
+    made under it, or it belongs to a spent scheme that was never formally repealed.
 
 ### Kept apart: not proved
 
-- **Unproved candidates** (`results/candidates.jsonl`, 138). These are references to a paragraph (20) or a stycke or
-  punkt (118) that is not in the text. A hand-read sample found that most were misreadings. Typical causes are a list
-  of another act's paragraphs, a chain cut in the wrong place, or a list printed across several blocks. They are not
-  faults until someone checks them.
-- **Broken punkt numbering** (a skipped or doubled number) was tested and dropped. Every hit in the sample was a
-  misreading, mostly treaty text with its own numbering.
+- **Unproved candidates** (`results/candidates.jsonl`, 112). These are references to a paragraph (15) or a stycke or
+  punkt (97) that is not in the text. A hand-read sample found that most were misreadings. They are not faults until
+  someone checks them.
 - **AI-flagged contradictions: none.** The pipeline makes no LLM calls. Any future AI-read finding will go in its own
   file and will never be marked proved.
 
 ## Limits
 
 - **The source.** The structure is that of `lexifina/sweden-law`. That source leaves out some paragraphs with dated
-  or undated versions, and some acts are missing whole chapters (privatuthyrningslagen (2026:772) has no 2 kap.). A
-  reference into such an act is never counted as a dangling-reference fault. The authoritative text is the one
-  printed in SFS.
-- **Repealed paragraphs that were deleted.** When the consolidated text drops a repealed paragraph without a
-  "har upphävts" line, a reference to it shows up as an unproved candidate, not as a proved fault.
+  or undated versions, and some acts are missing whole chapters. A reference into such an act is never counted as a
+  dangling-reference fault. The authoritative text is the one printed in SFS.
+- **Dates.** Repeal dates come from the source's register data and end dates from Riksdagen. Neither is checked
+  against the printed SFS. The outside check found one case where the two may differ (2008:307).
 - **Status as of 28 October 2026.** Acts adopted but not yet in force are not treated as faults when cited. Changes
   after that date, which may already fix some of these faults, are not included.
-- **Transitional rules are not read.** A repealing act often says that the old rules still apply to old cases. The
-  context split catches the common wordings, not all of them. Skolförordningen's references to skollagen 9 kap.
+- **Transitional rules are read only in part.** General redirect rules are found. Rules that keep the old act for
+  old cases are not, which is why half of the live list is legacy. Skolförordningen's references to skollagen 9 kap.
   (förskoleklassen, repealed 1 July 2026 but applied until 30 June 2028) are an example that stays in the live list.
-- **No reading of meaning.** The definitions layer (`SweLaw/D`, 2,365 definitions across 1,848 unique terms, 258
-  defined in multiple statutes) captures where terms are defined, but there is no formal encoding of obligations,
-  permissions, or logical contradictions yet.
+- **No reading of meaning.** The definitions layer (`SweLaw/D`) captures where terms are defined, but there is no
+  formal encoding of obligations, permissions, or logical contradictions yet.
 
 ## Credit
 
@@ -162,7 +208,9 @@ Riksdagen open data (Källa: Sveriges riksdag). This port is independent, and Le
 
 ## Next steps
 
-1. Check the 138 candidates against the official text, and promote the confirmed ones.
-2. Read transitional provisions, so that a reference kept alive for old cases is not counted as live.
-3. Audit the 258 multi-statute defined terms (`results/defined_terms.csv`) for conflicting definitions across acts.
-4. Offer the port to Lexifina's global-law effort.
+1. Read the "old cases" transitional rules ("äldre bestämmelser gäller fortfarande för ..."), so that legacy
+   references can be told from defects by rule.
+2. Check the 112 candidates against the official text, and promote the confirmed ones.
+3. Audit the 244 multi-statute defined terms (`results/defined_terms.csv`) for conflicting definitions across acts.
+4. Report the clearest defects (examples 1–6) to the responsible ministries.
+5. Offer the port to Lexifina's global-law effort.

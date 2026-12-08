@@ -1114,8 +1114,7 @@ noncomputable def «sfs-2024-664».a21 : Art := ⟨"22", .inForce, [("st-1", .in
 noncomputable def «sfs-2024-664».a22 : Art := ⟨"23", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-2024-664».act : Act := ⟨"sfs-2024-664", .inForce, 2024, [«sfs-2024-664».a0, «sfs-2024-664».a1, «sfs-2024-664».a2, «sfs-2024-664».a3, «sfs-2024-664».a4, «sfs-2024-664».a5, «sfs-2024-664».a6, «sfs-2024-664».a7, «sfs-2024-664».a8, «sfs-2024-664».a9, «sfs-2024-664».a10, «sfs-2024-664».a11, «sfs-2024-664».a12, «sfs-2024-664».a13, «sfs-2024-664».a14, «sfs-2024-664».a15, «sfs-2024-664».a16, «sfs-2024-664».a17, «sfs-2024-664».a18, «sfs-2024-664».a19, «sfs-2024-664».a20, «sfs-2024-664».a21, «sfs-2024-664».a22]⟩
 
-noncomputable def «sfs-2024-669».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce)]⟩
-noncomputable def «sfs-2024-669».act : Act := ⟨"sfs-2024-669", .inForce, 2024, [«sfs-2024-669».a0]⟩
+noncomputable def «sfs-2024-669».act : Act := ⟨"sfs-2024-669", .repealed, 2024, []⟩
 
 noncomputable def «sfs-2024-672».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-2024-672».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce)]⟩
@@ -2237,8 +2236,7 @@ noncomputable def «sfs-2024-1089».a22 : Art := ⟨"23", .inForce, [("st-1", .i
 noncomputable def «sfs-2024-1089».a23 : Art := ⟨"24", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2024-1089».act : Act := ⟨"sfs-2024-1089", .inForce, 2024, [«sfs-2024-1089».a0, «sfs-2024-1089».a1, «sfs-2024-1089».a2, «sfs-2024-1089».a3, «sfs-2024-1089».a4, «sfs-2024-1089».a5, «sfs-2024-1089».a6, «sfs-2024-1089».a7, «sfs-2024-1089».a8, «sfs-2024-1089».a9, «sfs-2024-1089».a10, «sfs-2024-1089».a11, «sfs-2024-1089».a12, «sfs-2024-1089».a13, «sfs-2024-1089».a14, «sfs-2024-1089».a15, «sfs-2024-1089».a16, «sfs-2024-1089».a17, «sfs-2024-1089».a18, «sfs-2024-1089».a19, «sfs-2024-1089».a20, «sfs-2024-1089».a21, «sfs-2024-1089».a22, «sfs-2024-1089».a23]⟩
 
-noncomputable def «sfs-2024-1098».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2024-1098».act : Act := ⟨"sfs-2024-1098", .inForce, 2024, [«sfs-2024-1098».a0]⟩
+noncomputable def «sfs-2024-1098».act : Act := ⟨"sfs-2024-1098", .repealed, 2024, []⟩
 
 noncomputable def «sfs-2024-1102».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
 noncomputable def «sfs-2024-1102».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce)]⟩
@@ -2360,8 +2358,7 @@ noncomputable def «sfs-2024-1167».a3 : Art := ⟨"4", .inForce, [("st-1", .inF
 noncomputable def «sfs-2024-1167».a4 : Art := ⟨"5", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2024-1167».act : Act := ⟨"sfs-2024-1167", .inForce, 2024, [«sfs-2024-1167».a0, «sfs-2024-1167».a1, «sfs-2024-1167».a2, «sfs-2024-1167».a3, «sfs-2024-1167».a4]⟩
 
-noncomputable def «sfs-2024-1168».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2024-1168».act : Act := ⟨"sfs-2024-1168", .inForce, 2024, [«sfs-2024-1168».a0]⟩
+noncomputable def «sfs-2024-1168».act : Act := ⟨"sfs-2024-1168", .repealed, 2024, []⟩
 
 noncomputable def «sfs-2024-1170».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2024-1170».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-1/p-1", .inForce), ("st-1/p-2", .inForce), ("st-1/p-3", .inForce)]⟩
@@ -2389,8 +2386,7 @@ noncomputable def «sfs-2024-1194».a4 : Art := ⟨"5", .inForce, [("st-1", .inF
 noncomputable def «sfs-2024-1194».a5 : Art := ⟨"6", .inForce, [("st-1", .inForce)]⟩
 noncomputable def «sfs-2024-1194».act : Act := ⟨"sfs-2024-1194", .inForce, 2024, [«sfs-2024-1194».a0, «sfs-2024-1194».a1, «sfs-2024-1194».a2, «sfs-2024-1194».a3, «sfs-2024-1194».a4, «sfs-2024-1194».a5]⟩
 
-noncomputable def «sfs-2024-1205».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce)]⟩
-noncomputable def «sfs-2024-1205».act : Act := ⟨"sfs-2024-1205", .inForce, 2024, [«sfs-2024-1205».a0]⟩
+noncomputable def «sfs-2024-1205».act : Act := ⟨"sfs-2024-1205", .repealed, 2024, []⟩
 
 noncomputable def «sfs-2024-1212».a0 : Art := ⟨"1", .inForce, [("st-1", .inForce), ("st-2", .inForce), ("st-3", .inForce), ("st-4", .inForce), ("st-5", .inForce), ("st-6", .inForce)]⟩
 noncomputable def «sfs-2024-1212».a1 : Art := ⟨"2", .inForce, [("st-1", .inForce), ("st-2", .inForce)]⟩
