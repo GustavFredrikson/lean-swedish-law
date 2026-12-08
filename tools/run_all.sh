@@ -9,4 +9,6 @@ python3 -I "$HERE/tools/sfs_refs.py" "$HERE/build/structure.jsonl" "$HERE/build/
 python3 -I "$HERE/tools/gen_lean.py" "$HERE"
 python3 -I "$HERE/tools/classify.py" "$HERE"
 python3 -I "$HERE/tools/sfs_defs.py" "$HERE"
+python3 -I "$HERE/tools/sfs_time.py" "$SRC" "$HERE"
+python3 -I "$HERE/tools/build_site.py" "$HERE"
 cd "$HERE" && lake build

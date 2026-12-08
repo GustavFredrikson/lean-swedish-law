@@ -12,7 +12,7 @@ import csv, hashlib, json, os, re, shutil, sys
 from collections import defaultdict, Counter
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC_COMMIT = "773972bb09"
+SRC_COMMIT = open(os.path.join(ROOT, "SOURCE_COMMIT")).read().strip() if os.path.exists(os.path.join(ROOT, "SOURCE_COMMIT")) else "773972bb09"
 B = os.path.join(ROOT, "build")
 RCHUNK, FCHUNK, PART_LINES = 400, 100, 2500
 FAULT_SCOPES = {"internal", "named", "sfs", "same", "act"}
@@ -244,7 +244,7 @@ def main():
     with open(os.path.join(ROOT, "SweLaw", "Faults.lean"), "w") as f:
         f.write("".join(f"import {m}\n" for m in f_imports))
     with open(os.path.join(ROOT, "SweLaw.lean"), "w") as f:
-        f.write("import SweLaw.Kernel\nimport SweLaw.Structure\nimport SweLaw.Refs\nimport SweLaw.Faults\nimport SweLaw.Defs\n")
+        f.write("import SweLaw.Kernel\nimport SweLaw.Structure\nimport SweLaw.Refs\nimport SweLaw.Faults\nimport SweLaw.Defs\nimport SweLaw.Rules\nimport SweLaw.Time\n")
 
     # ---- results ----------------------------------------------------------------------------------------------------
     cols = ["id", "family", "kind", "result", "src_act", "src_title", "src_par", "src_path", "words", "dst_act",
