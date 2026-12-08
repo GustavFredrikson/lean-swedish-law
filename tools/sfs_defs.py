@@ -210,7 +210,7 @@ def main():
     # Write results/definitions.csv and results/defined_terms.csv
     cols = ["term", "scope", "src_act", "src_title", "src_par", "src_path", "words", "source_url", "lean_module"]
     with open(os.path.join(ROOT, "results", "definitions.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
+        w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(defs)
 
@@ -223,7 +223,7 @@ def main():
         term_rows.append((len(unique_acts), len(ds), term, ", ".join(unique_acts[:8])))
     term_rows.sort(key=lambda r: (-r[0], -r[1], r[2]))
     with open(os.path.join(ROOT, "results", "defined_terms.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
+        w = csv.writer(fh, lineterminator="\n")
         w.writerow(["term", "acts", "definitions", "sample_acts"])
         for n_acts, n_defs, term, sample in term_rows:
             w.writerow([term, n_acts, n_defs, sample])
