@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for sorry, native_decide, or custom axioms
+        run: |
+          if grep -rnE '\b(sorry|native_decide|axiom|admit)\b' SweLaw/ SweLaw.lean; then
+            echo "Forbidden proof escape found!"
+            exit 1
+          fi
+
+      - name: Install elan and Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build and verify all Lean modules
+        run: lake build
