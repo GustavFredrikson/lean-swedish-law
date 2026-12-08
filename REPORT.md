@@ -62,27 +62,27 @@ Each was read against the source text, including the repealing act's transitiona
 
 ## Conclusions
 
-**Most stale references come from a replaced act, not from a renumbered paragraph.** 515 of the 589 live faults
-(87%) cite a whole act that has been repealed, and in all 515 the act has a named successor. Only 74 cite a repealed
+**Most stale references come from a replaced act, not from a renumbered paragraph.** 529 of the 607 live faults
+(87%) cite a whole act that has been repealed, and in all 529 the act has a named successor. Only 78 cite a repealed
 paragraph or chapter of an act that is still in force, and 28 of those are inside the citing act itself.
 
-**References stay stale for a long time.** The median cited act was repealed 18 years ago. 347 of the 515 were
-repealed 15 or more years ago, and 75 within the last 5 years. In 132 cases, the citing act has been amended since
+**References stay stale for a long time.** The median cited act was repealed 18 years ago. 355 of the 529 were
+repealed 15 or more years ago, and 78 within the last 5 years. In 132 cases, the citing act has been amended since
 the cited act was repealed, and the reference was left as it was.
 
-**Förordningar carry most of them.** 429 of the 589 live faults (73%) are in förordningar or kungörelser, which make
+**Förordningar carry most of them.** 434 of the 607 live faults (71%) are in förordningar or kungörelser, which make
 up 58% of the acts in force. A government ordinance is easy to leave in force after its subject has moved on. The
 worst cases are old agency instructions and support schemes, such as länsstyrelsen i Norrbottens län (1988:972, 16),
 arbetslivsutveckling (1992:1333, 13) and Post- och telestyrelsens finansiering (2003:398, 13).
 
-**The faults are concentrated.** 235 of the 335 citing acts have exactly one live fault. The 20 worst acts hold 135
-(23%). On the cited side, konkurrenslagen (1993:20) is cited 44 times, almost all from the 1993 block-exemption
+**The faults are concentrated.** 233 of the 337 citing acts have exactly one live fault. The 20 worst acts hold 141
+(23%). On the cited side, konkurrenslagen (1993:20) is cited 45 times, almost all from the 1993 block-exemption
 förordningar, which are formally still in force. Next come verksförordningen (1995:1322, 16), förvaltningslagen
-(1986:223, 14), skollagen (1985:1100, 13) and the 1973 laws on arbetslöshetsförsäkring and kontant
-arbetsmarknadsstöd (10 each).
+(1986:223, 14), skollagen (1985:1100, 14), skattebetalningslagen (1997:483, 11) and the 1973 laws on
+arbetslöshetsförsäkring and kontant arbetsmarknadsstöd (10 each).
 
-**The 1980s and 1990s are the worst decades.** Per 1,000 resolved references, acts from the 1980s have 17.4 live
-faults and acts from the 1990s 11.4. Acts from the 2010s have 2.1, and acts from the 2020s 1.9. The 2020s are not
+**The 1980s and 1990s are the worst decades.** Per 1,000 resolved references, acts from the 1980s have 19.7 live
+faults and acts from the 1990s 13.2. Acts from the 2010s have 2.5, and acts from the 2020s 2.2. The 2020s are not
 clean, though: examples 4, 8 and 9 above are all recent.
 
 **What this means.** The proved faults are not misprints that make a law unreadable. In most of them a reader can
@@ -123,7 +123,7 @@ Three random samples of live faults were checked by an AI assistant reading the 
     spent in practice, for example a transitional rule that keeps the old act alive for old cases, or a provision that
     names the earlier law on purpose in a way the rules did not catch.
 
-Applied to the 589 live faults, this means roughly 510 (CI 450–545) are references that are stale in substance.
+Applied to the 607 live faults, this means roughly 525 (CI 465–560) are references that are stale in substance.
 
 ### Kept apart: not proved
 

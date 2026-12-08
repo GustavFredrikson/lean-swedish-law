@@ -140,7 +140,7 @@ def main():
         })
     cols = ["id", "src_act", "src_par", "words", "dst_act", "dst_title", "result", "repealed_date", "repealed_by", "years_stale", "source_url"]
     with open(os.path.join(ROOT, "results", "temporal_faults.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols)
+        w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         w.writerows(out_rows)
 
