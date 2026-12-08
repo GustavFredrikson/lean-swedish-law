@@ -244,7 +244,7 @@ def main():
     with open(os.path.join(ROOT, "SweLaw", "Faults.lean"), "w") as f:
         f.write("".join(f"import {m}\n" for m in f_imports))
     with open(os.path.join(ROOT, "SweLaw.lean"), "w") as f:
-        f.write("import SweLaw.Kernel\nimport SweLaw.Structure\nimport SweLaw.Refs\nimport SweLaw.Faults\n")
+        f.write("import SweLaw.Kernel\nimport SweLaw.Structure\nimport SweLaw.Refs\nimport SweLaw.Faults\nimport SweLaw.Defs\n")
 
     # ---- results ----------------------------------------------------------------------------------------------------
     cols = ["id", "family", "kind", "result", "src_act", "src_title", "src_par", "src_path", "words", "dst_act",
