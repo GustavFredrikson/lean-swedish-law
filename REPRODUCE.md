@@ -29,7 +29,10 @@ git status                                                    # nothing should h
    and `results/defined_terms.csv`.
 7. `tools/sfs_time.py` writes the lifespans in `SweLaw/Time` and `results/temporal_faults.csv`, and
    `tools/build_site.py` writes the data for the web explorer in `docs/`.
-8. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
+8. `tools/build_graph.py` writes `docs/graph/data/graph.json` for the 3D graph. If Node.js is installed,
+   `tools/graph_layout.mjs` precomputes its layout (`docs/graph/data/layout.json`, about 30 seconds) with the vendored
+   d3-force-3d; without it, the page computes the same layout in the browser.
+9. `lake build` checks every theorem. That takes 5 to 7 minutes on 4 cores and stays well under 16 GB of RAM.
 
 `data/time_limits.csv` is the one input that does not come from the sweden-law clone, because that source does not
 carry the field. It was fetched from Riksdagen's dokumentstatus records on 8 December 2026 with
