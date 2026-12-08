@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lean-swedish-law — Swedish Statutes (SFS) in Lean 4</title>
+  <meta name="description" content="Interactive explorer for Swedish statutes (SFS) formalized in Lean 4: kernel-proved cross-references, repealed-law faults, blast-radius analysis, and statutory definitions.">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #f0f3f7;
+      --border: #dfe4ec;
+      --text: #142030;
+      --muted: #55657a;
+      --navy: #0e2a47;
+      --navy-light: #1a4470;
+      --gold: #c6961e;
+      --gold-soft: #fdf6e3;
+      --red: #b42318;
+      --red-soft: #fef3f2;
+      --green: #067647;
+      --green-soft: #ecfdf3;
+      --blue: #175cd3;
+      --blue-soft: #eff8ff;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --radius: 10px;
+      --shadow: 0 1px 3px rgba(14, 42, 71, 0.06), 0 1px 2px rgba(14, 42, 71, 0.04);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #163b63 100%);
+      color: #fff;
+      padding: 28px 20px 24px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .container { max-width: 1180px; margin: 0 auto; }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge-lean {
+      font-size: 0.72rem;
+      font-family: var(--mono);
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    .brand p {
+      margin: 6px 0 0;
+      color: rgba(255,255,255,0.82);
+      max-width: 680px;
+      font-size: 0.95rem;
+    }
+    .header-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .header-links a {
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: background 0.15s;
+    }
+    .header-links a:hover { background: rgba(255,255,255,0.22); text-decoration: none; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .kpi {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: var(--radius);
+      padding: 12px 15px;
+    }
+    .kpi .num {
+      font-size: 1.55rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+    .kpi .label {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.78);
+      margin-top: 2px;
+    }
+
+    nav.tabs {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .tabs-inner {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      padding: 0 20px;
+    }
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 2.5px solid transparent;
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .tab-btn:hover { color: var(--navy); }
+    .tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--gold);
+    }
+
+    main { padding: 24px 20px 60px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    input[type="search"], input[type="text"], select {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      padding: 9px 13px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      outline: none;
+    }
+    input[type="search"]:focus, input[type="text"]:focus, select:focus {
+      border-color: var(--navy-light);
+      box-shadow: 0 0 0 3px rgba(26, 68, 112, 0.12);
+    }
+    .search-grow { flex: 1 1 280px; }
+    .pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.12s;
+    }
+    .pill:hover { border-color: var(--navy-light); color: var(--navy); }
+    .pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: var(--mono);
+      vertical-align: middle;
+    }
+    .tag-live { background: var(--red-soft); color: var(--red); }
+    .tag-ctx { background: var(--surface-alt); color: var(--muted); }
+    .tag-ok { background: var(--green-soft); color: var(--green); }
+    .tag-scope { background: var(--blue-soft); color: var(--blue); }
+    .tag-gold { background: var(--gold-soft); color: #8a6408; }
+
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th {
+      text-align: left;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      padding: 10px 10px;
+      border-bottom: 2px solid var(--border);
+      background: var(--surface-alt);
+    }
+    td {
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:hover td { background: #fafbfd; }
+    .mono { font-family: var(--mono); font-size: 0.82rem; }
+    .quote {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      background: var(--gold-soft);
+      color: #6b4e06;
+      padding: 2px 6px;
+      border-radius: 5px;
+      margin-top: 3px;
+    }
+    .subtext { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 14px;
+      font-size: 0.85rem;
+    }
+    .btn {
+      font-family: var(--sans);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn:hover:not(:disabled) { border-color: var(--navy); color: var(--navy); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Blast radius layout */
+    .ac-wrap { position: relative; flex: 1 1 340px; }
+    .ac-wrap input { width: 100%; }
+    .ac-list {
+      position: absolute;
+      top: calc(100% + 4px);
+      left: 0; right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(14,42,71,0.12);
+      max-height: 300px;
+      overflow-y: auto;
+      z-index: 30;
+      display: none;
+    }
+    .ac-item {
+      padding: 9px 12px;
+      cursor: pointer;
+      border-bottom: 1px solid var(--surface-alt);
+      font-size: 0.86rem;
+    }
+    .ac-item:hover { background: var(--surface-alt); }
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 860px) { .split-2 { grid-template-columns: 1fr; } }
+
+    /* Definitions layout */
+    .defs-layout {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 860px) { .defs-layout { grid-template-columns: 1fr; } }
+    .term-list {
+      max-height: 620px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    .term-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--surface-alt);
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .term-row:hover { background: var(--surface-alt); }
+    .term-row.active { background: var(--navy); color: #fff; }
+    .term-row.active .tag { background: rgba(255,255,255,0.2); color: #fff; }
+    .def-card {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      background: var(--surface);
+    }
+    .def-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .def-words {
+      font-size: 0.92rem;
+      background: var(--surface-alt);
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin: 8px 0;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 190px 1fr 70px;
+      gap: 10px;
+      align-items: center;
+      margin: 8px 0;
+      font-size: 0.88rem;
+    }
+    .bar-track {
+      height: 12px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--navy);
+      border-radius: 999px;
+    }
+    .bar-fill.live { background: var(--red); }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="brand">
+        <h1>lean-swedish-law <span class="badge-lean">Lean 4.35 · zero sorry · no LLMs</span></h1>
+        <p>The Swedish statute book (Svensk författningssamling, SFS) encoded in Lean 4: kernel-checked cross-references, repealed-law faults, legislative blast-radius analysis, and statutory definitions.</p>
+      </div>
+      <div class="header-links">
+        <a href="https://github.com/GustavFredrikson/lean-swedish-law" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPORT.md" target="_blank" rel="noopener">Full Report</a>
+        <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPRODUCE.md" target="_blank" rel="noopener">Reproduce</a>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="kpi-grid">
+      <div class="kpi"><div class="num" id="kpi-acts">—</div><div class="label">Statutes in force (11,437 in catalogue)</div></div>
+      <div class="kpi"><div class="num" id="kpi-refs">—</div><div class="label">Cross-references proved valid</div></div>
+      <div class="kpi"><div class="num" id="kpi-live">—</div><div class="label">Live-law faults (<span id="kpi-total-faults">—</span> total proved)</div></div>
+      <div class="kpi"><div class="num" id="kpi-defs">—</div><div class="label">Proved definitions (<span id="kpi-multi-defs">—</span> multi-act terms)</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="container tabs-inner">
+    <button class="tab-btn active" data-tab="faults">Repealed-Law Faults</button>
+    <button class="tab-btn" data-tab="impact">Blast Radius (Legislative CI)</button>
+    <button class="tab-btn" data-tab="defs">Definitions Comparator</button>
+    <button class="tab-btn" data-tab="about">Methodology &amp; Trust</button>
+  </div>
+</nav>
+
+<main class="container">
+  <!-- TAB 1: FAULTS -->
+  <section id="tab-faults" class="panel active">
+    <div class="card">
+      <div class="controls">
+        <input type="search" id="f-search" class="search-grow" placeholder="Search citing or cited SFS, statute title, or quoted words (e.g. skollagen, 2026:, vapenlagen)...">
+        <select id="f-kind">
+          <option value="all">All fault types</option>
+          <option value="actInactive">Cited statute repealed</option>
+          <option value="inactive">Cited § or chapter repealed</option>
+        </select>
+      </div>
+      <div class="pills" id="f-ctx-pills">
+        <button class="pill active" data-ctx="live">Live law</button>
+        <button class="pill" data-ctx="all">All contexts</button>
+        <button class="pill" data-ctx="past_period">Past period</button>
+        <button class="pill" data-ctx="temporary">Temporary / transitional</button>
+        <button class="pill" data-ctx="earlier_law">Earlier law named</button>
+        <button class="pill" data-ctx="treaty">Treaty</button>
+      </div>
+      <div class="meta-bar">
+        <span id="f-count">Loading faults...</span>
+        <span>Every row is proved by Lean's kernel (<span class="mono">decide +kernel</span>) from the extracted structure.</span>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Citing provision (in force)</th>
+              <th>Quoted reference</th>
+              <th>Cited repealed law</th>
+              <th>Context &amp; Proof</th>
+            </tr>
+          </thead>
+          <tbody id="f-tbody"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button class="btn" id="f-prev">← Previous</button>
+        <span id="f-page-info"></span>
+        <button class="btn" id="f-next">Next →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: BLAST RADIUS -->
+  <section id="tab-impact" class="panel">
+    <div class="card">
+      <h2 style="margin:0 0 6px;font-size:1.15rem;">Blast Radius — What breaks if a Swedish statute changes?</h2>
+      <p class="subtext" style="margin:0 0 14px;font-size:0.88rem;">Pick any SFS statute (and optional chapter) to inspect every external statute in force that cites it, plus what it cites.</p>
+      <div class="controls">
+        <div class="ac-wrap">
+          <input type="text" id="i-search" placeholder="Type SFS number or title (e.g. 2010:800, skollagen, brottsbalken, inkomstskattelagen)...">
+          <div class="ac-list" id="i-ac"></div>
+        </div>
+        <input type="text" id="i-chap" style="width:140px;" placeholder="Chapter (e.g. 9)">
+      </div>
+      <div class="pills" id="i-quick">
+        <button class="pill" data-sfs="2010:800" data-chap="9">Skollagen 9 kap.</button>
+        <button class="pill" data-sfs="1962:700" data-chap="">Brottsbalken (1962:700)</button>
+        <button class="pill" data-sfs="1999:1229" data-chap="">Inkomstskattelagen (1999:1229)</button>
+        <button class="pill" data-sfs="2005:551" data-chap="">Aktiebolagslagen (2005:551)</button>
+        <button class="pill" data-sfs="1998:808" data-chap="">Miljöbalken (1998:808)</button>
+        <button class="pill" data-sfs="2009:400" data-chap="">OSL (2009:400)</button>
+      </div>
+    </div>
+
+    <div id="i-result"></div>
+  </section>
+
+  <!-- TAB 3: DEFINITIONS -->
+  <section id="tab-defs" class="panel">
+    <div class="card">
+      <div class="controls">
+        <input type="search" id="d-search" class="search-grow" placeholder="Search statutory term (e.g. konsument, näringsidkare, producent, företag, hälso- och sjukvård)...">
+      </div>
+      <div class="pills" id="d-filter-pills">
+        <button class="pill active" data-mode="multi">Multi-statute terms (2+ acts)</button>
+        <button class="pill" data-mode="all">All defined terms</button>
+      </div>
+      <div class="defs-layout">
+        <div>
+          <div class="meta-bar"><span id="d-list-count">Loading...</span></div>
+          <div class="term-list" id="d-term-list"></div>
+        </div>
+        <div id="d-detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: METHODOLOGY -->
+  <section id="tab-about" class="panel">
+    <div class="card">
+      <h2 style="margin-top:0;">Context split of proved faults</h2>
+      <p class="subtext" style="font-size:0.9rem;margin-bottom:14px;">Lean's kernel proves all <strong>1,683</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>) then separate live law from spent, transitional, historical, and treaty provisions.</p>
+      <div id="about-bars"></div>
+    </div>
+
+    <div class="split-2">
+      <div class="card">
+        <h3 style="margin-top:0;">What Lean proves vs. what regex rules do</h3>
+        <ul style="padding-left:18px;font-size:0.92rem;">
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (87,797), every fault (1,683), and every definition (2,365) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace—no silent omissions.</li>
+          <li><strong>Measured regex accuracy:</strong> In a held-out random sample of 80 live faults (AI-assisted check against source text, not lawyer-reviewed), the reading was right in <strong>78/80 (97.5%)</strong> and substantively stale in <strong>69/80 (86.3%)</strong>.</li>
+          <li><strong>No LLMs in the pipeline:</strong> 100% deterministic Python + Lean 4.35 core library.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Attribution &amp; Licence</h3>
+        <p style="font-size:0.92rem;">Independent port of the CC0 Lean 4 kernel and method from <a href="https://github.com/lexifina/lean-romania-law" target="_blank" rel="noopener">lexifina/lean-romania-law</a> and <a href="https://github.com/lexifina/lean-us-law" target="_blank" rel="noopener">lexifina/lean-us-law</a>.</p>
+        <p style="font-size:0.92rem;">Swedish statute text from <a href="https://github.com/lexifina/sweden-law" target="_blank" rel="noopener">lexifina/sweden-law</a> (commit <span class="mono">773972bb09</span>, SFS in force 28 October 2026, Riksdagen open data / Regeringskansliet SFST). Lexifina has not reviewed or endorsed this port.</p>
+        <p style="font-size:0.92rem;">Released under <strong>CC0 1.0 Universal</strong>. Swedish statutes are not protected by copyright (<em>upphovsrättslagen (1960:729) 1 kap. 9 §</em>). Not legal advice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  lean-swedish-law · CC0 1.0 · Source: Sveriges riksdag via lexifina/sweden-law · Built with Lean 4.35
+</footer>
+
+<script>
+const REPO = "https://github.com/GustavFredrikson/lean-swedish-law";
+const SRC_BASE = "https://github.com/lexifina/sweden-law/tree/773972bb09/";
+const fmt = n => Number(n).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const leanUrl = mod => `${REPO}/blob/main/${mod.replaceAll('.', '/')}.lean`;
+const fmtPar = p => !p || p === "ingress" ? "" : p.startsWith("kap-") ? `${p.slice(4)} kap.` : p.includes(":") ? `${p.split(":")[0]} kap. ${p.split(":")[1]} §` : `${p} §`;
+
+const state = {
+  summary: null,
+  faults: null,
+  fCtx: "live",
+  fKind: "all",
+  fQuery: "",
+  fPage: 0,
+  impact: null,
+  iIdx: null,
+  iChap: "",
+  defs: null,
+  dMode: "multi",
+  dQuery: "",
+  dSelected: null,
+};
+
+// Load summary immediately
+fetch("data/summary.json").then(r => r.json()).then(s => {
+  state.summary = s;
+  document.getElementById("kpi-acts").textContent = fmt(s.acts_in_force);
+  document.getElementById("kpi-refs").textContent = fmt(s.references_proved_ok);
+  document.getElementById("kpi-live").textContent = fmt(s.faults_by_context.live);
+  document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
+  document.getElementById("kpi-defs").textContent = fmt(s.definitions_proved);
+  document.getElementById("kpi-multi-defs").textContent = fmt(s.multi_act_defined_terms);
+  renderAbout();
+});
+
+// Tab switching
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    const t = btn.dataset.tab;
+    document.getElementById(`tab-${t}`).classList.add("active");
+    if (t === "faults") ensureFaults();
+    if (t === "impact") ensureImpact();
+    if (t === "defs") ensureDefs();
+  });
+});
+
+// ---------------- FAULTS ----------------
+async function ensureFaults() {
+  if (!state.faults) {
+    state.faults = await fetch("data/faults.json").then(r => r.json());
+  }
+  renderFaults();
+}
+
+function renderFaults() {
+  const q = state.fQuery.trim().toLowerCase();
+  const filtered = state.faults.filter(r => {
+    if (state.fCtx !== "all" && r.ctx !== state.fCtx) return false;
+    if (state.fKind !== "all" && r.res !== state.fKind) return false;
+    if (q) {
+      const hay = `${r.sa} ${r.st} ${r.w} ${r.da} ${r.dt} ${r.sp} ${r.dp}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  const perPage = 40;
+  const pages = Math.max(1, Math.ceil(filtered.length / perPage));
+  if (state.fPage >= pages) state.fPage = pages - 1;
+  const slice = filtered.slice(state.fPage * perPage, (state.fPage + 1) * perPage);
+
+  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}`;
+  document.getElementById("f-page-info").textContent = `Page ${state.fPage + 1} of ${pages}`;
+  document.getElementById("f-prev").disabled = state.fPage === 0;
+  document.getElementById("f-next").disabled = state.fPage >= pages - 1;
+
+  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty" };
+  document.getElementById("f-tbody").innerHTML = slice.map(r => `
+    <tr>
+      <td>
+        <strong><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.sa)}</a></strong>
+        ${r.sp && r.sp !== "ingress" ? `<span class="mono"> ${esc(fmtPar(r.sp))}</span>` : ""}
+        <div class="subtext">${esc(r.st)}</div>
+      </td>
+      <td><span class="quote">${esc(r.w)}</span></td>
+      <td>
+        <strong>${esc(r.da)}</strong> ${r.dp ? `<span class="mono">${esc(fmtPar(r.dp))}</span>` : ""}
+        <div class="subtext">${esc(r.dt)}</div>
+        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "§ / chapter repealed"}</div>
+      </td>
+      <td>
+        <span class="tag ${r.ctx === "live" ? "tag-live" : "tag-ctx"}">${esc(ctxLabels[r.ctx] || r.ctx)}</span>
+        <div class="subtext" style="margin-top:5px;">
+          <a class="mono" href="${esc(leanUrl(r.mod))}" target="_blank" rel="noopener">${esc(r.mod)}</a>
+        </div>
+      </td>
+    </tr>
+  `).join("") || `<tr><td colspan="4" style="text-align:center;color:var(--muted);padding:24px;">No matching faults.</td></tr>`;
+}
+
+document.getElementById("f-search").addEventListener("input", e => { state.fQuery = e.target.value; state.fPage = 0; renderFaults(); });
+document.getElementById("f-kind").addEventListener("change", e => { state.fKind = e.target.value; state.fPage = 0; renderFaults(); });
+document.querySelectorAll("#f-ctx-pills .pill").forEach(p => p.addEventListener("click", () => {
+  document.querySelectorAll("#f-ctx-pills .pill").forEach(x => x.classList.remove("active"));
+  p.classList.add("active");
+  state.fCtx = p.dataset.ctx;
+  state.fPage = 0;
+  renderFaults();
+}));
+document.getElementById("f-prev").addEventListener("click", () => { if (state.fPage > 0) { state.fPage--; renderFaults(); } });
+document.getElementById("f-next").addEventListener("click", () => { state.fPage++; renderFaults(); });
+
+// ---------------- BLAST RADIUS ----------------
+async function ensureImpact() {
+  if (!state.impact) {
+    document.getElementById("i-result").innerHTML = `<div class="card">Loading cross-reference graph...</div>`;
+    state.impact = await fetch("data/impact.json").then(r => r.json());
+    selectImpactBySfs("2010:800", "9");
+  }
+}
+
+function selectImpactBySfs(sfs, chap = "") {
+  const idx = state.impact.nodes.findIndex(n => n[0] === sfs);
+  if (idx === -1) return;
+  state.iIdx = idx;
+  state.iChap = chap;
+  document.getElementById("i-search").value = `${state.impact.nodes[idx][0]} — ${state.impact.nodes[idx][1]}`;
+  document.getElementById("i-chap").value = chap;
+  document.getElementById("i-ac").style.display = "none";
+  renderImpact();
+}
+
+function renderImpact() {
+  if (state.iIdx === null || !state.impact) return;
+  const node = state.impact.nodes[state.iIdx];
+  const chap = state.iChap.trim().toLowerCase();
+  const rawInc = state.impact.inc[String(state.iIdx)] || [];
+  const inc = chap ? rawInc.filter(r => r[3].includes(chap)) : rawInc;
+  const out = state.impact.out[String(state.iIdx)] || [];
+  const totalIncRefs = inc.reduce((a, r) => a + r[1], 0);
+  const statusTag = node[2] === "inForce" ? `<span class="tag tag-ok">inForce</span>` : `<span class="tag tag-live">${esc(node[2])}</span>`;
+
+  document.getElementById("i-result").innerHTML = `
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
+        <div>
+          <h3 style="margin:0;">${esc(node[1])} ${statusTag} ${chap ? `<span class="tag tag-gold">${esc(chap)} kap.</span>` : ""}</h3>
+          <div class="subtext">SFS ${esc(node[0])} ${node[3] ? `· <a href="${esc(SRC_BASE + node[3])}" target="_blank" rel="noopener">View source text</a>` : ""}</div>
+        </div>
+        <div class="mono" style="font-weight:700;color:var(--navy);">${fmt(inc.length)} external citing statutes (${fmt(totalIncRefs)} refs)</div>
+      </div>
+    </div>
+    <div class="split-2">
+      <div class="card">
+        <h3 style="margin:0 0 10px;font-size:1rem;">Incoming dependents — statutes citing this${chap ? ` (${esc(chap)} kap.)` : ""}</h3>
+        ${inc.length ? `<table>
+          <thead><tr><th>Refs</th><th>Citing statute</th><th>Sample links (src → dst)</th></tr></thead>
+          <tbody>
+            ${inc.slice(0, 60).map(r => {
+              const s = state.impact.nodes[r[0]];
+              return `<tr>
+                <td class="mono"><strong>${r[1]}</strong></td>
+                <td><a href="#" class="jump-act" data-idx="${r[0]}"><strong>${esc(s[0])}</strong></a><div class="subtext">${esc(s[1])}</div></td>
+                <td class="mono" style="font-size:0.78rem;color:var(--muted);">${esc(r[2].join(", "))}</td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>` : `<p class="subtext">No external statutes found citing this target${chap ? ` in ${esc(chap)} kap.` : ""}.</p>`}
+        ${inc.length > 60 ? `<p class="subtext" style="margin-top:10px;">Showing top 60 of ${inc.length} citing statutes.</p>` : ""}
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 10px;font-size:1rem;">Outgoing — statutes cited by ${esc(node[0])}</h3>
+        ${out.length ? `<table>
+          <thead><tr><th>Refs</th><th>Cited statute</th></tr></thead>
+          <tbody>
+            ${out.map(r => {
+              const d = state.impact.nodes[r[0]];
+              return `<tr>
+                <td class="mono"><strong>${r[1]}</strong></td>
+                <td><a href="#" class="jump-act" data-idx="${r[0]}"><strong>${esc(d[0])}</strong></a> ${d[2] !== "inForce" ? `<span class="tag tag-live">${esc(d[2])}</span>` : ""}<div class="subtext">${esc(d[1])}</div></td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>` : `<p class="subtext">No outgoing external citations recorded.</p>`}
+      </div>
+    </div>
+  `;
+  document.querySelectorAll(".jump-act").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    const idx = Number(a.dataset.idx);
+    selectImpactBySfs(state.impact.nodes[idx][0], "");
+  }));
+}
+
+document.getElementById("i-search").addEventListener("input", e => {
+  if (!state.impact) return;
+  const q = e.target.value.trim().toLowerCase();
+  const list = document.getElementById("i-ac");
+  if (!q) { list.style.display = "none"; return; }
+  const matches = [];
+  for (let i = 0; i < state.impact.nodes.length && matches.length < 15; i++) {
+    const n = state.impact.nodes[i];
+    if (n[0].toLowerCase().includes(q) || n[1].toLowerCase().includes(q)) matches.push([i, n]);
+  }
+  if (!matches.length) { list.style.display = "none"; return; }
+  list.innerHTML = matches.map(([i, n]) => `
+    <div class="ac-item" data-idx="${i}">
+      <strong>${esc(n[0])}</strong> — ${esc(n[1])}
+      ${n[2] !== "inForce" ? `<span class="tag tag-live">${esc(n[2])}</span>` : ""}
+    </div>
+  `).join("");
+  list.style.display = "block";
+  list.querySelectorAll(".ac-item").forEach(el => el.addEventListener("click", () => {
+    const idx = Number(el.dataset.idx);
+    selectImpactBySfs(state.impact.nodes[idx][0], document.getElementById("i-chap").value);
+  }));
+});
+document.getElementById("i-chap").addEventListener("input", e => { state.iChap = e.target.value; renderImpact(); });
+document.querySelectorAll("#i-quick .pill").forEach(p => p.addEventListener("click", () => {
+  if (state.impact) selectImpactBySfs(p.dataset.sfs, p.dataset.chap);
+}));
+
+// ---------------- DEFINITIONS ----------------
+async function ensureDefs() {
+  if (!state.defs) {
+    state.defs = await fetch("data/definitions.json").then(r => r.json());
+    state.dSelected = state.defs[0]?.term || null;
+  }
+  renderDefs();
+}
+
+function renderDefs() {
+  const q = state.dQuery.trim().toLowerCase();
+  const list = state.defs.filter(d => {
+    if (state.dMode === "multi" && d.acts < 2) return false;
+    if (q && !d.term.includes(q)) return false;
+    return true;
+  });
+  document.getElementById("d-list-count").textContent = `${fmt(list.length)} terms`;
+  if (list.length && !list.some(x => x.term === state.dSelected)) {
+    state.dSelected = list[0].term;
+  }
+  document.getElementById("d-term-list").innerHTML = list.slice(0, 250).map(d => `
+    <div class="term-row ${d.term === state.dSelected ? "active" : ""}" data-term="${esc(d.term)}">
+      <span>${esc(d.term)}</span>
+      <span class="tag tag-ctx">${d.acts} act${d.acts === 1 ? "" : "s"}</span>
+    </div>
+  `).join("") || `<div style="padding:16px;color:var(--muted);font-size:0.86rem;">No matching terms.</div>`;
+
+  document.querySelectorAll(".term-row").forEach(el => el.addEventListener("click", () => {
+    state.dSelected = el.dataset.term;
+    renderDefs();
+  }));
+
+  const sel = state.defs.find(d => d.term === state.dSelected);
+  if (!sel) {
+    document.getElementById("d-detail").innerHTML = `<div class="subtext">Select a term to compare its statutory definitions.</div>`;
+    return;
+  }
+  document.getElementById("d-detail").innerHTML = `
+    <h2 style="margin:0 0 4px;font-size:1.25rem;">“${esc(sel.term)}”</h2>
+    <div class="subtext" style="margin-bottom:14px;">Defined ${sel.items.length} time${sel.items.length === 1 ? "" : "s"} across ${sel.acts} statute${sel.acts === 1 ? "" : "s"} in force</div>
+    ${sel.items.map(x => `
+      <div class="def-card">
+        <div class="def-card-head">
+          <div>
+            <strong><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.sa)}</a></strong>
+            <span class="mono">${esc(fmtPar(x.sp))}</span>
+            <span class="subtext"> · ${esc(x.st)}</span>
+          </div>
+          <div>
+            <span class="tag tag-scope">scope: ${esc(x.sc)}</span>
+            <a class="mono" style="margin-left:6px;font-size:0.78rem;" href="${esc(leanUrl(x.mod))}" target="_blank" rel="noopener">${esc(x.mod)}</a>
+          </div>
+        </div>
+        <div class="def-words">${esc(x.w)}</div>
+      </div>
+    `).join("")}
+  `;
+}
+
+document.getElementById("d-search").addEventListener("input", e => { state.dQuery = e.target.value; renderDefs(); });
+document.querySelectorAll("#d-filter-pills .pill").forEach(p => p.addEventListener("click", () => {
+  document.querySelectorAll("#d-filter-pills .pill").forEach(x => x.classList.remove("active"));
+  p.classList.add("active");
+  state.dMode = p.dataset.mode;
+  renderDefs();
+}));
+
+// ---------------- ABOUT ----------------
+function renderAbout() {
+  const s = state.summary;
+  if (!s) return;
+  const rows = [
+    ["Live law", s.faults_by_context.live, true],
+    ["Past period", s.faults_by_context.past_period, false],
+    ["Temporary / transitional", s.faults_by_context.temporary, false],
+    ["Earlier law named", s.faults_by_context.earlier_law, false],
+    ["Treaty", s.faults_by_context.treaty, false],
+  ];
+  const max = Math.max(...rows.map(r => r[1]));
+  document.getElementById("about-bars").innerHTML = rows.map(([label, n, isLive]) => `
+    <div class="bar-row">
+      <strong>${esc(label)}</strong>
+      <div class="bar-track"><div class="bar-fill ${isLive ? "live" : ""}" style="width:${(n / max * 100).toFixed(1)}%"></div></div>
+      <span class="mono" style="text-align:right;">${fmt(n)}</span>
+    </div>
+  `).join("");
+}
+
+// Initial load
+ensureFaults();
+</script>
+</body>
+</html>

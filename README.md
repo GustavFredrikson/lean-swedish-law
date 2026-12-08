@@ -8,7 +8,9 @@ references to repealed law in acts that are in force**, and proves each one. **6
 still read as live law. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
 repealed a year before the resolution act was written.
 
-Read [REPORT.md](REPORT.md) for the findings, ten clear examples, what they mean, and how reliable they are.
+Read [REPORT.md](REPORT.md) for the findings, ten clear examples, what they mean, and how reliable they are, or browse
+the interactive [Web Explorer](https://gustavfredrikson.github.io/lean-swedish-law/) (faults, blast radius, and
+statutory definitions).
 
 **Status: pilot release, 8 December 2026.** Text as in force on 28 October 2026. No lawyer has reviewed the results.
 
