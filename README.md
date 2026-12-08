@@ -18,7 +18,7 @@ data. Lexifina has not reviewed or endorsed this work.
 | Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, place, reference and fault, with soundness lemmas |
 | Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, both in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status ("har upphävts" or not). Each catalogue bucket is proved to list exactly the acts declared in it (`#index_complete`) |
 | References | `SweLaw/R` (generated) | 98,600 cross-references read from the text ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken"). For each one, `decide +kernel` proves that the citing stycke exists and the cited act, paragraph, stycke or punkt exists and is in force |
-| Faults | `SweLaw/F` (generated) | 2,720 references to law that is no longer in force. Each is proved from the structure: the cited act is repealed, or the cited paragraph "har upphävts", or the cited chapter was repealed as a whole |
+| Faults | `SweLaw/F` (generated) | 2,720 references to law that is no longer in force, 1,041 of them in provisions that still read as live law. Each is proved from the structure: the cited act is repealed, or the cited paragraph "har upphävts", or the cited chapter was repealed as a whole |
 
 `lake build` checks all of it: 438 modules, Lean 4.35, core only. There is no `sorry`, no `native_decide`, and no
 axiom beyond Lean's standard ones.
@@ -40,7 +40,8 @@ These are kept strictly apart:
 
 | File | Holds |
 |---|---|
-| [`results/faults.csv`](results/faults.csv) (.jsonl) | every proved fault, with its quoted words, the cited act and a link to the source |
+| [`results/faults_live.csv`](results/faults_live.csv) | the 1,041 proved faults in provisions that still read as live law |
+| [`results/faults.csv`](results/faults.csv) (.jsonl) | every proved fault, with its quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, treaty) |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of references |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of references |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates (dangling paragraph or stycke references) |

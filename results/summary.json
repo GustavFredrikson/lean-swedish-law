@@ -28,5 +28,16 @@
   "S": 67,
   "R": 247,
   "F": 28
- }
+ },
+ "faults_by_context": {
+  "live": 1041,
+  "temporary": 724,
+  "past_period": 745,
+  "treaty": 210
+ },
+ "live_faults_by_result": {
+  "inactive": 89,
+  "actInactive": 952
+ },
+ "live_citing_acts": 417
 }
