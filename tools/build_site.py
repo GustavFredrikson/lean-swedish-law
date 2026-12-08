@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "data")
-SRC_COMMIT = "773972bb09"
+SRC_COMMIT = open(os.path.join(ROOT, "SOURCE_COMMIT")).read().strip() if os.path.exists(os.path.join(ROOT, "SOURCE_COMMIT")) else "773972bb09"
 
 
 def dump(name, obj):
