@@ -176,7 +176,9 @@ def main():
 
     def add(kind, family, site_ref, words, ev, ev_imps, note, extra):
         site, b1 = loc(*site_ref)
-        fid = hashlib.sha1(json.dumps([kind, site_ref, words, ev], ensure_ascii=False).encode()).hexdigest()[:12]
+        # one fault per citing stycke and cited place: "9 § valutalagen (1939:350)" is read both as a paragraph
+        # reference and as a reference to the act, and must count once
+        fid = hashlib.sha1(json.dumps([kind, site_ref, ev], ensure_ascii=False).encode()).hexdigest()[:12]
         if fid in fseen:
             return
         fseen.add(fid)
@@ -196,7 +198,6 @@ def main():
         src_c = cite(r["src"][0], r["src"][1]) + path_words(r["src"][2])
         extra = {"src_act": byid[r["src"][0]]["sfs"], "src_title": byid[r["src"][0]]["title"],
                  "src_par": r["src"][1], "src_path": r["src"][2], "dst_act": byid[da]["sfs"],
-                 "dst_act_id": da,
                  "dst_title": byid[da]["title"], "dst_par": dart or "", "dst_path": dpath or "", "scope": r["scope"],
                  "result": r["result"], "range": r["range"],
                  "source_url": f"https://github.com/lexifina/sweden-law/tree/{SRC_COMMIT}/{byid[r['src'][0]]['path']}"}
@@ -259,18 +260,6 @@ def main():
     with open(os.path.join(ROOT, "results", "candidates.jsonl"), "w", encoding="utf-8") as fh:
         for c in candidates:
             fh.write(json.dumps(c, ensure_ascii=False) + "\n")
-    cited_counts = Counter((f["dst_act"], f["dst_title"], byid[f["dst_act_id"]]["status"]) for f in faults)
-    with open(os.path.join(ROOT, "results", "by_cited_act.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["cited_sfs", "cited_title", "cited_status", "references"])
-        for (sfs, title, status), n in sorted(cited_counts.items(), key=lambda kv: (-kv[1], kv[0][0])):
-            w.writerow([sfs, title, status, n])
-    citing_counts = Counter((f["src_act"], f["src_title"]) for f in faults)
-    with open(os.path.join(ROOT, "results", "by_citing_act.csv"), "w", newline="", encoding="utf-8") as fh:
-        w = csv.writer(fh)
-        w.writerow(["citing_sfs", "citing_title", "references"])
-        for (sfs, title), n in sorted(citing_counts.items(), key=lambda kv: (-kv[1], kv[0][0])):
-            w.writerow([sfs, title, n])
     inforce = [a for a in acts if a["status"] == "inForce"]
     summary = {
         "acts_in_catalogue": len(acts), "acts_in_force": len(inforce),

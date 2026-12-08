@@ -38,7 +38,6 @@ namespace SweLaw.R.R3
 open SweLaw
 
 noncomputable def refs : List Ref := [
-  ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 922, "56:6", "st-1", some 0⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 919, "56:3", "st-1/p-5", some 5⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 935, "58:3", "st-1", some 0⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 934, "58:2", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 935, "58:3", "st-2", some 4⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 935, "58:3", "st-1/p-2", some 2⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 935, "58:3", "st-2", some 4⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 935, "58:3", "st-1/p-3", some 3⟩⟩,
@@ -437,7 +436,8 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 268, "14:10", "st-1", some 0⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 262, "14:4", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 268, "14:10", "st-1", some 0⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 266, "14:8", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-2", some 5⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-1/p-1", some 1⟩⟩,
-  ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-2", some 5⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-1/p-2", some 2⟩⟩]
+  ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-2", some 5⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-1/p-2", some 2⟩⟩,
+  ⟨⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-3", some 6⟩, ⟨SweLaw.S.d1940.cat, 140, "sfs-1949-381", some 269, "14:11", "st-1/p-3", some 3⟩⟩]
 
 /-- Every reference here starts at a stycke that exists and lands on a paragraph, stycke or act in force. -/
 theorem ok : refs.all Ref.ok = true := by decide +kernel

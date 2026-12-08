@@ -1,62 +1,79 @@
 # lean-swedish-law
 
-[![CI](https://github.com/GustavFredrikson/lean-swedish-law/actions/workflows/ci.yml/badge.svg)](https://github.com/GustavFredrikson/lean-swedish-law/actions/workflows/ci.yml)
+The Swedish statute book (Svensk författningssamling, SFS) as Lean 4 code, so that a proof checker can verify what
+the statutes say about each other.
 
-Swedish statutes (Svensk författningssamling, SFS) written out in Lean 4. A proof checker can then check what the
-statutes say about themselves and find where a reference no longer holds.
+The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **1,642
+references to repealed law in acts that are in force**, and proves each one. **589** of them are in provisions that
+still read as live law. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
+repealed a year before the resolution act was written.
 
-**Status: first pilot release (8 December 2026).** Structure and references cover every act in force. The fault layer
-covers only one kind of fault for now: references to law that is no longer in force. See [REPORT.md](REPORT.md).
+Read [REPORT.md](REPORT.md) for the findings, ten clear examples, what they mean, and how reliable they are.
 
-This is an independent port of the method and kernel of [lexifina/lean-romania-law](https://github.com/lexifina/lean-romania-law)
-and [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law), both released under CC0 by Lexifina. The Swedish text
-comes from Lexifina's [lexifina/sweden-law](https://github.com/lexifina/sweden-law), which builds on Riksdagen's open
-data. Lexifina has not reviewed or endorsed this work.
+**Status: pilot release, 8 December 2026.** Text as in force on 28 October 2026. No lawyer has reviewed the results.
 
-## What is in it
+## Why Lean?
 
-| Layer | Where | What the kernel checks |
-|---|---|---|
-| Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, place, reference and fault, with soundness lemmas |
-| Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, both in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status ("har upphävts" or not). Each catalogue bucket is proved to list exactly the acts declared in it (`#index_complete`) |
-| References | `SweLaw/R` (generated) | 85,306 cross-references read from the text ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken"). For each one, `decide +kernel` proves that the citing stycke exists and the cited act, paragraph, stycke or punkt exists and is in force |
-| Faults | `SweLaw/F` (generated) | 1,986 references to law that is no longer in force, 788 of them in provisions that still read as live law. Each is proved from the structure: the cited act is repealed, or the cited paragraph "har upphävts", or the cited chapter was repealed as a whole |
-
-`lake build` checks all of it: 395 modules, Lean 4.35, core only. There is no `sorry`, no `native_decide`, and no
-axiom beyond Lean's standard ones.
+A Lean theorem is checked by a small trusted kernel, not by the script that wrote it. Here, the Python tools read the
+statute book and write Lean files. Lean then checks every claim again from the structure: that a cited paragraph
+exists and is in force, or that it has been repealed. If the tools get the structure wrong, the build fails. That has
+already caught a real source error (one paragraph printed twice).
 
 ## Proved vs. not proved
 
 These are kept strictly apart:
 
-- **Proved** (`results/faults.csv`, column `basis = proved`). Given the reference as the fixed rules read it, the Lean
-  kernel proves the fault from the structure. A theorem does not prove that the reading is right. A hand-read random
-  sample found the reading right in about 9 of 10 cases (see REPORT.md).
-- **Unproved candidates** (`results/candidates.jsonl`). References to a paragraph, stycke or punkt that is not in the
-  text. Most of these are misreadings, for example a list of another act's paragraphs. They are not faults until a
-  person checks them.
-- **AI-flagged contradictions: none.** The pipeline makes no LLM calls. Any future layer of AI-read "potential
-  contradictions" will go in its own file and will never be marked proved.
+- **Proved faults** ([`results/faults.csv`](results/faults.csv)). Given the reference as fixed rules read it, the Lean
+  kernel proves that the cited act, paragraph or chapter is not in force. The theorem does not prove that the rules
+  read the words right. In a random sample of 80, they read it right in 78 (97.5%).
+- **Unproved candidates** ([`results/candidates.jsonl`](results/candidates.jsonl)). References to a paragraph, stycke
+  or punkt that is not in the text. Most are misreadings. They are not faults until a person checks them.
+- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model. Any
+  future AI-read finding will go in its own file and will never be marked proved.
+
+## What is in it
+
+| Layer | Where | What Lean checks |
+|---|---|---|
+| Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, reference and fault, with soundness lemmas |
+| Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 5,303 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
+| References | `SweLaw/R` (generated) | 85,184 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken"), each proved to point at something that exists and is in force |
+| Faults | `SweLaw/F` (generated) | 1,642 references to law that is no longer in force, each proved from the structure |
+
+`lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
+Lean's standard ones.
 
 ## Results
 
 | File | Holds |
 |---|---|
-| [`results/faults_live.csv`](results/faults_live.csv) | the 788 proved faults in provisions that still read as live law |
-| [`results/faults.csv`](results/faults.csv) (.jsonl) | every proved fault, with its quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, treaty) |
-| [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of references |
-| [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of references |
-| [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates (dangling paragraph or stycke references) |
-| [`results/summary.json`](results/summary.json) | counts |
+| [`results/faults_live.csv`](results/faults_live.csv) | the 589 proved faults in provisions that still read as live law |
+| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 1,642 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, past period, temporary act, earlier law, treaty) |
+| [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of faults |
+| [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of faults |
+| [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
+| [`results/summary.json`](results/summary.json) | all counts |
+
+Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
 
 ## Build
 
-```
-lake build                      # check the Lean layers as committed
+You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`) and Python 3.10 or later.
+
+```sh
+lake build                      # check the committed Lean files (about 6 minutes on 4 cores)
 tools/run_all.sh ../sweden-law  # regenerate everything from a clone of lexifina/sweden-law, then build
 ```
 
-The full build takes about 6 minutes on 4 cores with 16 GB RAM. See [REPRODUCE.md](REPRODUCE.md).
+GitHub Actions runs the same `lake build` on every push, and fails if `sorry`, `admit`, `native_decide` or a new
+`axiom` appears. See [REPRODUCE.md](REPRODUCE.md) for the full steps.
+
+## Credit
+
+This is an independent port of the kernel and method of [lexifina/lean-romania-law](https://github.com/lexifina/lean-romania-law)
+and [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law), both released under CC0 by Lexifina. The Swedish
+text comes from Lexifina's [lexifina/sweden-law](https://github.com/lexifina/sweden-law), built from Riksdagen's open
+data. Lexifina has not reviewed or endorsed this work.
 
 ## Licence
 

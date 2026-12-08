@@ -6,6 +6,9 @@ Adds a column `context` to results/faults.csv / .jsonl:
                 which cites the laws of the day it was made
   past_period   the citing act's title names a year before 2025, or the citing stycke or act names a year or period that is over ("för år 1999", "vid 1990 års taxering",
                 "budgetåret 1993/94", "före den 1 januari 2001")
+  earlier_law   the words name the earlier law on purpose: what was granted, given or registered under it ("lån som
+                har beviljats enligt ...", "servitut som har tillkommit enligt ..."), or the law an old regulation was
+                made under ("med stöd av ...")
   temporary     the citing act is transitional or temporary by its title (ikraftträdande, införande, försöksverksamhet,
                 provisoriska, tillfälliga, övergångs-)
   live          none of these: the reference reads as part of law in force today
@@ -18,7 +21,13 @@ TREATY = re.compile(r"dubbelbeskattning|skatteavtal|avtal mellan Sverige|avtal m
 TEMP = re.compile(r"ikraftträdande|införande|försöksverksamhet|provisorisk|tillfällig|övergångs|försök med", re.I)
 YEARS = re.compile(r"(?:för|under|avseende|till och med|t\.o\.m\.)\s+(?:år|åren|kalenderåret|inkomståret|beskattningsåret|budgetåret)\s+(\d{4})"
                    r"|vid\s+(\d{4})\s+års\s+taxering|(\d{4})\s+års\s+(?:taxering|budget|avtal)|budgetåret\s+(\d{4})/"
-                   r"|(?:före|efter utgången av|till och med)\s+den\s+\d{1,2}\s+\w+\s+(\d{4})", re.I)
+                   r"|(?:före|efter utgången av|till och med)\s+den\s+\d{1,2}\s+\w+\s+(\d{4})"
+                   r"|(?:före|efter|sedan|till)\s+utgången\s+av\s+(?:år\s+|\w+\s+)?(\d{4})", re.I)
+# the reference names the earlier law on purpose: what was granted, given or registered under it, or the law a
+# regulation was once made under ("med stöd av" in its ingress)
+EARLIER = re.compile(r"(?:har|hade|som|tidigare)\s+(?:\w+\s+){0,4}?(?:beviljats|beviljas|lämnats|meddelats|tillkommit|fått|utsetts|getts|"
+                     r"registrerats|bildats|beslutats|ingåtts)\b[^;]{0,700}$|(?:är|var)\s+registrerad\s+[^;]{0,80}$"
+                     r"|med stöd av\s+[^;]{0,80}$|pensionsrätt\s+[^;]{0,80}$|försöksverksamhet\s+[^;]{0,120}$", re.I)
 
 
 def title_past(title):
@@ -44,10 +53,15 @@ def main():
         i = int(st[3:]) - 1
         text = x["stycken"][i] if x and i < len(x["stycken"]) else ""
         whole = " ".join(x["stycken"]) if x else ""
+        w = re.split(r"§|[(]", r["words"])[0].strip() or r["words"][:8]
+        j = text.find(w)
+        before = text[max(0, j - 800):j] if j >= 0 else ""
         if TREATY.search(a["title"]):
             r["context"] = "treaty"
         elif past(text) or title_past(a["title"]) or (past(whole) and not re.search(r"\b20(2[5-9])\b", whole)):
             r["context"] = "past_period"
+        elif EARLIER.search(before):
+            r["context"] = "earlier_law"
         elif TEMP.search(a["title"]):
             r["context"] = "temporary"
         else:
@@ -67,6 +81,19 @@ def main():
     s["live_faults_by_result"] = dict(Counter(r["result"] for r in live))
     s["live_citing_acts"] = len({r["src_act"] for r in live})
     json.dump(s, open(f"{ROOT}/results/summary.json", "w"), indent=1, ensure_ascii=False)
+    # tallies: per cited act and per citing act, all faults and live ones
+    for name, key, title in (("by_cited_act", "dst_act", "dst_title"), ("by_citing_act", "src_act", "src_title")):
+        allc, livec, titles = Counter(), Counter(), {}
+        for r in rows:
+            k = r[key] if key == "src_act" or r["result"] == "actInactive" else r["dst_act"]
+            allc[k] += 1; titles[k] = r[title]
+            if r["context"] == "live":
+                livec[k] += 1
+        with open(f"{ROOT}/results/{name}.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh)
+            w.writerow(["sfs", "title", "faults_live", "faults_all"])
+            for k in sorted(allc, key=lambda k: (-livec[k], -allc[k], k)):
+                w.writerow([k, titles[k], livec[k], allc[k]])
     print(dict(split), s["live_faults_by_result"], s["live_citing_acts"])
 
 

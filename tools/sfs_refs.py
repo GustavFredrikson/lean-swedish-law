@@ -31,7 +31,7 @@ SEP = r"(?:\s?(?:--|[–-])\s?|,\s|\s(?:och|eller|samt)\s)"
 DES = r"\d+(?:\s?[a-z](?![a-zåäö]))?"
 STY = rf"(?P<st>{ORDRE}(?:{SEP}{ORDRE})*)\s(?:stycket|styckena)(?:\s(?P<pk>\d+(?:\s?[a-z](?![a-zåäö]))?(?:{SEP}\d+)*)(?![\d§]|\s?kap|\s?§))?"
 PAR_REF = re.compile(
-    rf"(?<![\d:/.])(?:(?P<kap>{DES})\s?kap\.?\s?)?(?P<pars>{DES}(?:{SEP}{DES})*)\s?§§?(?:\s{STY})?")
+    rf"(?<![\d:/.])(?<!§\s)(?<!§)(?:(?P<kap>{DES})\s?kap\.?\s?)?(?P<pars>{DES}(?:{SEP}{DES})*)\s?§§?(?:\s{STY})?")
 STY_ONLY = re.compile(rf"(?<!§\s)(?<![a-zåäö])(?P<st0>{ORDRE}(?:{SEP}{ORDRE})*)\s(?:stycket|styckena)"
                       rf"(?:\s(?P<pk0>\d+(?:{SEP}\d+)*)(?![\d§]|\s?kap|\s?§))?")
 ACT_REF = re.compile(r"(?<![A-ZÅÄÖ])\b(?P<w>[a-zåäö][a-zåäö-]*)\s\((?P<sfs>\d{4}:\d+)\)")
@@ -51,7 +51,7 @@ TAIL_AMBIG = re.compile(r"^\s*(?:i\s+|av\s+)?(?:den|dess|samma|nämnda|sistnämn
                         r"Europaparlamentets|rådets|kommissionens|konventionen|avtalet|protokollet|direktivet)\b")
 LAW_WORD = re.compile(r"(lagen|balken|formen|ordningen|grundlagen|förordningen|kungörelsen|stadgan|instruktionen|"
                       r"reglementet|taxan)$")
-HIST = re.compile(r"(upphävs|upphör att gälla|ska upphöra|ersätter|äldre lydelse|i dess lydelse före|i den lydelse som|upphävda|upphävd|tidigare lydelse|"
+HIST = re.compile(r"(upphävs|upphävas|upphäves|upphör att gälla|ska upphöra|skall upphöra|träder i kraft|trätt i kraft|ersätter|äldre lydelse|i dess lydelse före|i den lydelse som|upphävda|upphävd|tidigare lydelse|"
                   r"den lydelse|övergångsbestämmelse|ikraftträdande|före den \d|i lydelsen före)", re.I)
 PREV_KAP = re.compile(rf"\d+\s?[a-z]?\s?kap\.\s?{DES}(?:{SEP}{DES})*\s?§§?(?:\s{ORDRE}[^.;]{{0,40}}?)?\s?(?:och|eller|samt|,)\s?$")
 
@@ -167,6 +167,12 @@ def main():
             for si, text in enumerate(x["stycken"], 1):
                 src = [a["id"], x["id"], f"st-{si}"]
                 hist = bool(HIST.search(text))
+                repeals = bool(re.search(r"\bupphävs\b|\bupphävas\b|\bupphäves\b|\bsk?a(?:ll)? upphöra\b|\bupphör att gälla\b|"
+                                         r"\bträder i kraft\b", " ".join(x["stycken"])))
+                # an act or paragraph that repeals, or says when something enters into force: its references name
+                # what it ends or starts, not law it applies
+                repeals = repeals or bool(re.search(r"\bom upphävande av\b", a["title"]))
+                hist = hist or repeals
                 taken = []
                 taken_acts = []
                 text = re.sub(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b", r"\1\2", text)
@@ -271,9 +277,12 @@ def main():
                 for m in ACT_REF.finditer(text):
                     if not LAW_WORD.search(m.group("w")):
                         continue
-                    if any(s <= m.start() and m.end() <= e for s, e in taken_acts):
+                    if re.search(r"ändring i\s+(?:\w+\s+){0,2}$", text[max(0, m.start() - 30):m.start()]):
+                        stats["skip_amendment_title"] += 1   # "lagen (1987:508) om ändring i lagen (1957:262)"
                         continue
-                    emit(src, m.group("sfs"), None, None, None, None, m.group(0), "act", False, hist)
+                    if any(s <= m.start() and m.end() <= e for s, e in taken_acts):
+                        continue   # already read as the act of a § reference ("5 § lagen (2011:1244)")
+                    emit(src, m.group("sfs"), None, None, None, None, m.group(0), "act", False, hist or repeals)
     out.close()
     print(dict(stats))
 

@@ -25,15 +25,13 @@ import SweLaw.S.y2004
 import SweLaw.S.y2005
 import SweLaw.S.y2010
 import SweLaw.S.y2013
+import SweLaw.S.y2014
 import SweLaw.S.y2017
 
 namespace SweLaw.R.R10
 open SweLaw
 
 noncomputable def refs : List Ref := [
-  ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 203, "9:33", "st-1", some 0⟩, ⟨SweLaw.S.y1973.cat, 101, "sfs-1973-1149", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 211, "10:1", "st-2", some 1⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 211, "10:1", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 212, "10:2", "st-3", some 2⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 94, "7:5", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 212, "10:2", "st-3", some 2⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 119, "7:30", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 212, "10:2", "st-3", some 2⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 126, "8:6", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 212, "10:2", "st-3", some 2⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 137, "8:14", "", none⟩⟩,
@@ -430,7 +428,10 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 5, "6", "st-1", some 0⟩, ⟨SweLaw.S.y1993.cat, 220, "sfs-1993-1229", some 4, "4", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 5, "6", "st-1", some 0⟩, ⟨SweLaw.S.y1993.cat, 220, "sfs-1993-1229", some 9, "9", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 5, "6", "st-3", some 2⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 6, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", some 14, "11a", "st-1/p-2", some 2⟩⟩]
+  ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 6, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", some 14, "11a", "st-1/p-2", some 2⟩⟩,
+  ⟨⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", some 7, "8", "st-1", some 0⟩, ⟨SweLaw.S.y1998.cat, 192, "sfs-1998-1479", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1971.cat, 4, "sfs-1971-69", some 0, "1", "st-2", some 1⟩, ⟨SweLaw.S.y2000.cat, 154, "sfs-2000-1225", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1971.cat, 4, "sfs-1971-69", some 0, "1", "st-2", some 1⟩, ⟨SweLaw.S.y2014.cat, 148, "sfs-2014-1470", none, "", "", none⟩⟩]
 
 /-- Every reference here starts at a stycke that exists and lands on a paragraph, stycke or act in force. -/
 theorem ok : refs.all Ref.ok = true := by decide +kernel

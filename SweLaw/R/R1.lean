@@ -74,7 +74,6 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.d1930.cat, 46, "sfs-1934-68", some 8, "9", "st-1", some 0⟩, ⟨SweLaw.S.d1930.cat, 46, "sfs-1934-68", some 0, "1", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1930.cat, 46, "sfs-1934-68", some 9, "10", "st-2", some 1⟩, ⟨SweLaw.S.d1930.cat, 46, "sfs-1934-68", some 7, "8", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1930.cat, 47, "sfs-1934-69", some 0, "ingress", "st-1", some 0⟩, ⟨SweLaw.S.y1977.cat, 70, "sfs-1977-595", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.d1930.cat, 47, "sfs-1934-69", some 0, "ingress", "st-4", some 3⟩, ⟨SweLaw.S.d1930.cat, 47, "sfs-1934-69", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1930.cat, 47, "sfs-1934-69", some 0, "ingress", "st-9", some 8⟩, ⟨SweLaw.S.d1930.cat, 47, "sfs-1934-69", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1930.cat, 70, "sfs-1935-576", some 0, "ingress", "st-5", some 4⟩, ⟨SweLaw.S.d1930.cat, 70, "sfs-1935-576", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.d1930.cat, 75, "sfs-1936-79", some 8, "9", "st-2", some 1⟩, ⟨SweLaw.S.d1930.cat, 75, "sfs-1936-79", some 4, "5", "st-1", some 0⟩⟩,
@@ -435,7 +434,8 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 437, "27:19c", "st-2", some 1⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 437, "27:19c", "st-1", some 0⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-1", some 0⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 432, "27:18a", "st-2", some 1⟩⟩,
   ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-2", some 1⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-3", some 2⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-2", some 1⟩⟩]
+  ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-3", some 2⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-2", some 1⟩⟩,
+  ⟨⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-3", some 2⟩, ⟨SweLaw.S.d1940.cat, 44, "sfs-1942-740", some 440, "27:20b", "st-1", some 0⟩⟩]
 
 /-- Every reference here starts at a stycke that exists and lands on a paragraph, stycke or act in force. -/
 theorem ok : refs.all Ref.ok = true := by decide +kernel
