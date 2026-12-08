@@ -4,7 +4,9 @@ import SweLaw.S.y1973
 import SweLaw.S.y1990
 import SweLaw.S.y1991
 import SweLaw.S.y1994
+import SweLaw.S.y1995
 import SweLaw.S.y1996
+import SweLaw.S.y1999
 import SweLaw.S.y2001
 import SweLaw.S.y2002
 import SweLaw.S.y2003
@@ -14,6 +16,7 @@ import SweLaw.S.y2010
 import SweLaw.S.y2016
 import SweLaw.S.y2017
 import SweLaw.S.y2018
+import SweLaw.S.y2019
 import SweLaw.S.y2020
 import SweLaw.S.y2021
 import SweLaw.S.y2022
@@ -26,6 +29,46 @@ namespace SweLaw.F.F16
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"4e03c8644b02", .refToInactive, ⟨SweLaw.S.y2019.cat, 75, "sfs-2019-679", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2019:679 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
+  ⟨"be2d1a2c7c2f", .refToInactive, ⟨SweLaw.S.y2019.cat, 81, "sfs-2019-685", some 0, "1", "st-1", some 0⟩, "8 § lagen (2017:1200)", .actInactive SweLaw.S.y2017.cat 109 "sfs-2017-1200", "1 § SFS 2019:685 stycke 1 cites Lag (2017:1200) om skatt på flygresor, which is repealed."⟩,
+  ⟨"3497209d2bef", .refToInactive, ⟨SweLaw.S.y2020.cat, 114, "sfs-2020-1024", some 0, "1", "st-1", some 0⟩, "19 § första stycket förordningen (2018:1118)", .actInactive SweLaw.S.y2018.cat 73 "sfs-2018-1118", "1 § SFS 2020:1024 stycke 1 cites Förordning (2018:1118) om körkortslån, which is repealed."⟩,
+  ⟨"6701922a9454", .refToInactive, ⟨SweLaw.S.y2020.cat, 117, "sfs-2020-1093", some 0, "1", "st-1", some 0⟩, "16 § första stycket förordningen (1990:1361)", .actInactive SweLaw.S.y1990.cat 189 "sfs-1990-1361", "1 § SFS 2020:1093 stycke 1 cites Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar, which is repealed."⟩,
+  ⟨"c916f061c779", .refToInactive, ⟨SweLaw.S.y2020.cat, 11, "sfs-2020-115", some 7, "8", "st-1", some 0⟩, "9 kap. 15 § skollagen (2010:800)", .inactive ⟨SweLaw.S.y2010.cat, 75, "sfs-2010-800", some 1090, "kap-9", "", none⟩, "8 § SFS 2020:115 stycke 1 cites 9 kap. SFS 2010:800, a chapter repealed as a whole."⟩,
+  ⟨"043f85af7d40", .refToInactive, ⟨SweLaw.S.y2020.cat, 19, "sfs-2020-163", some 1, "2", "st-1", some 0⟩, "5 kap. 5 § andra eller tredje stycket socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "2 § SFS 2020:163 stycke 1 cites Socialtjänstlag (2001:453), which is repealed."⟩,
+  ⟨"f6e4ffe8f4fc", .refToInactive, ⟨SweLaw.S.y2020.cat, 19, "sfs-2020-163", some 0, "1", "st-2", some 1⟩, "16 kap. 10 § socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "1 § SFS 2020:163 stycke 2 cites Socialtjänstlag (2001:453), which is repealed."⟩,
+  ⟨"2e053c98aec0", .refToInactive, ⟨SweLaw.S.y2020.cat, 23, "sfs-2020-198", some 0, "1", "st-8", some 7⟩, "lagen (1995:1570)", .actInactive SweLaw.S.y1995.cat 198 "sfs-1995-1570", "1 § SFS 2020:198 stycke 8 cites Lag (1995:1570) om medlemsbanker, which is repealed."⟩,
+  ⟨"aace2061b0db", .refToInactive, ⟨SweLaw.S.y2020.cat, 23, "sfs-2020-198", some 12, "12", "st-1", some 0⟩, "7 kap. 2 § lagen (1995:1570)", .actInactive SweLaw.S.y1995.cat 198 "sfs-1995-1570", "12 § SFS 2020:198 stycke 1 cites Lag (1995:1570) om medlemsbanker, which is repealed."⟩,
+  ⟨"3c43bf1b4c21", .refToInactive, ⟨SweLaw.S.y2020.cat, 59, "sfs-2020-552", some 10, "11", "st-1", some 0⟩, "mervärdesskattelagen (1994:200)", .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "11 § SFS 2020:552 stycke 1 cites Mervärdesskattelag (1994:200), which is repealed."⟩,
+  ⟨"4ca1fe71aad9", .refToInactive, ⟨SweLaw.S.y2020.cat, 59, "sfs-2020-552", some 12, "13", "st-2", some 3⟩, "förordningen (2020:893)", .actInactive SweLaw.S.y2020.cat 90 "sfs-2020-893", "13 § SFS 2020:552 stycke 2 cites Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020, which is repealed."⟩,
+  ⟨"8f929790dfee", .refToInactive, ⟨SweLaw.S.y2020.cat, 59, "sfs-2020-552", some 12, "13", "st-2", some 3⟩, "förordningen (2021:208)", .actInactive SweLaw.S.y2021.cat 25 "sfs-2021-208", "13 § SFS 2020:552 stycke 2 cites Förordning (2021:208) om omsättningsstöd till handelsbolag, which is repealed."⟩,
+  ⟨"4e708569def4", .refToInactive, ⟨SweLaw.S.y2020.cat, 74, "sfs-2020-750", some 18, "8e", "st-1", some 0⟩, "8 a, 8 b och 8 d §§", .inactive ⟨SweLaw.S.y2020.cat, 74, "sfs-2020-750", some 15, "8b", "", none⟩, "8e § SFS 2020:750 stycke 1 cites 8b § SFS 2020:750, a paragraph that har upphävts."⟩,
+  ⟨"56ee8d49656b", .refToInactive, ⟨SweLaw.S.y2020.cat, 86, "sfs-2020-838", some 13, "14", "st-1", some 0⟩, "mervärdesskattelagen (1994:200)", .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "14 § SFS 2020:838 stycke 1 cites Mervärdesskattelag (1994:200), which is repealed."⟩,
+  ⟨"dbaa4fac3b6b", .refToInactive, ⟨SweLaw.S.y2020.cat, 86, "sfs-2020-838", some 15, "16", "st-2", some 3⟩, "förordningen (2020:893)", .actInactive SweLaw.S.y2020.cat 90 "sfs-2020-893", "16 § SFS 2020:838 stycke 2 cites Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020, which is repealed."⟩,
+  ⟨"e4b41558ae35", .refToInactive, ⟨SweLaw.S.y2020.cat, 86, "sfs-2020-838", some 15, "16", "st-2", some 3⟩, "förordningen (2021:208)", .actInactive SweLaw.S.y2021.cat 25 "sfs-2021-208", "16 § SFS 2020:838 stycke 2 cites Förordning (2021:208) om omsättningsstöd till handelsbolag, which is repealed."⟩,
+  ⟨"96913bd2b652", .refToInactive, ⟨SweLaw.S.y2020.cat, 94, "sfs-2020-944", some 0, "1", "st-1", some 0⟩, "8 § lagen (2017:1200)", .actInactive SweLaw.S.y2017.cat 109 "sfs-2017-1200", "1 § SFS 2020:944 stycke 1 cites Lag (2017:1200) om skatt på flygresor, which is repealed."⟩,
+  ⟨"906e1e1cf745", .refToInactive, ⟨SweLaw.S.y2020.cat, 99, "sfs-2020-949", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2020:949 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
+  ⟨"8fad9df6e52c", .refToInactive, ⟨SweLaw.S.y2020.cat, 105, "sfs-2020-968", some 25, "4:14", "st-1", some 0⟩, "11 och 13 §§", .inactive ⟨SweLaw.S.y2020.cat, 105, "sfs-2020-968", some 24, "4:13", "", none⟩, "4 kap. 14 § SFS 2020:968 stycke 1 cites 4 kap. 13 § SFS 2020:968, a paragraph that har upphävts."⟩,
+  ⟨"696479043d2d", .refToInactive, ⟨SweLaw.S.y2020.cat, 107, "sfs-2020-979", some 1, "2", "st-1", some 0⟩, "5 kap. 5 § andra eller tredje stycket socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "2 § SFS 2020:979 stycke 1 cites Socialtjänstlag (2001:453), which is repealed."⟩,
+  ⟨"c48c523ec302", .refToInactive, ⟨SweLaw.S.y2020.cat, 107, "sfs-2020-979", some 0, "1", "st-2", some 1⟩, "16 kap. 10 § socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "1 § SFS 2020:979 stycke 2 cites Socialtjänstlag (2001:453), which is repealed."⟩,
+  ⟨"3758b91b1e58", .refToInactive, ⟨SweLaw.S.y2021.cat, 116, "sfs-2021-1002", some 17, "15", "st-1", some 0⟩, "11 kap. 1 och 2 §§ förordningen (2022:1274)", .inactive ⟨SweLaw.S.y2022.cat, 120, "sfs-2022-1274", some 165, "11:2", "", none⟩, "15 § SFS 2021:1002 stycke 1 cites 11 kap. 2 § SFS 2022:1274, a paragraph that har upphävts."⟩,
+  ⟨"849197e3176c", .refToInactive, ⟨SweLaw.S.y2021.cat, 119, "sfs-2021-1076", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2021:1076 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
+  ⟨"1708c21de0b3", .refToInactive, ⟨SweLaw.S.y2021.cat, 125, "sfs-2021-1082", some 0, "1", "st-1", some 0⟩, "8 § lagen (2017:1200)", .actInactive SweLaw.S.y2017.cat 109 "sfs-2017-1200", "1 § SFS 2021:1082 stycke 1 cites Lag (2017:1200) om skatt på flygresor, which is repealed."⟩,
+  ⟨"819217f7fff2", .refToInactive, ⟨SweLaw.S.y2021.cat, 129, "sfs-2021-1092", some 0, "1", "st-1", some 0⟩, "19 § första stycket förordningen (2018:1118)", .actInactive SweLaw.S.y2018.cat 73 "sfs-2018-1118", "1 § SFS 2021:1092 stycke 1 cites Förordning (2018:1118) om körkortslån, which is repealed."⟩,
+  ⟨"52fcf3b91d86", .refToInactive, ⟨SweLaw.S.y2021.cat, 143, "sfs-2021-1200", some 0, "1", "st-1", some 0⟩, "7 kap. 2-4 och 7 §§ järnvägslagen (2004:519)", .actInactive SweLaw.S.y2004.cat 53 "sfs-2004-519", "1 § SFS 2021:1200 stycke 1 cites Järnvägslag (2004:519), which is repealed."⟩,
+  ⟨"7455b074dc1d", .refToInactive, ⟨SweLaw.S.y2021.cat, 143, "sfs-2021-1200", some 2, "3", "st-1", some 0⟩, "7 kap. 10 § järnvägslagen (2004:519)", .actInactive SweLaw.S.y2004.cat 53 "sfs-2004-519", "3 § SFS 2021:1200 stycke 1 cites Järnvägslag (2004:519), which is repealed."⟩,
+  ⟨"8997abe51d42", .refToInactive, ⟨SweLaw.S.y2021.cat, 144, "sfs-2021-1201", some 0, "1", "st-1", some 0⟩, "16 § första stycket förordningen (1990:1361)", .actInactive SweLaw.S.y1990.cat 189 "sfs-1990-1361", "1 § SFS 2021:1201 stycke 1 cites Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar, which is repealed."⟩,
+  ⟨"4b958614d57b", .refToInactive, ⟨SweLaw.S.y2021.cat, 16, "sfs-2021-126", some 15, "14", "st-1", some 0⟩, "mervärdesskattelagen (1994:200)", .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "14 § SFS 2021:126 stycke 1 cites Mervärdesskattelag (1994:200), which is repealed."⟩,
+  ⟨"869b59e98cc1", .refToInactive, ⟨SweLaw.S.y2021.cat, 16, "sfs-2021-126", some 18, "17", "st-3", some 5⟩, "förordningen (2021:143)", .actInactive SweLaw.S.y2021.cat 19 "sfs-2021-143", "17 § SFS 2021:126 stycke 3 cites Förordning (2021:143) om omsättningsstöd till enskilda näringsidkare, which is repealed."⟩,
+  ⟨"9e2162f28adb", .refToInactive, ⟨SweLaw.S.y2021.cat, 16, "sfs-2021-126", some 18, "17", "st-3", some 5⟩, "förordningen (2021:208)", .actInactive SweLaw.S.y2021.cat 25 "sfs-2021-208", "17 § SFS 2021:126 stycke 3 cites Förordning (2021:208) om omsättningsstöd till handelsbolag, which is repealed."⟩,
+  ⟨"edeffb20010d", .refToInactive, ⟨SweLaw.S.y2021.cat, 16, "sfs-2021-126", some 14, "13a", "st-1", some 0⟩, "förordningen (2020:195)", .actInactive SweLaw.S.y2020.cat 22 "sfs-2020-195", "13a § SFS 2021:126 stycke 1 cites Förordning (2020:195) om vissa sjukpenningförmåner med anledning av sjukdomen covid-19, which is repealed."⟩,
+  ⟨"0b58ad7af615", .refToInactive, ⟨SweLaw.S.y2021.cat, 23, "sfs-2021-194", some 6, "6", "st-9", some 14⟩, "förordningen (2021:208)", .actInactive SweLaw.S.y2021.cat 25 "sfs-2021-208", "6 § SFS 2021:194 stycke 9 cites Förordning (2021:208) om omsättningsstöd till handelsbolag, which is repealed."⟩,
+  ⟨"4e8038ef3c9b", .refToInactive, ⟨SweLaw.S.y2021.cat, 23, "sfs-2021-194", some 6, "6", "st-6", some 11⟩, "förordningen (2020:893)", .actInactive SweLaw.S.y2020.cat 90 "sfs-2020-893", "6 § SFS 2021:194 stycke 6 cites Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020, which is repealed."⟩,
+  ⟨"69a2253af650", .refToInactive, ⟨SweLaw.S.y2021.cat, 23, "sfs-2021-194", some 13, "13", "st-1", some 0⟩, "mervärdesskattelagen (1994:200)", .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "13 § SFS 2021:194 stycke 1 cites Mervärdesskattelag (1994:200), which is repealed."⟩,
+  ⟨"ab9d1d54bca4", .refToInactive, ⟨SweLaw.S.y2021.cat, 23, "sfs-2021-194", some 6, "6", "st-8", some 13⟩, "förordningen (2021:143)", .actInactive SweLaw.S.y2021.cat 19 "sfs-2021-143", "6 § SFS 2021:194 stycke 8 cites Förordning (2021:143) om omsättningsstöd till enskilda näringsidkare, which is repealed."⟩,
+  ⟨"f43435e802a6", .refToInactive, ⟨SweLaw.S.y2021.cat, 23, "sfs-2021-194", some 5, "5", "st-2", some 3⟩, "5 § förordningen (2020:527)", .actInactive SweLaw.S.y2020.cat 56 "sfs-2020-527", "5 § SFS 2021:194 stycke 2 cites Förordning (2020:527) om tillfälliga smittskyddsåtgärder på serveringsställen, which is repealed."⟩,
+  ⟨"a1bd88b74489", .refToInactive, ⟨SweLaw.S.y2021.cat, 59, "sfs-2021-565", some 2, "3", "st-1", some 0⟩, "7 § förordningen (2007:1030)", .actInactive SweLaw.S.y2007.cat 185 "sfs-2007-1030", "3 § SFS 2021:565 stycke 1 cites Förordning (2007:1030) med instruktion för Arbetsförmedlingen, which is repealed."⟩,
+  ⟨"165241841169", .refToInactive, ⟨SweLaw.S.y2021.cat, 80, "sfs-2021-797", some 0, "1", "st-1", some 0⟩, "4 kap. 1 § socialtjänstlagen (2001:453)", .actInactive SweLaw.S.y2001.cat 49 "sfs-2001-453", "1 § SFS 2021:797 stycke 1 cites Socialtjänstlag (2001:453), which is repealed."⟩,
+  ⟨"773a44cf2d97", .refToInactive, ⟨SweLaw.S.y2021.cat, 83, "sfs-2021-816", some 14, "15", "st-2", some 1⟩, "7 eller 13 § lagen (2021:4)", .actInactive SweLaw.S.y2021.cat 1 "sfs-2021-4", "15 § SFS 2021:816 stycke 2 cites Lag (2021:4) om särskilda begränsningar för att förhindra spridning av sjukdomen covid-19, which is repealed."⟩,
   ⟨"cb9d15469a52", .refToInactive, ⟨SweLaw.S.y2021.cat, 83, "sfs-2021-816", some 6, "7", "st-2", some 4⟩, "7 eller 13 § lagen (2021:4)", .actInactive SweLaw.S.y2021.cat 1 "sfs-2021-4", "7 § SFS 2021:816 stycke 2 cites Lag (2021:4) om särskilda begränsningar för att förhindra spridning av sjukdomen covid-19, which is repealed."⟩,
   ⟨"de97a16b9900", .refToInactive, ⟨SweLaw.S.y2021.cat, 83, "sfs-2021-816", some 9, "10", "st-2", some 1⟩, "mervärdesskattelagen (1994:200)", .actInactive SweLaw.S.y1994.cat 28 "sfs-1994-200", "10 § SFS 2021:816 stycke 2 cites Mervärdesskattelag (1994:200), which is repealed."⟩,
   ⟨"4d52cd4ef985", .refToInactive, ⟨SweLaw.S.y2021.cat, 111, "sfs-2021-996", some 29, "30", "st-1", some 0⟩, "11 kap. 2 § förordningen (2022:1274)", .inactive ⟨SweLaw.S.y2022.cat, 120, "sfs-2022-1274", some 165, "11:2", "", none⟩, "30 § SFS 2021:996 stycke 1 cites 11 kap. 2 § SFS 2022:1274, a paragraph that har upphävts."⟩,
@@ -67,11 +110,12 @@ noncomputable def faults : List Fault := [
   ⟨"0fd7de1706db", .refToInactive, ⟨SweLaw.S.y2026.cat, 21, "sfs-2026-162", some 22, "6:1", "st-1", some 0⟩, "8 § andra stycket lagen (2004:1237)", .actInactive SweLaw.S.y2004.cat 123 "sfs-2004-1237", "6 kap. 1 § SFS 2026:162 stycke 1 cites Lag (2004:1237) om särskild sjukförsäkringsavgift, which is repealed."⟩,
   ⟨"67a99b3af90b", .refToInactive, ⟨SweLaw.S.y2026.cat, 21, "sfs-2026-162", some 53, "11:8", "st-1", some 0⟩, "förordningen (2020:893)", .actInactive SweLaw.S.y2020.cat 90 "sfs-2020-893", "11 kap. 8 § SFS 2026:162 stycke 1 cites Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020, which is repealed."⟩,
   ⟨"9a4519532da4", .refToInactive, ⟨SweLaw.S.y2026.cat, 21, "sfs-2026-162", some 53, "11:8", "st-1", some 0⟩, "förordningen (2021:208)", .actInactive SweLaw.S.y2021.cat 25 "sfs-2021-208", "11 kap. 8 § SFS 2026:162 stycke 1 cites Förordning (2021:208) om omsättningsstöd till handelsbolag, which is repealed."⟩,
+  ⟨"9edc0608d210", .refToInactive, ⟨SweLaw.S.y2026.cat, 21, "sfs-2026-162", some 23, "6:2", "st-1", some 0⟩, "47 kap. 11 b § inkomstskattelagen", .inactive ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 1436, "47:11b", "", none⟩, "6 kap. 2 § SFS 2026:162 stycke 1 cites 47 kap. 11b § SFS 1999:1229, a paragraph that har upphävts."⟩,
   ⟨"fa1e7ab024d0", .refToInactive, ⟨SweLaw.S.y2026.cat, 21, "sfs-2026-162", some 53, "11:8", "st-1", some 0⟩, "förordningen (2021:143)", .actInactive SweLaw.S.y2021.cat 19 "sfs-2021-143", "11 kap. 8 § SFS 2026:162 stycke 1 cites Förordning (2021:143) om omsättningsstöd till enskilda näringsidkare, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel
 
-theorem proved : (faults.filter (·.evidence.proves)).length = 42 := by decide +kernel
+theorem proved : (faults.filter (·.evidence.proves)).length = 83 := by decide +kernel
 
 end SweLaw.F.F16

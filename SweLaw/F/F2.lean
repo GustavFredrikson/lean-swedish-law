@@ -9,7 +9,6 @@ import SweLaw.S.y1973
 import SweLaw.S.y1974
 import SweLaw.S.y1976
 import SweLaw.S.y1977
-import SweLaw.S.y1978
 import SweLaw.S.y1979
 import SweLaw.S.y1981
 import SweLaw.S.y1982
@@ -25,6 +24,9 @@ namespace SweLaw.F.F2
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"d24c089b7d2b", .refToInactive, ⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 1, "2", "st-2", some 1⟩, "lagen (1929:145)", .actInactive SweLaw.S.d1920.cat 67 "sfs-1929-145", "2 § SFS 1982:1004 stycke 2 cites Lag (1929:145) om skiljemän, which is repealed."⟩,
+  ⟨"f41b671f0d4a", .refToInactive, ⟨SweLaw.S.y1982.cat, 26, "sfs-1982-170", some 0, "ingress", "st-4", some 3⟩, "förordningen (1977:628)", .actInactive SweLaw.S.y1977.cat 74 "sfs-1977-628", "SFS 1982:170 stycke 4 cites Förordning (1977:628) om statsbidrag till hemspråksträning i förskolan, which is repealed."⟩,
+  ⟨"1b1bc3b14812", .refToInactive, ⟨SweLaw.S.y1982.cat, 27, "sfs-1982-188", some 0, "1", "st-1", some 0⟩, "studiestödslagen (1973:349)", .actInactive SweLaw.S.y1973.cat 29 "sfs-1973-349", "1 § SFS 1982:188 stycke 1 cites Studiestödslag (1973:349), which is repealed."⟩,
   ⟨"ab54cfb83c34", .refToInactive, ⟨SweLaw.S.y1982.cat, 27, "sfs-1982-188", some 0, "1", "st-1", some 0⟩, "vattenlagen (1983:291)", .actInactive SweLaw.S.y1983.cat 34 "sfs-1983-291", "1 § SFS 1982:188 stycke 1 cites Vattenlag (1983:291), which is repealed."⟩,
   ⟨"2d7b35b5677f", .refToInactive, ⟨SweLaw.S.y1982.cat, 57, "sfs-1982-417", some 10, "11", "st-3", some 2⟩, "lagen (1947:576)", .actInactive SweLaw.S.d1940.cat 108 "sfs-1947-576", "11 § SFS 1982:417 stycke 3 cites Lag (1947:576) om statlig inkomstskatt, which is repealed."⟩,
   ⟨"7945d670ee24", .refToInactive, ⟨SweLaw.S.y1982.cat, 57, "sfs-1982-417", some 8, "9", "st-1", some 0⟩, "12 § första och fjärde styckena lagen (1947:576)", .actInactive SweLaw.S.d1940.cat 108 "sfs-1947-576", "9 § SFS 1982:417 stycke 1 cites Lag (1947:576) om statlig inkomstskatt, which is repealed."⟩,
@@ -105,8 +107,8 @@ noncomputable def faults : List Fault := [
   ⟨"ec0084ef0302", .refToInactive, ⟨SweLaw.S.y1984.cat, 147, "sfs-1984-831", some 0, "1", "st-3", some 2⟩, "1 kap. 3 § förordningen (2007:237)", .actInactive SweLaw.S.y2007.cat 40 "sfs-2007-237", "1 § SFS 1984:831 stycke 3 cites Förordning (2007:237) om behörigheter för sjöpersonal, which is repealed."⟩,
   ⟨"03e12739ed5e", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 2, "3", "st-1", some 0⟩, "lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "3 § SFS 1985:1002 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
   ⟨"5dcaecca29a9", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 1, "2", "st-1", some 0⟩, "3 kap. 7 § lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "2 § SFS 1985:1002 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
-  ⟨"6a6681e24e3d", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 0, "1", "st-1", some 0⟩, "lagen (1977:265)", .actInactive SweLaw.S.y1977.cat 24 "sfs-1977-265", "1 § SFS 1985:1002 stycke 1 cites Lag (1977:265) om statligt personskadeskydd, which is repealed."⟩,
-  ⟨"9b3212ba59db", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 3, "4", "st-1", some 0⟩, "lagen (1977:265)", .actInactive SweLaw.S.y1977.cat 24 "sfs-1977-265", "4 § SFS 1985:1002 stycke 1 cites Lag (1977:265) om statligt personskadeskydd, which is repealed."⟩,
+  ⟨"6a6681e24e3d", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 0, "1", "st-1", some 0⟩, "arbetsskadeförsäkring och lagen (1977:265)", .actInactive SweLaw.S.y1977.cat 24 "sfs-1977-265", "1 § SFS 1985:1002 stycke 1 cites Lag (1977:265) om statligt personskadeskydd, which is repealed."⟩,
+  ⟨"9b3212ba59db", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 3, "4", "st-1", some 0⟩, "arbetsskadeförsäkring och lagen (1977:265)", .actInactive SweLaw.S.y1977.cat 24 "sfs-1977-265", "4 § SFS 1985:1002 stycke 1 cites Lag (1977:265) om statligt personskadeskydd, which is repealed."⟩,
   ⟨"a2498de69325", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 0, "1", "st-1", some 0⟩, "lagen (1976:380)", .actInactive SweLaw.S.y1976.cat 42 "sfs-1976-380", "1 § SFS 1985:1002 stycke 1 cites Lag (1976:380) om arbetsskadeförsäkring, which is repealed."⟩,
   ⟨"bff00683ea34", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 3, "4", "st-1", some 0⟩, "lagen (1976:380)", .actInactive SweLaw.S.y1976.cat 42 "sfs-1976-380", "4 § SFS 1985:1002 stycke 1 cites Lag (1976:380) om arbetsskadeförsäkring, which is repealed."⟩,
   ⟨"f377a91f2a38", .refToInactive, ⟨SweLaw.S.y1985.cat, 189, "sfs-1985-1002", some 0, "1", "st-1", some 0⟩, "lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "1 § SFS 1985:1002 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
@@ -121,10 +123,7 @@ noncomputable def faults : List Fault := [
   ⟨"cb064e2db9eb", .refToInactive, ⟨SweLaw.S.y1985.cat, 35, "sfs-1985-236", some 6, "7", "st-1", some 0⟩, "20 § förordningen (1981:518)", .actInactive SweLaw.S.y1981.cat 62 "sfs-1981-518", "7 § SFS 1985:236 stycke 1 cites Förordning (1981:518) om statsbidrag till studiecirklar m.m., which is repealed."⟩,
   ⟨"d752938a30dc", .refToInactive, ⟨SweLaw.S.y1985.cat, 35, "sfs-1985-236", some 9, "10", "st-2", some 1⟩, "28 § första stycket förordningen (1981:518)", .actInactive SweLaw.S.y1981.cat 62 "sfs-1981-518", "10 § SFS 1985:236 stycke 2 cites Förordning (1981:518) om statsbidrag till studiecirklar m.m., which is repealed."⟩,
   ⟨"ef760047d98c", .refToInactive, ⟨SweLaw.S.y1985.cat, 35, "sfs-1985-236", some 0, "1", "st-2", some 1⟩, "förordningen (1981:518)", .actInactive SweLaw.S.y1981.cat 62 "sfs-1981-518", "1 § SFS 1985:236 stycke 2 cites Förordning (1981:518) om statsbidrag till studiecirklar m.m., which is repealed."⟩,
-  ⟨"67a882985512", .refToInactive, ⟨SweLaw.S.y1985.cat, 38, "sfs-1985-255", some 1, "2", "st-1", some 0⟩, "4 kap. 4 § första stycket lagen (1976:600)", .actInactive SweLaw.S.y1976.cat 71 "sfs-1976-600", "2 § SFS 1985:255 stycke 1 cites Lag (1976:600) om offentlig anställning, which is repealed."⟩,
-  ⟨"70e61ca2318c", .refToInactive, ⟨SweLaw.S.y1985.cat, 52, "sfs-1985-315", some 0, "ingress", "st-1", some 0⟩, "frihandelsförordningen (1977:1194)", .actInactive SweLaw.S.y1977.cat 111 "sfs-1977-1194", "SFS 1985:315 stycke 1 cites Frihandelsförordning (1977:1194), which is repealed."⟩,
-  ⟨"6c2fb4a50fd3", .refToInactive, ⟨SweLaw.S.y1985.cat, 56, "sfs-1985-335", some 1, "2", "st-5", some 4⟩, "lagen (1978:410)", .actInactive SweLaw.S.y1978.cat 49 "sfs-1978-410", "2 § SFS 1985:335 stycke 5 cites Lag (1978:410) om rätt till ledighet för vård av barn, m.m., which is repealed."⟩,
-  ⟨"041951afb5bd", .refToInactive, ⟨SweLaw.S.y1985.cat, 5, "sfs-1985-49", some 1, "2", "st-67", some 84⟩, "lagen (1947:577)", .actInactive SweLaw.S.d1940.cat 109 "sfs-1947-577", "2 § SFS 1985:49 stycke 67 cites Lag (1947:577) om statlig förmögenhetsskatt, which is repealed."⟩]
+  ⟨"67a882985512", .refToInactive, ⟨SweLaw.S.y1985.cat, 38, "sfs-1985-255", some 1, "2", "st-1", some 0⟩, "4 kap. 4 § första stycket lagen (1976:600)", .actInactive SweLaw.S.y1976.cat 71 "sfs-1976-600", "2 § SFS 1985:255 stycke 1 cites Lag (1976:600) om offentlig anställning, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

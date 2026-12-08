@@ -1,23 +1,25 @@
 sfs,title,faults_live,faults_all
-1993:20,Konkurrenslag (1993:20),44,44
+1993:20,Konkurrenslag (1993:20),45,45
 1995:1322,Verksförordning (1995:1322),16,16
+1985:1100,Skollag (1985:1100),14,36
 1986:223,Förvaltningslag (1986:223),14,17
-1985:1100,Skollag (1985:1100),13,33
 2010:800,Skollag (2010:800),12,13
+1997:483,Skattebetalningslag (1997:483),11,26
 1962:381,Lag (1962:381) om allmän försäkring,10,59
 1973:370,Lag (1973:370) om arbetslöshetsförsäkring,10,14
 1973:371,Lag (1973:371) om kontant arbetsmarknadsstöd,10,13
 1972:620,Vallag (1972:620),10,10
+1997:157,Vallag (1997:157),10,10
 1983:291,Vattenlag (1983:291),9,23
-1997:483,Skattebetalningslag (1997:483),9,23
+1998:204,Personuppgiftslag (1998:204),9,12
 1956:623,Taxeringslag (1956:623),8,14
-1998:204,Personuppgiftslag (1998:204),8,11
 1973:289,Datalag (1973:289),7,8
 1994:308,Lag (1994:308) om bostadstillägg till pensionärer,6,7
-1997:157,Vallag (1997:157),6,6
+1996:67,Vapenlag (1996:67),6,6
 2003:389,Lag (2003:389) om elektronisk kommunikation,6,6
 1997:238,Lag (1997:238) om arbetslöshetsförsäkring,5,12
 1939:608,Lag (1939:608) om enskilda vägar,5,8
+1994:200,Mervärdesskattelag (1994:200),5,8
 2022:1274,Förordning (2022:1274) om producentansvar för förpackningar,5,6
 1920:405,Giftermålsbalk (1920:405),5,5
 1939:350,Valutalag (1939:350),5,5
@@ -25,7 +27,6 @@ sfs,title,faults_live,faults_all
 1990:1361,Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar,4,24
 2001:453,Socialtjänstlag (2001:453),4,12
 1981:518,Förordning (1981:518) om statsbidrag till studiecirklar m.m.,4,11
-1994:200,Mervärdesskattelag (1994:200),4,7
 1987:1068,Tulltaxelag (1987:1068),4,6
 1976:600,Lag (1976:600) om offentlig anställning,4,5
 1987:406,Förordning (1987:406) om arbetsmarknadsutbildning,4,5
@@ -33,7 +34,6 @@ sfs,title,faults_live,faults_all
 1988:1597,Lag (1988:1597) om finansiering av hanteringen av visst radioaktivt avfall m.m.,4,4
 1994:1065,Lag (1994:1065) om ekonomiska villkor för riksdagens ledamöter,4,4
 1996:304,Lag (1996:304) om arvode m.m. till Sveriges ledamöter av Europaparlamentet,4,4
-1996:67,Vapenlag (1996:67),4,4
 1999:568,Lag (1999:568) om utlandsstyrkan inom Försvarsmakten,4,4
 2005:551,Aktiebolagslag (2005:551),4,4
 1973:349,Studiestödslag (1973:349),3,27
@@ -41,6 +41,8 @@ sfs,title,faults_live,faults_all
 2018:1118,Förordning (2018:1118) om körkortslån,3,10
 2007:481,Förordning (2007:481) om stöd för landsbygdsutvecklingsåtgärder,3,8
 1987:1185,Frihandelsförordning (1987:1185),3,6
+1999:1229,Inkomstskattelag (1999:1229),3,6
+1921:225,Konkurslag (1921:225),3,3
 1959:420,Förordning (1959:420) med tilläggsbestämmelser till statens allmänna tjänstepensionsreglemente,3,3
 1966:374,Lag (1966:374) om Sveriges sjöterritorium,3,3
 1972:762,CECA-lag (1972:762),3,3
@@ -104,11 +106,11 @@ sfs,title,faults_live,faults_all
 1953:272,Uppbördslag (1953:272),1,7
 2017:1200,Lag (2017:1200) om skatt på flygresor,1,6
 1982:763,Hälso- och sjukvårdslag (1982:763),1,5
+1972:603,Vägtrafikkungörelse (1972:603),1,4
 1977:263,Högskoleförordning (1977:263);,1,4
 2020:893,Förordning (2020:893) om omsättningsstöd till enskilda näringsidkare för mars-juli 2020,1,4
 1956:236,Allmän prisregleringslag (1956:236),1,3
 1967:868,Förköpslag (1967:868),1,3
-1972:603,Vägtrafikkungörelse (1972:603),1,3
 1995:1514,Lag (1995:1514) om generellt statsbidrag till kommuner och landsting,1,3
 2000:287,Förordning (2000:287) om statligt bidrag till investeringar i solvärme,1,3
 1949:381,Föräldrabalk (1949:381),1,2
@@ -126,7 +128,6 @@ sfs,title,faults_live,faults_all
 2010:361,Polisdatalag (2010:361),1,2
 2021:4,Lag (2021:4) om särskilda begränsningar för att förhindra spridning av sjukdomen covid-19,1,2
 1736:0123 1,Byggningabalk (1736:0123 1),1,1
-1921:225,Konkurslag (1921:225),1,1
 1929:116,Lag (1929:116) om tillsyn över stiftelser,1,1
 1939:299,Lag (1939:299) om förbud i vissa fall mot överlåtelse eller upplåtelse av fartyg m.m.,1,1
 1940:440,Kungörelse (1940:440) om hänförande av vissa automobiler till fordonstypen motorredskap,1,1
@@ -173,6 +174,7 @@ sfs,title,faults_live,faults_all
 1987:1100,Verksförordning (1987:1100),1,1
 1987:230,Äktenskapsbalk (1987:230),1,1
 1987:672,Konkurslag (1987:672),1,1
+1987:905,Jaktförordning (1987:905),1,1
 1988:1400,Förordning (1988:1400) om arbetslöshetsförsäkring,1,1
 1988:180,Församlingslag (1988:180),1,1
 1988:971,Förordning (1988:971) med länsstyrelseinstruktion,1,1
@@ -261,10 +263,10 @@ sfs,title,faults_live,faults_all
 2020:750,Förordning (2020:750) om statligt stöd till vissa miljöfordon,1,1
 2020:968,Lag (2020:968) med kompletterande bestämmelser till EU:s förordning om ömsesidigt erkännande av beslut om frysning och beslut om förverkande,1,1
 2022:1681,Lag (2022:1681) om plattformsoperatörers inhämtande av vissa uppgifter på skatteområdet,1,1
-1928:370,Kommunalskattelag (1928:370),0,54
+1928:370,Kommunalskattelag (1928:370),0,56
 1947:576,Lag (1947:576) om statlig inkomstskatt,0,52
 1998:674,Lag (1998:674) om inkomstgrundad ålderspension,0,38
-1991:900,Kommunallag (1991:900),0,28
+1991:900,Kommunallag (1991:900),0,37
 1984:1049,Lag (1984:1049) om beredskapslagring av olja och kol,0,27
 1996:1030,Lag (1996:1030) om underhållsstöd,0,15
 1947:577,Lag (1947:577) om statlig förmögenhetsskatt,0,14
@@ -285,15 +287,16 @@ sfs,title,faults_live,faults_all
 1976:380,Lag (1976:380) om arbetsskadeförsäkring,0,5
 1985:894,Kommunalförbundslag (1985:894),0,5
 1990:916,Förordning (1990:916) om vissa lån till forskningsinriktat experimentbyggande,0,5
+1992:300,Kyrkolag (1992:300),0,5
 1966:209,Virkesmätningslag (1966:209),0,4
 1967:721,Förordning (1967:721) om förfarandet rörande eftergift av arvsskatt eller gåvoskatt vid dubbelbeskattning,0,4
 1972:599,Bilregisterkungörelse (1972:599),0,4
 1977:179,Kommunallag (1977:179),0,4
 1979:408,Lag (1979:408) om vissa lokala organ i kommunerna,0,4
 1979:569,Förordning (1979:569) med hovrättsinstruktion,0,4
+1982:1011,Lotterilag (1982:1011),0,4
 1984:683,Förordning (1984:683) om statlig ersättning för mottagande av flyktingar och vissa andra utlänningar,0,4
 1985:288,Vuxenutbildningsförordning (1985:288),0,4
-1992:300,Kyrkolag (1992:300),0,4
 1993:737,Lag (1993:737) om bostadsbidrag,0,4
 1994:1194,Grundskoleförordning (1994:1194),0,4
 1941:416,Lag (1941:416) om arvsskatt och gåvoskatt,0,3
@@ -302,13 +305,13 @@ sfs,title,faults_live,faults_all
 1975:1385,Aktiebolagslag (1975:1385),0,3
 1981:449,Förordning (1981:449) om minskning av vissa statsbidrag till kommunal utbildning,0,3
 1981:574,Miljöskyddsförordning (1981:574),0,3
-1982:1011,Lotterilag (1982:1011),0,3
 1982:644,Förordning (1982:644) om lån för byggnadstekniska åtgärder i bostadshus,0,3
 1982:708,Lag (1982:708) om dubbelbeskattningsavtal mellan Sverige och Sovjetunionen,0,3
 1983:1092,Lag (1983:1092) med reglemente för Allmänna pensionsfonden,0,3
 1983:943,Förordning (1983:943) om statsbidrag till kommunal barnomsorg,0,3
 1985:439,Förordning (1985:439) om statligt stöd till yrkesfisket m. m.,0,3
 1986:566,Förordning (1986:566) om statsbidrag till lönekostnader för vissa förskolekonsulenter och talpedagoger,0,3
+1988:534,Djurskyddslag (1988:534),0,3
 1989:858,Förordning (1989:858) om ersättningslån för bostadsändamål,0,3
 1994:1776,Lag (1994:1776) om skatt på energi,0,3
 1995:206,Särskoleförordning (1995:206),0,3
@@ -325,6 +328,7 @@ sfs,title,faults_live,faults_all
 1974:202,Lag (1974:202) om beräkning av strafftid m.m.,0,2
 1975:337,Förordning (1975:337) om tjänster som lärare vid skolväsendet i kommun,0,2
 1976:257,Förordning (1976:257) om lån för förvärv av egnahemsfastighet i vissa fall,0,2
+1976:484,Naturvårdsförordning (1976:484),0,2
 1977:265,Lag (1977:265) om statligt personskadeskydd,0,2
 1978:1001,Vägmärkesförordning (1978:1001),0,2
 1980:620,Socialtjänstlag (1980:620),0,2
@@ -341,7 +345,6 @@ sfs,title,faults_live,faults_all
 1987:668,Lag (1987:668) om införande av lagen (1987:667) om ekonomiska föreningar,0,2
 1988:1139,Förordning (1988:1139) med instruktion för Arbetsmarknadsverket,0,2
 1988:491,Lag (1988:491) om skatteutjämningsbidrag,0,2
-1988:534,Djurskyddslag (1988:534),0,2
 1990:642,Förordning (1990:642) om regionalpolitiskt företagsstöd,0,2
 1991:1933,Förordning (1991:1933) om statligt räntebidrag för ny- och ombyggnad av bostäder,0,2
 1991:435,Lag (1991:435) med vissa bestämmelser om internationellt samarbete på brottmålsområdet,0,2
@@ -351,7 +354,6 @@ sfs,title,faults_live,faults_all
 1996:381,Förordning (1996:381) med tingsrättsinstruktion,0,2
 1996:95,Lag (1996:95) om vissa internationella sanktioner,0,2
 1997:702,Förordning (1997:702) om kvalitetsredovisning inom skolväsendet m.m.,0,2
-1999:1229,Inkomstskattelag (1999:1229),0,2
 2001:1227,Lag (2001:1227) om självdeklarationer och kontrolluppgifter,0,2
 2002:1012,Förordning (2002:1012) om kommunal vuxenutbildning,0,2
 2003:886,Lag (2003:886) om utjämningsavgift för kommuner för kostnader enligt lagen (1993:387) om stöd och service till vissa funktionshindrade,0,2
@@ -360,11 +362,13 @@ sfs,title,faults_live,faults_all
 2004:519,Järnvägslag (2004:519),0,2
 2005:1160,Förordning (2005:1160) med instruktion för Skogsstyrelsen,0,2
 2005:716,Utlänningslag (2005:716),0,2
+2010:900,Plan- och bygglag (2010:900),0,2
 2014:1101,Förordning (2014:1101) om EU:s direktstöd för jordbrukare,0,2
 1942:740,Rättegångsbalk (1942:740),0,1
 1943:459,Lag (1943:459) om tillsyn över hundar och katter,0,1
 1951:308,Lag (1951:308) om ekonomiska föreningar,0,1
 1954:142,Skogskontolag (1954:142),0,1
+1957:297,Luftfartslag (1957:297),0,1
 1957:513,/r1/ Taxeringsförordning (1957:513);,0,1
 1962:392,Lag (1962:392) om hustrutillägg och kommunalt bostadstillägg till folkpension,0,1
 1962:700,Brottsbalk (1962:700),0,1
@@ -385,7 +389,6 @@ sfs,title,faults_live,faults_all
 1974:8,Lag (1974:8) om rättegången i tvistemål om mindre värden,0,1
 1975:1427,"Förordning (1975:1427) om tillämpning av avtal mellan Sverige och Brasilien för undvikande av dubbelbeskattning beträffande inkomstskatter, m.m.",0,1
 1976:1008,Värnpliktsförmånsförordning (1976:1008),0,1
-1976:484,Naturvårdsförordning (1976:484),0,1
 1977:1123,Förordning (1977:1123) om statligt stöd till strukturåtgärder inom specialstålindustrin m.m.,0,1
 1977:523,Förordning (1977:523) om stöd till tidningar på andra språk än svenska,0,1
 1977:628,Förordning (1977:628) om statsbidrag till hemspråksträning i förskolan,0,1
