@@ -39,12 +39,20 @@ noncomputable def loc_63_3_st1 : Loc :=
 noncomputable def loc_65_5_st1 : Loc :=
   ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 1814, "65:5", "st-1", some 0⟩
 
+/-- 67 kap. 6 §: Earned income rounded down to nearest 100 SEK (*avrundas nedåt till helt hundratal kronor*). -/
+noncomputable def loc_67_6_st6 : Loc :=
+  ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 1860, "67:6", "st-6", some 5⟩
+
 /-- 67 kap. 7 §: Earned income tax credit (*jobbskatteavdrag*, under 66, `Lag (2025:1376)`). -/
 noncomputable def loc_67_7_st1 : Loc :=
   ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 1861, "67:7", "st-1", some 0⟩
 
+/-- 67 kap. 8 §: Earned income tax credit (*jobbskatteavdrag*, age 66+, `Lag (2024:1131)`). -/
+noncomputable def loc_67_8_st1 : Loc :=
+  ⟨SweLaw.S.y1999.cat, 152, "sfs-1999-1229", some 1862, "67:8", "st-1", some 0⟩
+
 noncomputable def citedProvisions : List Loc :=
-  [loc_63_3_st1, loc_65_5_st1, loc_67_7_st1]
+  [loc_63_3_st1, loc_65_5_st1, loc_67_6_st6, loc_67_7_st1, loc_67_8_st1]
 
 /-- Every formalized provision of Inkomstskattelagen (1999:1229) exists and is in force. -/
 theorem provisions_in_force : citedProvisions.all Loc.inForce = true := by
@@ -169,10 +177,47 @@ theorem jobbskatteavdrag_cliff_at_808_pbb (pbb : Nat) (hp : 1200 ≤ pbb) (hdiv 
   dsimp only
   repeat (first | split | omega)
 
-/-- **Concrete 2026 Counterexample (`PBB = 59,200 SEK`, municipal tax `32%`, `skiktgräns = 643,100 SEK`)**:
+/-- 67 kap. 6 §: Round earned income down to nearest whole 100 SEK (*helt hundratal kronor*). -/
+def floor100 (income : Nat) : Nat :=
+  (income / 100) * 100
+
+/-- 67 kap. 8 § (`Lag 2024:1131`): *Jobbskatteavdrag* for taxpayers aged 66+ (in whole SEK, scaled by 10,000 internally).
+    Brackets in `100 * SEK`: `1.75 P = 175 P`, `5.24 P = 524 P`. -/
+def jsa66SEK (pbb income : Nat) : Nat :=
+  let y := floor100 income
+  let y100 := 100 * y
+  if y100 ≤ 175 * pbb then
+    (2200 * y) / 10000
+  else if y100 ≤ 524 * pbb then
+    (2635 * pbb + 700 * y) / 10000
+  else
+    (6293 * pbb) / 10000
+
+/-- **Exact 100-SEK-Multiple Proof (Under 66, `67 kap. 7 §`, `Lag 2025:1376`)**:
+    Even comparing exact 100-SEK multiples (`478,300` vs. `478,400 SEK`, eliminating any `floor100`
+    rounding artifact), crossing `8.08 × 59,200 = 478,336 SEK` drops the *jobbskatteavdrag* base
+    by **41 SEK** (`179,239 → 179,198 SEK`) and drops the tax credit itself by **13 SEK** at 32%
+    municipal tax (`51,788 → 51,775 SEK`). -/
+theorem jsa_under66_exact_100kr_drop_2026 :
+    jsaBaseSEK 59200 (floor100 478300) = 179239 ∧
+    jsaBaseSEK 59200 (floor100 478400) = 179198 ∧
+    jobbskatteavdragSEK 59200 (floor100 478400) 3200 < jobbskatteavdragSEK 59200 (floor100 478300) 3200 := by
+  decide
+
+/-- **Exact 100-SEK-Multiple Proof (Age 66+, `67 kap. 8 §`, `Lag 2024:1131`)**:
+    At `5.24 × PBB` (`310,208 SEK` in 2026), Bracket 2 reaches `0.2635 + 0.07 × 5.24 = 0.6303 × PBB`,
+    whereas Bracket 3 drops to `0.6293 × PBB` (`−0.0010 × PBB`). Even on exact 100-SEK multiples
+    (`310,200` vs. `310,300 SEK`), the tax credit drops directly by **59 SEK** (`37,313 → 37,254 SEK`),
+    causing an effective marginal tax rate of ~94–98% across a full 100-SEK step. -/
+theorem jsa66_exact_100kr_drop_2026 :
+    jsa66SEK 59200 310200 = 37313 ∧
+    jsa66SEK 59200 310300 = 37254 ∧
+    jsa66SEK 59200 310300 < jsa66SEK 59200 310200 := by
+  decide
+
+/-- **Concrete 2026 Counterexample (unrounded continuous model, `PBB = 59,200 SEK`, `k = 32%`)**:
     Earning `478,337 SEK` (1 SEK above `8.08 * 59,200 = 478,336 SEK`) causes *jobbskatteavdrag* to drop
-    by 16 SEK and leaves the taxpayer with **15 SEK LESS net take-home pay** (an effective marginal tax
-    rate of **1,600%** on that krona!). -/
+    by 16 SEK and leaves the taxpayer with **15 SEK LESS net take-home pay**. -/
 theorem net_income_cliff_2026 :
     jsaBaseSEK 59200 478336 = 179248 ∧
     jsaBaseSEK 59200 478337 = 179198 ∧
