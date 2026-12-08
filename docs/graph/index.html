@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swedish law as a graph</title>
+  <meta name="claude:search" content="An interactive 3D network map of the Swedish statute book on a white page. Each point is an act in force and each grey line a proved cross-reference between acts, with references to repealed law in red. Search, click, orbit and zoom to see what each act cites and what cites it, like a force-directed citation graph.">
+  <meta name="description" content="Interactive 3D map of the Swedish statute book (SFS): 4,732 acts in force, 40,605 kernel-proved cross-references between them, and every proved reference to repealed law.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #ffffff;
+      --surface: #f6f6f4;
+      --surface-2: #f1f1ef;
+      --ink: #1c1c1e;
+      --ink-2: #5c5c61;
+      --ink-3: #6e6e73;
+      --line: #ededea;
+      --line-2: #dcdcd8;
+      --accent: #0e7c6b;
+      --accent-ink: #0a5c50;
+      --bad: #b42318;
+      --bad-soft: #fdf0ee;
+      --pop: 0 8px 24px rgb(0 0 0 / 0.08);
+      --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: var(--paper); color: var(--ink); font: 14px/1.45 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent-ink); text-decoration: underline; text-decoration-color: rgb(14 124 107 / 0.35); text-underline-offset: 2px; }
+    a:hover { text-decoration-color: currentColor; }
+    button { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    #stage { position: fixed; inset: 0; }
+    #stage canvas { display: block; }
+    #labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+    .lbl { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 12px; color: var(--ink-2); paint-order: stroke; -webkit-text-stroke: 3px var(--paper); will-change: transform; }
+    .lbl.hub { color: var(--ink); font-weight: 500; }
+    .lbl.sel { color: var(--accent-ink); font-size: 14px; font-weight: 600; }
+    .lbl.nb { color: var(--ink); }
+
+    .card { background: var(--paper); border: 1px solid var(--line-2); border-radius: 8px; box-shadow: var(--pop); }
+
+    #top { position: fixed; top: 16px; left: 16px; right: 16px; display: flex; gap: 12px; align-items: flex-start; pointer-events: none; z-index: 5; }
+    #top > * { pointer-events: auto; }
+    #brand { width: 268px; padding: 12px 16px; }
+    #brand h1 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: -0.02em; }
+    #brand p { margin: 2px 0 0; font-size: 12px; color: var(--ink-3); }
+    #searchwrap { position: relative; flex: 0 1 440px; }
+    #search { width: 100%; height: 44px; padding: 0 14px; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid #8c8b88; border-radius: 8px; outline: none; font-family: var(--sans); }
+    #search:focus { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    #sugg { position: absolute; top: 50px; left: 0; right: 0; max-height: 360px; overflow: auto; display: none; padding: 4px; }
+    #sugg.show { display: block; }
+    .sg { padding: 8px 10px; border-radius: 4px; cursor: pointer; display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+    .sg:hover, .sg.on { background: var(--surface); }
+    .sg .sfs { font-family: var(--mono); font-size: 12px; color: var(--ink-3); flex: 0 0 auto; }
+    .sg .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .sg .n { font-size: 12px; color: var(--ink-3); }
+    #topbtns { margin-left: auto; display: flex; gap: 8px; }
+    .btn { height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--paper); cursor: pointer; font-size: 14px; font-weight: 500; white-space: nowrap; }
+    .btn:hover { border-color: var(--ink); }
+
+    #controls { position: fixed; left: 16px; top: 92px; width: 268px; padding: 16px; z-index: 4; max-height: calc(100vh - 172px); overflow: auto; }
+    #controls h3 { margin: 20px 0 8px; font-size: 12px; font-weight: 500; color: var(--ink-3); }
+    #controls h3:first-child { margin-top: 0; }
+    .seg { display: flex; background: var(--surface-2); border-radius: 8px; padding: 2px; }
+    .seg button { flex: 1; height: 32px; border: 0; background: none; border-radius: 6px; cursor: pointer; font-size: 13px; color: var(--ink-2); }
+    .seg button.on { background: var(--paper); color: var(--ink); font-weight: 500; box-shadow: 0 0 0 1px var(--line-2); }
+    .viewnote { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+    .legend { display: flex; flex-direction: column; }
+    .lg { display: flex; align-items: center; gap: 8px; padding: 4px; margin: 0 -4px; border-radius: 4px; cursor: pointer; user-select: none; font-size: 13px; }
+    .lg:hover { background: var(--surface); }
+    .sw { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; display: inline-block; }
+    .lg .nm { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .lg .ct, .row .ct { color: var(--ink-3); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .lg.off { opacity: 0.4; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; font-size: 13px; }
+    .row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+    input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+    input[type=range] { width: 100%; accent-color: var(--accent); margin: 4px 0 8px; }
+    select { width: 100%; height: 36px; background: var(--paper); color: var(--ink); border: 1px solid #8c8b88; border-radius: 8px; padding: 0 8px; font: inherit; font-size: 13px; margin-top: 8px; }
+    .edge-sw { display: inline-block; width: 16px; height: 2px; vertical-align: middle; }
+    details summary { cursor: pointer; font-size: 12px; font-weight: 500; color: var(--ink-3); margin-top: 20px; list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::after { content: " +"; }
+    details[open] summary::after { content: " −"; }
+
+    #panel { position: fixed; right: 16px; top: 92px; bottom: 16px; width: 380px; z-index: 4; display: none; flex-direction: column; overflow: hidden; }
+    #panel.show { display: flex; }
+    #panel .hd { padding: 16px 16px 12px; border-bottom: 1px solid var(--line); position: relative; }
+    #panel .hd .close { position: absolute; right: 8px; top: 8px; width: 32px; height: 32px; border: 0; background: none; cursor: pointer; color: var(--ink-3); font-size: 20px; line-height: 1; border-radius: 999px; }
+    #panel .hd .close:hover { background: var(--surface); color: var(--ink); }
+    #panel h2 { margin: 0 32px 8px 0; font-size: 18px; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+    .chip { font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 999px; background: var(--surface-2); color: var(--ink-2); display: inline-flex; align-items: center; gap: 6px; }
+    .chip.mono { font-family: var(--mono); font-weight: 400; color: var(--ink); }
+    .chip.rep { background: var(--bad-soft); color: var(--bad); }
+    #panel .bd { overflow: auto; padding: 0 16px 16px; flex: 1; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; margin: 12px 0; border: 1px solid var(--line); border-radius: 8px; }
+    .stat { padding: 10px 12px; }
+    .stat:nth-child(odd) { border-right: 1px solid var(--line); }
+    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .stat b { display: block; font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1.3; }
+    .stat span { font-size: 12px; color: var(--ink-3); }
+    .stat.red b { color: var(--bad); }
+    .links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 4px 0 8px; font-size: 13px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+    .actions button { height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--paper); cursor: pointer; font-size: 13px; }
+    .actions button:hover { border-color: var(--ink); }
+    .actions button.on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .sec { margin-top: 20px; }
+    .sec h4 { margin: 0 0 4px; font-size: 12px; font-weight: 500; color: var(--ink-3); display: flex; justify-content: space-between; }
+    .li { display: flex; align-items: center; gap: 8px; padding: 5px 6px; margin: 0 -6px; border-radius: 4px; cursor: pointer; font-size: 13px; position: relative; }
+    .li:hover { background: var(--surface); }
+    .li .bar { position: absolute; left: 0; bottom: 1px; height: 2px; border-radius: 1px; opacity: 0.5; pointer-events: none; }
+    .li .t { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .li .n { font-variant-numeric: tabular-nums; color: var(--ink-3); font-size: 12px; }
+    .fault { border-top: 1px solid var(--line); padding: 8px 0; font-size: 13px; }
+    .fault .w { font-family: var(--mono); font-size: 12px; background: var(--bad-soft); color: var(--bad); padding: 0 4px; border-radius: 4px; }
+    .fault.spent .w { background: var(--surface-2); color: var(--ink-2); }
+    .fault .meta { color: var(--ink-3); font-size: 12px; margin-top: 2px; }
+    .note { font-size: 12px; color: var(--ink-3); line-height: 1.45; }
+    #pathbox { margin-top: 12px; display: none; }
+    #pathbox.show { display: block; }
+    #pathq { width: 100%; height: 36px; padding: 0 10px; font-size: 14px; color: var(--ink); background: var(--paper); border: 1px solid #8c8b88; border-radius: 8px; outline: none; font-family: var(--sans); }
+    #pathq:focus { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    #pathsugg { margin-top: 4px; }
+    .pathstep { font-size: 13px; padding: 2px 0; }
+    .pathstep .arr { color: var(--ink-3); font-size: 12px; }
+
+    #bottom { position: fixed; left: 16px; bottom: 16px; padding: 8px 12px; font-size: 12px; color: var(--ink-3); z-index: 3; max-width: calc(100vw - 440px); background: rgb(255 255 255 / 0.92); border-radius: 8px; }
+    #bottom b { color: var(--ink); font-weight: 500; font-variant-numeric: tabular-nums; }
+    #tip { position: fixed; pointer-events: none; z-index: 10; padding: 8px 10px; font-size: 13px; max-width: 340px; display: none; }
+    #tip .s { color: var(--ink-3); font-size: 12px; }
+    #loading { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; color: var(--ink-3); font-size: 13px; z-index: 6; pointer-events: none; transition: opacity 0.3s; }
+    #loading .bar { width: 200px; height: 2px; background: var(--line); margin: 12px auto 0; overflow: hidden; }
+    #loading .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width 0.15s; }
+    #hint { position: fixed; right: 16px; bottom: 16px; font-size: 12px; color: var(--ink-3); z-index: 3; transition: opacity 0.6s; pointer-events: none; }
+    #toggleControls { display: none; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    @media (max-width: 1100px) { #hint { display: none; } }
+    @media (max-width: 860px) {
+      #brand { display: none; }
+      #toggleControls { display: inline-block; }
+      #controls { display: none; top: 72px; left: 8px; }
+      #controls.show { display: block; }
+      #panel { left: 8px; right: 8px; width: auto; top: auto; height: 52vh; bottom: 8px; }
+      #bottom { display: none; }
+      #top { top: 8px; left: 8px; right: 8px; }
+      .btn { padding: 0 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="labels"></div>
+
+  <div id="top">
+    <div id="brand" class="card">
+      <h1>Swedish law as a graph</h1>
+      <p>Which acts cite which. <a href="../">Explorer</a> · <a href="https://github.com/GustavFredrikson/lean-swedish-law">Source</a></p>
+    </div>
+    <div id="searchwrap">
+      <input id="search" type="search" placeholder="Search by name or SFS number" autocomplete="off" spellcheck="false" aria-label="Search acts">
+      <div id="sugg" class="card"></div>
+    </div>
+    <div id="topbtns">
+      <button class="btn" id="toggleControls">Filters</button>
+      <button class="btn" id="resetBtn" title="Reset view (Esc)">Reset</button>
+    </div>
+  </div>
+
+  <div id="controls" class="card">
+    <h3>Show</h3>
+    <div class="seg" id="viewSeg">
+      <button data-v="backbone" class="on">Main acts</button>
+      <button data-v="all">All acts</button>
+      <button data-v="faults">Faults</button>
+    </div>
+    <p class="viewnote" id="viewNote"></p>
+
+    <h3>Colour</h3>
+    <div class="seg" id="colorMode">
+      <button data-m="type" class="on">Type</button>
+      <button data-m="dept">Ministry</button>
+      <button data-m="faults">Faults</button>
+      <button data-m="year">Year</button>
+    </div>
+    <h3 id="legendTitle">Act type</h3>
+    <div class="legend" id="legend"></div>
+    <select id="deptSel" aria-label="Ministry"><option value="-1">All ministries and agencies</option></select>
+
+    <details>
+      <summary>More filters</summary>
+      <div style="margin-top:8px">
+        <div class="row"><span>Cited by at least <b id="minVal">5</b> acts</span></div>
+        <input type="range" id="minIn" min="0" max="60" step="1" value="5" aria-label="Minimum citing acts">
+        <div class="row"><span>Links with at least <b id="minWVal">3</b> references</span></div>
+        <input type="range" id="minW" min="1" max="20" step="1" value="3" aria-label="Minimum references per link">
+        <div class="row"><label><input type="checkbox" id="showRefs" checked> <span class="edge-sw" style="background:#9c9c98"></span> References</label><span class="ct" id="ctRefs"></span></div>
+        <div class="row"><label><input type="checkbox" id="showLive"> <span class="edge-sw" style="background:var(--bad)"></span> Faults in live law</label><span class="ct" id="ctLive"></span></div>
+        <div class="row"><label><input type="checkbox" id="showSpent"> <span class="edge-sw" style="background:#d9a35c"></span> Faults in spent provisions</label><span class="ct" id="ctSpent"></span></div>
+        <div class="row"><label><input type="checkbox" id="showRepealed"> Repealed acts still cited</label><span class="ct" id="ctRep"></span></div>
+        <div class="row"><label><input type="checkbox" id="showIsolated"> Acts with no links</label><span class="ct" id="ctIso"></span></div>
+        <div class="row"><label><input type="checkbox" id="showLabels" checked> Labels</label></div>
+      </div>
+    </details>
+  </div>
+
+  <div id="panel" class="card">
+    <div class="hd">
+      <button class="close" id="closePanel" aria-label="Close" title="Close (Esc)">×</button>
+      <h2 id="pTitle"></h2>
+      <div class="chips" id="pChips"></div>
+    </div>
+    <div class="bd" id="pBody"></div>
+  </div>
+
+  <div id="bottom"></div>
+  <div id="tip" class="card"></div>
+  <div id="hint">Drag to orbit, scroll to zoom, click an act. Press / to search.</div>
+  <div id="loading"><div id="loadMsg">Loading</div><div class="bar"><i id="loadBar"></i></div></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

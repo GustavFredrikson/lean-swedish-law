@@ -10,7 +10,10 @@ repealed a year before the resolution act was written.
 
 Read [REPORT.md](REPORT.md) for the findings, hand-checked examples, what they mean, and how reliable they are, or browse
 the interactive [Web Explorer](https://gustavfredrikson.github.io/lean-swedish-law/) (faults, blast radius, and
-statutory definitions).
+statutory definitions). The [3D graph](https://gustavfredrikson.github.io/lean-swedish-law/graph/) shows every act in
+force as a point and every proved reference between two acts as a link, with the references to repealed law in red:
+search an act, click it for what it cites and what cites it, focus its neighbourhood, or find the shortest chain of
+citations between two acts.
 
 **Status: pilot release, 8 December 2026.** Text as in force on 28 October 2026. No lawyer has reviewed the results.
 
