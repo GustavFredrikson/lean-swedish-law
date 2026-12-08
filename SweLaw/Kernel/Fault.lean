@@ -78,7 +78,7 @@ inductive Evidence where
   | reading (quote why : String)
   /-- the same term defined at `other` too, for an overlapping scope that neither definition narrows -/
   | overlap (other : Loc) (term why : String)
-  /-- the words around `marker` (an amount in old lei, words the Constitutional Court struck; up to 40 characters on
+  /-- the words around `marker` (e.g. a superseded agency name or currency; up to 40 characters on
   each side, from the subdivision's own words); `fact` says why they are not current: the kernel checks that the words
   carry the marker, the fact is recorded -/
   | mentions (words marker : List Char) (fact : String)

@@ -3,41 +3,41 @@
  "acts_in_force": 5303,
  "paragraphs_in_force_acts": 106829,
  "stycken_and_punkter": 295610,
- "references_read": 156173,
- "references_proved_ok": 98600,
+ "references_read": 142029,
+ "references_proved_ok": 85306,
  "references_by_result": {
   "noArt": 1242,
-  "ok": 148394,
+  "ok": 135047,
   "inactive": 269,
   "unknownAct": 136,
-  "actInactive": 3709,
+  "actInactive": 2912,
   "notInSource": 2152,
   "noSub": 264,
   "future": 7
  },
- "faults": 2720,
+ "faults": 1986,
  "unproved_candidates": {
   "noArt": 21,
   "noSub": 115
  },
  "faults_by_kind": {
   "reference/refToInactive/inactive": 111,
-  "reference/refToInactive/actInactive": 2609
+  "reference/refToInactive/actInactive": 1875
  },
  "modules": {
   "S": 67,
-  "R": 247,
-  "F": 28
+  "R": 214,
+  "F": 20
  },
  "faults_by_context": {
-  "live": 1041,
-  "temporary": 724,
-  "past_period": 745,
-  "treaty": 210
+  "live": 788,
+  "temporary": 553,
+  "past_period": 482,
+  "treaty": 163
  },
  "live_faults_by_result": {
   "inactive": 89,
-  "actInactive": 952
+  "actInactive": 699
  },
  "live_citing_acts": 417
 }
