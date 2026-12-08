@@ -1,0 +1,1849 @@
+term,acts,definitions,sample_acts
+producent,11,11,"2007:186, 2008:834, 2009:1031, 2016:989, 2021:1000, 2021:1001, 2021:998, 2021:999"
+företag,10,16,"1987:1245, 1998:1620, 1999:1229, 2008:579, 2008:9, 2011:1244, 2011:427, 2013:852"
+högskolor,10,10,"2008:1101, 2009:769, 2011:183, 2011:686, 2011:689, 2014:2, 2016:705, 2018:1519"
+tillsynsmyndighet,9,9,"1989:149, 2000:271, 2011:725, 2012:806, 2013:250, 2013:319, 2014:21, 2014:425"
+vara etablerad i sverige,9,9,"2021:1000, 2021:1001, 2021:998, 2021:999, 2022:1274, 2022:1276, 2023:132, 2023:133"
+ees,8,8,"1991:980, 1995:1571, 1998:1479, 1998:488, 1999:1309, 2003:1223, 2007:528, 2011:725"
+konsument,8,8,"2003:862, 2004:347, 2008:263, 2008:486, 2010:751, 2016:1067, 2022:260, 2023:730"
+huvudman,7,7,"1990:1144, 1991:931, 2004:100, 2006:412, 2006:924, 2017:30, 2022:98"
+hälso- och sjukvård,7,7,"1996:799, 2010:659, 2014:821, 2015:155, 2017:30, 2023:30, 2023:490"
+högskola,7,7,"1996:372, 2010:543, 2010:718, 2018:1511, 2020:715, 2022:1461, 2024:672"
+näringsidkare,7,7,"1973:1173, 2003:862, 2004:347, 2008:486, 2022:260, 2023:233, 2023:730"
+behörig myndighet,6,6,"1990:314, 2004:297, 2007:528, 2009:1079, 2012:843, 2026:890"
+plast,6,6,"2021:1000, 2021:1001, 2021:996, 2021:998, 2021:999, 2022:1274"
+polymer,6,6,"2021:1000, 2021:1001, 2021:996, 2021:998, 2021:999, 2022:1274"
+släppa ut på den svenska marknaden,6,6,"2021:1000, 2021:1001, 2021:996, 2021:998, 2021:999, 2022:1274"
+tillhandahålla på den svenska marknaden,6,6,"2021:1000, 2021:1001, 2021:996, 2021:998, 2021:999, 2022:1274"
+tillverkare,6,6,"1998:1709, 2002:574, 2011:13, 2012:861, 2016:392, 2022:260"
+tjänst,6,6,"1987:430, 1989:978, 1993:168, 2000:171, 2005:59, 2009:1079"
+unionstullkodexen,6,6,"1994:1776, 2016:1067, 2018:696, 2022:155, 2022:156, 2023:200"
+asylprocedurförordningen,5,5,"2005:429, 2005:716, 2006:97, 2017:193, 2022:700"
+biomassa,5,5,"2010:598, 2013:252, 2017:1201, 2024:626, 2025:1258"
+prisbasbelopp,5,5,"1999:1395, 2000:655, 2010:1122, 2018:1138, 2025:400"
+tillsynsmyndigheten,5,5,"2013:251, 2013:252, 2013:253, 2013:254, 2024:161"
+värdeöverföring,5,5,"1999:1229, 2005:551, 2010:800, 2018:672, 2022:900"
+eu,4,8,"2011:338, 2018:550, 2018:551, 2023:200"
+anläggning,4,4,"2016:1128, 2016:1129, 2020:1173, 2025:588"
+asyl- och migrationshanteringsförordningen,4,4,"2005:429, 2005:716, 2006:97, 2017:193"
+bidragsår,4,4,"1991:931, 2010:2008, 2011:65, 2021:12"
+bilinspektör,4,4,"1998:786, 2002:574, 2012:211, 2012:237"
+biodrivmedel,4,4,"2010:598, 2011:319, 2012:873, 2017:1201"
+dotterföretag,4,4,"1991:980, 2006:477, 2008:9, 2015:911"
+ees-stater,4,4,"2004:559, 2006:477, 2008:9, 2011:427"
+ekonomisk aktör,4,4,"2012:861, 2016:363, 2016:392, 2023:132"
+elområde,4,4,"2022:1872, 2022:389, 2023:108, 2026:502"
+engångsplastprodukt,4,4,"2021:1000, 2021:996, 2021:998, 2021:999"
+eu-förordningen,4,4,"2025:219, 2025:606, 2025:747, 2025:95"
+eurodacförordningen,4,4,"2005:429, 2005:716, 2006:97, 2017:193"
+förbränningsanläggning,4,4,"2013:252, 2013:253, 2018:471, 2020:614"
+koncernföretag,4,4,"1994:1220, 1995:1554, 2005:551, 2018:672"
+krigsmateriel,4,4,"2007:704, 2011:67, 2012:114, 2014:1448"
+projekt,4,4,"2003:596, 2023:482, 2024:1006, 2024:926"
+reglerad marknad,4,4,"1991:980, 1998:1479, 2007:528, 2016:1307"
+screeningförordningen,4,4,"2005:429, 2005:716, 2006:97, 2017:193"
+släppa ut på marknaden,4,4,"1998:1709, 2008:245, 2011:13, 2012:503"
+småhus,4,4,"2006:1587, 2018:158, 2023:402, 2023:903"
+systemet för sammankoppling av register,4,4,"1992:308, 2004:329, 2005:559, 2011:257"
+tillstånd,4,4,"1998:808, 2013:250, 2013:252, 2013:253"
+tillsyn,4,4,"2008:567, 2009:130, 2010:800, 2011:338"
+vara,4,4,"1989:978, 1998:808, 2008:486, 2022:260"
+vårdgivare,4,4,"1996:799, 2009:302, 2010:659, 2017:30"
+koncern,3,6,"1987:1245, 1999:1229, 2007:528"
+anläggningsidentitet,3,3,"2022:1872, 2023:108, 2026:502"
+anmält avvecklingssystem,3,3,"1991:980, 1999:1309, 2015:1016"
+avfall,3,3,"1998:808, 2009:1031, 2010:598"
+barn,3,3,"2005:716, 2007:606, 2010:800"
+det datoriserade systemet,3,3,"1994:1776, 2022:155, 2022:156"
+distributör,3,3,"2012:861, 2014:425, 2016:392"
+elkonsument,3,3,"2022:1872, 2023:108, 2026:502"
+elstöd,3,3,"2022:1872, 2023:108, 2026:502"
+emittent,3,3,"1991:980, 1998:1479, 2007:528"
+enskild utbildningsanordnare,3,3,"2000:655, 2011:1108, 2024:672"
+euro-utsläppsklass,3,3,"1997:1137, 2014:52, 2024:172"
+farligt avfall,3,3,"2009:1031, 2013:319, 2020:614"
+filial,3,3,"1998:293, 2007:528, 2010:751"
+finansiella instrument,3,3,"1991:980, 2003:862, 2016:1307"
+flygplats,3,3,"2000:150, 2010:500, 2011:866"
+fordon,3,3,"1984:318, 2024:172, 2024:173"
+förfarandet för beskattade varor,3,3,"1994:1776, 2022:155, 2022:156"
+förnybara bränslen,3,3,"2010:598, 2025:1487, 2025:589"
+föroreningsskada,3,3,"1998:808, 2013:250, 2022:98"
+gaskonsument,3,3,"2023:116, 2023:512, 2026:1495"
+gasnätsföretag,3,3,"2023:116, 2023:512, 2026:1495"
+godkännandemyndighet,3,3,"1989:149, 1998:1709, 2011:318"
+klimatskärm,3,3,"2006:985, 2011:338, 2023:402"
+kreditinstitut,3,3,"2003:1223, 2007:528, 2010:751"
+kvalificerat innehav,3,3,"1992:1631, 2007:528, 2010:751"
+leasing,3,3,"2020:486, 2020:750, 2025:1574"
+läkemedel,3,3,"2002:160, 2009:1031, 2011:13"
+marknadskontrollmyndighet,3,3,"2014:1039, 2018:550, 2018:551"
+marknadsmissbruksförordningen,3,3,"1991:980, 2007:528, 2016:1307"
+medverkan,3,3,"2004:559, 2006:477, 2008:9"
+naturgas,3,3,"2005:403, 2013:252, 2018:471"
+produkter,3,3,"1992:18, 2008:486, 2021:600"
+punktskattedirektivet,3,3,"1994:1776, 2022:155, 2022:156"
+rapporteringspliktig jurisdiktion,3,3,"2022:1682, 2025:1378, 2026:300"
+region,3,3,"2008:344, 2008:347, 2013:407"
+skyddsgrundsförordningen,3,3,"2005:716, 2006:97, 2022:700"
+släppas för konsumtion,3,3,"1994:1776, 2022:155, 2022:156"
+student,3,3,"1993:100, 1993:1153, 2020:715"
+tillsynsförordningen,3,3,"2003:1223, 2007:528, 2010:751"
+tredjeland,3,3,"2006:1043, 2016:1067, 2018:696"
+uppgiftsincident,3,3,"1990:314, 2015:912, 2017:182"
+uppskovsförfarandet,3,3,"1994:1776, 2022:155, 2022:156"
+utrustning,3,3,"2001:1084, 2014:299, 2016:363"
+verksamhet eller åtgärd för förnybar energi,3,3,"2005:403, 2006:1043, 2026:399"
+väg,3,3,"2006:418, 2007:1157, 2025:753"
+värdepapperscentral,3,3,"1998:1479, 1999:1309, 2007:528"
+öppenvårdsapotek,3,3,"2009:367, 2009:730, 2016:526"
+östersjöområdet,3,3,"2002:569, 2011:1494, 2014:509"
+företag i intressegemenskap,2,5,"1999:1229, 2024:626"
+återkallelse,2,5,"1998:488, 2012:861"
+konventionsstat,2,3,"1994:1009, 2010:950"
+olycka,2,3,"1994:1009, 2000:271"
+transportör,2,3,"1994:1009, 2024:172"
+upphandlande enhet,2,3,"2016:1146, 2016:1147"
+akvaponi,2,2,"2022:1461, 2022:1826"
+ammunition,2,2,"1998:944, 2026:408"
+anmodad myndighet,2,2,"2011:1537, 2021:88"
+användare,2,2,"2010:1045, 2011:1244"
+avgiftssystem,2,2,"2014:52, 2024:172"
+avgörande,2,2,"1965:723, 1976:108"
+badvatten,2,2,"2004:660, 2008:218"
+batteri,2,2,"2008:834, 2020:614"
+bebyggelse,2,2,"2010:900, 2021:808"
+bekämpningsmedel,2,2,"1984:410, 1998:808"
+bensin,2,2,"2011:319, 2017:1201"
+berörda dotterföretag eller berörda filialer,2,2,"2006:477, 2008:9"
+beskattade varor,2,2,"2022:155, 2022:156"
+betydande filial,2,2,"2004:297, 2007:528"
+blandat finansiellt holdingföretag,2,2,"2004:297, 2007:528"
+blandat finansiellt moderholdingföretag inom ees,2,2,"2004:297, 2007:528"
+blandning,2,2,"1998:808, 2013:254"
+bostadslägenhet,2,2,"1991:614, 2002:93"
+bredbandsnät,2,2,"2016:534, 2022:1491"
+bränsle,2,2,"2013:252, 2018:471"
+byggnad,2,2,"2010:900, 2016:837"
+bästa tillgängliga teknik,2,2,"2013:250, 2020:614"
+börs,2,2,"1991:980, 2007:528"
+central motpart,2,2,"1999:1309, 2007:528"
+certifikat,2,2,"2007:528, 2010:900"
+chefsöverläkare,2,2,"1991:1128, 1991:1129"
+dieselbränsle,2,2,"2011:319, 2014:509"
+digital tjänst,2,2,"2008:486, 2022:260"
+digitalt innehåll,2,2,"2008:486, 2022:260"
+distansförsäljning,2,2,"2016:1067, 2018:696"
+distansundervisning,2,2,"2007:1470, 2010:800"
+dna-analys,2,2,"2018:1693, 2020:422"
+dna-profil,2,2,"2018:1693, 2020:422"
+driftskompatibilitet,2,2,"2008:486, 2022:260"
+drifttimmar,2,2,"2013:252, 2018:471"
+ees-stat,2,2,"2005:716, 2006:97"
+elanvändare,2,2,"2022:133, 2022:389"
+elavfall,2,2,"2020:614, 2022:1276"
+elpriskompensation,2,2,"2022:133, 2022:389"
+elutrustning,2,2,"2020:614, 2022:1276"
+en kvalifikation,2,2,"2015:545, 2020:268"
+ett växa-företag,2,2,"2021:423, 2025:1334"
+ett ärende som,2,2,"1992:1602, 2010:1011"
+eu eller eu-land,2,2,"2016:1067, 2018:696"
+fartyg,2,2,"1986:300, 2006:924"
+fartygsarbete,2,2,"1973:282, 1998:958"
+fastighetsägare,2,2,"1991:481, 2006:412"
+finansiellt instrument,2,2,"1998:1479, 2018:1625"
+fiskeredskap,2,2,"2020:614, 2021:1001"
+fjärrundervisning,2,2,"2007:1470, 2010:800"
+flyktingförklaring,2,2,"2005:716, 2022:700"
+fordonsgrupp,2,2,"1997:1137, 2024:173"
+forskning,2,2,"2003:460, 2022:900"
+forskningshuvudman,2,2,"2003:460, 2019:504"
+företaget,2,2,"2025:219, 2025:95"
+företagshälsovård,2,2,"2014:67, 2014:68"
+förnybara bränslen av icke-biologiskt ursprung,2,2,"2010:598, 2025:589"
+förordningen om återvändandegränsförfarande,2,2,"2005:716, 2006:97"
+förpackningsavfall,2,2,"2020:614, 2022:1274"
+försäkrad,2,2,"1995:239, 2005:104"
+geologisk lagring av koldioxid,2,2,"2014:21, 2024:626"
+glesbygd,2,2,"1979:230, 2022:1467"
+hemland,2,2,"2007:528, 2010:751"
+hovrätten,2,2,"1980:1030, 1996:381"
+hushåll,2,2,"2020:614, 2025:1574"
+hälso- och sjukvårdspersonal,2,2,"2010:659, 2022:1250"
+hälso- och sjukvårdsverksamhet,2,2,"2020:193, 2021:313"
+import,2,2,"2016:1067, 2018:696"
+importör,2,2,"2012:861, 2016:392"
+infrastrukturavgift,2,2,"2014:52, 2024:172"
+ingrepp i köldmediesystem,2,2,"2016:1128, 2016:1129"
+insiderinformation,2,2,"2016:1307, 2018:1625"
+järnvägsfordon,2,2,"2008:475, 2011:725"
+kapitalbas,2,2,"2007:528, 2010:751"
+kemiskt växtskyddsmedel,2,2,"2013:63, 2014:425"
+kollektivtrafik,2,2,"2016:836, 2026:1391"
+kommunal nämnd,2,2,"2011:13, 2014:425"
+kompatibilitet,2,2,"2008:486, 2022:260"
+konsumentelavfall,2,2,"2020:614, 2022:1276"
+konvertering,2,2,"2005:551, 2016:1128"
+kvicksilver,2,2,"1998:944, 2013:253"
+kväveoxider,2,2,"2010:477, 2013:253"
+köldmediesystem,2,2,"2016:1128, 2016:1129"
+köldmedium,2,2,"2016:1128, 2016:1129"
+markanvisning,2,2,"2010:900, 2014:899"
+medling,2,2,"2002:445, 2011:860"
+miljötillstånd,2,2,"2010:1341, 2025:27"
+märkning,2,2,"1975:49, 2001:1084"
+nordiska sökande,2,2,"2010:2039, 2014:854"
+normal torr gas,2,2,"2013:252, 2013:253"
+nyanländ,2,2,"2010:800, 2015:848"
+nybyggnad,2,2,"1983:147, 2010:900"
+nätföretag,2,2,"2022:133, 2022:389"
+nätinnehavare,2,2,"2016:534, 2017:1040"
+olja,2,2,"1975:1083, 1994:1009"
+omgivningsbuller,2,2,"2004:675, 2010:900"
+organisation,2,2,"1999:1177, 2013:852"
+organisationsbidrag,2,2,"2010:2008, 2021:12"
+pcb-produkt,2,2,"2007:19, 2020:614"
+permanent bosättning,2,2,"1998:488, 2007:1157"
+person,2,2,"2011:1537, 2012:843"
+personal,2,2,"2010:800, 2016:1128"
+rapporteringsperiod,2,2,"2022:70, 2024:173"
+regionalt självstyrelseorgan,2,2,"1996:1414, 1998:305"
+regionalt utvecklingsarbete,2,2,"2010:630, 2017:583"
+registreringsmyndigheten,2,2,"1995:1554, 1995:1633"
+restprodukt,2,2,"2010:598, 2013:253"
+rotation,2,2,"2021:996, 2022:1274"
+rörlighetsdirektivet,2,2,"2005:716, 2006:97"
+sambo,2,2,"1970:994, 1995:239"
+samla in avfall separat,2,2,"2020:614, 2021:1001"
+samverkande system,2,2,"1991:980, 1999:1309"
+schengenkonventionen,2,2,"2005:716, 2006:97"
+schengenvisering,2,2,"2005:716, 2006:97"
+sjöman,2,2,"1973:282, 1983:929"
+skolhuvudman,2,2,"2007:753, 2011:183"
+skor,2,2,"1995:669, 1995:670"
+skorsten,2,2,"2013:252, 2013:253"
+sluten vård,2,2,"2017:30, 2023:30"
+socialtjänst,2,2,"2015:155, 2023:490"
+spel,2,2,"2018:1138, 2022:1672"
+stadsgrönska,2,2,"2017:1337, 2020:1202"
+straffavgift,2,2,"2025:219, 2025:95"
+studerande,2,2,"2003:477, 2013:871"
+stödområde,2,2,"1994:1120, 1994:1121"
+svensk dramatik,2,2,"1998:1369, 2007:1435"
+särskilda dragningsrätter,2,2,"1937:73, 2006:924"
+taxiföretag,2,2,"2008:579, 2008:580"
+teknisk tjänst,2,2,"1998:1709, 2009:211"
+ten-t-vägnätet,2,2,"2010:1362, 2014:52"
+tillhandahållande på marknaden,2,2,"2012:861, 2016:392"
+tillståndshavare,2,2,"2006:647, 2009:367"
+tillverkning,2,2,"1992:860, 2026:408"
+tillämplig lag om årsredovisning,2,2,"2005:551, 2018:672"
+tungt fordon,2,2,"2024:172, 2024:173"
+typgodkännande,2,2,"1998:1709, 2011:318"
+undergrupp av fordon,2,2,"1997:1137, 2024:173"
+utbildning,2,2,"1995:137, 2010:800"
+utländskt kreditinstitut,2,2,"2007:528, 2010:751"
+utsläppande på marknaden,2,2,"2012:861, 2016:392"
+utsläppsfritt fordon,2,2,"2016:836, 2024:172"
+uttagspunkt,2,2,"1999:716, 2017:1040"
+utträdesavtalet mellan förenade kungariket och eu,2,2,"2005:716, 2006:97"
+vara med digitala delar,2,2,"2008:486, 2022:260"
+vattenområde,2,2,"1998:808, 2013:251"
+vattenskoter,2,2,"1993:1053, 2021:626"
+verksamhetsbidrag,2,2,"2010:2008, 2021:12"
+vägavsnitt,2,2,"2014:52, 2024:172"
+vägtrafikregistret,2,2,"2020:750, 2025:1574"
+värdepappersinstitut,2,2,"1998:1479, 2007:528"
+yrkesmässig aktivitet,2,2,"2016:1067, 2018:696"
+årsproduktion,2,2,"2021:1234, 2022:156"
+öppenhetsdirektivet,2,2,"1991:980, 2007:528"
+andel,1,2,1999:1229
+elev,1,2,2010:800
+en offentlig aktör,1,2,2023:704
+en svensk dom på frivårdspåföljd,1,2,2015:650
+en utländsk dom på frivårdspåföljd,1,2,2015:650
+ett bötesstraff,1,2,2009:1427
+ett kulturföremål,1,2,1988:950
+familjemedlem till ees-medborgare,1,2,2005:716
+förebyggande åtgärd,1,2,1994:1009
+helägt dotterföretag,1,2,1999:1229
+likvida tillgångar,1,2,1999:1229
+moderföretag,1,2,1999:1229
+motordrivna anordningar,1,2,2011:338
+sådan tandvård,1,2,1998:1338
+verkligt värde,1,2,1999:1229
+värdepappersbolag,1,2,2007:528
+ägare av fartyg,1,2,1994:1009
+ackrediterat certifieringsorgan,1,1,2016:1128
+ackrediterat laboratorium,1,1,2021:576
+administration,1,1,2006:24
+administratör,1,1,1999:1309
+affärsbeslut,1,1,2008:486
+agrobiomassa,1,1,2010:598
+aktierelaterat överlåtbart värdepapper,1,1,1991:980
+aktiv jordbrukare,1,1,2022:1826
+aktiveringstid,1,1,2025:835
+akvatisk miljö,1,1,2022:1461
+akvifer,1,1,2004:660
+algoritmisk handel,1,1,2007:528
+alkoholvara,1,1,2022:156
+alkolås,1,1,2020:486
+allmän plats,1,1,2010:900
+allmän platsmark,1,1,2006:412
+allmän samlingslokal,1,1,2016:1367
+allmän va-anläggning,1,1,2006:412
+allmänfarliga sjukdomar,1,1,1999:657
+allmänna begravningsplatser,1,1,1990:1144
+allmännyttigt kommunalt bostadsaktiebolag,1,1,2010:879
+allvarlig miljöskada,1,1,1998:808
+allvarlig olycka,1,1,2013:319
+allvarlig risk,1,1,1993:1322
+allvarliga brott,1,1,2022:613
+allvarligt försörjningsavbrott,1,1,2012:806
+alternativa drivmedel,1,1,2011:846
+alternativt bränsle,1,1,2011:319
+amatörradiotrafik,1,1,2016:392
+amerikansk person,1,1,2015:62
+andelstal,1,1,1999:716
+andra nikotinhaltiga produkter,1,1,2018:696
+anknutet företag,1,1,2004:297
+anknutet ombud,1,1,2007:528
+anknutna företag,1,1,2023:66
+anknytning till en sådan olycka som,1,1,2021:319
+anledning av skada som,1,1,1996:799
+anledning av tvist som,1,1,1970:995
+anläggande av farled,1,1,2009:47
+anläggningsavgift,1,1,2006:412
+anläggningseffekt,1,1,2018:471
+anläggningseffekten,1,1,2013:252
+anläggningshavare,1,1,2010:950
+anläggningsstat,1,1,2010:950
+anläggningstillgång,1,1,2018:1520
+anlöpshamn,1,1,2020:1180
+annan stat eller jurisdiktion,1,1,2015:911
+annat fiskvatten,1,1,2001:554
+anrikat uran,1,1,1984:14
+ansvarsöverföring,1,1,2014:21
+ansökande myndighet,1,1,2021:88
+antarktis,1,1,2006:924
+antarktisfördraget,1,1,2006:924
+antimon,1,1,2013:253
+användare av en flygplats,1,1,2000:150
+användning av lösningsmedel,1,1,2013:254
+användning av utrustning utomhus,1,1,2001:1084
+apparat,1,1,2016:363
+arbetsförmedling,1,1,1993:440
+arbetsinkomster,1,1,2021:930
+arbetsplatsförlagt lärande,1,1,2011:1108
+arbetsplenum,1,1,2014:801
+arbetstagarorganisation,1,1,1974:358
+arrangör,1,1,1991:591
+art- och habitatdirektivet,1,1,2010:1341
+artist,1,1,1991:591
+artistföretag,1,1,1991:591
+artistisk verksamhet,1,1,1991:591
+astm d86-metoden,1,1,2014:509
+att ett kulturföremål olagligt förts bort,1,1,1988:950
+att ett kulturföremål olagligt förts ut,1,1,1988:950
+audiovisuella medietjänster,1,1,2023:254
+auktioneringsförordningen,1,1,2016:1307
+auktorisationsmyndighet,1,1,1989:149
+auktoriserad adoptionssammanslutning,1,1,2008:1239
+auktoriserad bilskrotare,1,1,2023:132
+autentisering,1,1,2010:751
+autogiro,1,1,2010:751
+automatiserade fordon,1,1,2017:309
+automatiskt utbyte,1,1,2012:843
+avancerade systemlösningar,1,1,2016:448
+avfall och farligt avfall,1,1,2013:251
+avfall och kommunalt avfall,1,1,2013:253
+avfallsenergianläggning,1,1,2020:1180
+avfallsförbränning,1,1,2013:253
+avfallsförbränningsanläggning,1,1,2013:253
+avfallsförbränningsanläggning och samförbränningsanläggning,1,1,2013:251
+avfallsförebyggande åtgärder,1,1,2013:319
+avfallshanteringsplan,1,1,2013:319
+avfallsmagasin,1,1,2013:319
+avfallsupplag,1,1,2013:319
+avgift för externa kostnader,1,1,2024:172
+avgiftsbefrielse,1,1,1992:1036
+avhjälpande,1,1,1998:808
+avhjälpande åtgärd,1,1,2014:21
+avlastare,1,1,1994:1009
+avlopp,1,1,2006:412
+avloppsdirektivet,1,1,2010:1341
+avstämningsbolag,1,1,1998:1479
+avstämningsregister,1,1,1998:1479
+avsändare,1,1,1994:1009
+avtal om fjärrvärme,1,1,2008:263
+avtal om omvänd factoring,1,1,2022:70
+avtalad betalningstid,1,1,2022:70
+avvecklingsenhet,1,1,2015:1016
+badsäsong,1,1,2008:218
+badvattendirektivet,1,1,2010:1341
+badvattenprofil,1,1,2008:218
+ballong,1,1,2021:999
+ballong och producent av ballonger,1,1,2021:1002
+bank,1,1,2004:297
+bankaktiebolag,1,1,2004:297
+bankdag,1,1,2010:751
+banktjänster för konsumenter,1,1,2023:254
+barn och ungdomar,1,1,1999:1177
+barn till nyinvandrade,1,1,2019:558
+barn- och ungdomsorganisation,1,1,2011:65
+basmängd,1,1,2012:873
+basår,1,1,1998:52
+batteridirektivet,1,1,2008:834
+bearbetning,1,1,2013:319
+bebygga,1,1,2010:900
+befattning på fartyg,1,1,1973:282
+befattningshavare,1,1,2023:499
+befintlig anläggning,1,1,2020:1180
+befintligt konto,1,1,2015:911
+begravningsplatser,1,1,1990:1144
+begravningsverksamhet,1,1,1990:1144
+begärande myndighet,1,1,2012:843
+behandling av personuppgifter,1,1,2003:460
+behovsanställd,1,1,2010:110
+behörig svensk myndighet,1,1,2000:1219
+behörig tjänsteman,1,1,2012:843
+bekämpningssyfte,1,1,1998:808
+belastningsregister,1,1,1999:1134
+beläggning,1,1,2013:254
+belåningsgrad,1,1,2026:226
+beredskapslager,1,1,2012:806
+beredskapstjänst,1,1,2005:426
+berörd skogspotential,1,1,2022:795
+berörda dotterbolag eller berörda filialer,1,1,2004:559
+besiktningsorgan,1,1,2002:574
+besiktningstekniker,1,1,2002:574
+beskattat bränsle,1,1,1994:1776
+beskattningsår,1,1,1999:1229
+beslut om godkännande,1,1,2023:482
+beslutet inte åberopas vid besvär som,1,1,1979:369
+betalare,1,1,2010:751
+betalkonto,1,1,2010:751
+betalkontodirektivet,1,1,2010:751
+betalningsinitieringstjänst,1,1,2010:751
+betalningsinstitut,1,1,2010:751
+betalningsinstrument,1,1,2010:751
+betalningsmottagare,1,1,2010:751
+betalningsorder,1,1,2010:751
+betalningssystem,1,1,2010:751
+betalningstransaktion,1,1,2010:751
+betalningsåtaganden,1,1,1995:1571
+betaltjänstanvändare,1,1,2010:751
+betaltjänstdirektivet,1,1,2010:751
+betaltjänster,1,1,2010:751
+betaltjänstleverantör,1,1,2011:1244
+betaltjänstleverantörer,1,1,2010:751
+betydande risk,1,1,2014:21
+betydande störning,1,1,2014:21
+bevakningsföretag,1,1,1974:191
+bevakningsområde,1,1,2023:740
+bibliotek,1,1,1962:652
+bidrag,1,1,2010:2008
+bidragsberättigande avfall,1,1,2024:1316
+bilagorna till adr,1,1,2006:311
+bilhyra,1,1,2020:486
+bilskrotare,1,1,2007:186
+bilskrotningsverksamhet,1,1,2007:186
+biobränsle,1,1,2011:1480
+biobränsleanordning,1,1,2006:1587
+biobränslen,1,1,2010:598
+biocidprodukt,1,1,2013:63
+biologisk behandling,1,1,2022:1274
+biologisk biocidprodukt,1,1,2013:63
+biologiskt växtskyddsmedel,1,1,2013:63
+bioteknisk organism,1,1,1998:808
+blivande adoptivförälder,1,1,2010:110
+blocktid,1,1,2005:426
+bly,1,1,2013:253
+blyhagel,1,1,1998:944
+bokföringspost,1,1,2018:597
+bosatt i landet,1,1,2010:800
+bosatt utomlands,1,1,1991:591
+bostadsfastighet,1,1,2003:1223
+bostadskredit,1,1,2026:226
+bostadsrum,1,1,2015:216
+branschorganisation,1,1,2017:623
+bredbandsutbyggare,1,1,2016:534
+brev,1,1,2010:1045
+brittisk medborgare,1,1,2019:111
+bromförening,1,1,2016:1067
+brottsbekämpande myndigheter,1,1,2025:170
+brottsbekämpande verksamhet,1,1,2025:170
+brukningsavgift,1,1,2006:412
+bränsleprodukter,1,1,2020:1173
+bränslesäljare,1,1,2005:1248
+bränsleved,1,1,2005:1137
+bränsleverksamhet,1,1,2020:1173
+bud,1,1,2024:626
+budgivare,1,1,1991:980
+buller från flygplatser,1,1,2015:216
+bullerdirektivet,1,1,2001:1084
+bunkerleverantör,1,1,2014:509
+bunkerolja,1,1,1994:1009
+bunkeroljeskada,1,1,1994:1009
+buss i klass i,1,1,2015:517
+buss i klass ii,1,1,2016:836
+buss i klass iii,1,1,2016:836
+byggarbetsplats,1,1,2011:1244
+byggbedömare,1,1,2010:900
+byggemenskap,1,1,2019:676
+byggherre,1,1,2010:900
+byggnadshöjd,1,1,2011:338
+byggnadsmaterial,1,1,2018:506
+byggnadsnämnden,1,1,2010:900
+byggnadsverk,1,1,2010:900
+byggprodukt,1,1,2010:900
+byggverksamhet,1,1,2011:1244
+byte av finansiellt instrument,1,1,2007:528
+bytestransaktion,1,1,2015:911
+bärkasse,1,1,2021:996
+börshandlad fond,1,1,2007:528
+cen-standard,1,1,2013:252
+central rättning,1,1,2017:1106
+centralbanks digitala valuta,1,1,2015:911
+centralt kontaktkontor,1,1,2012:843
+certifieringsorgan eller kontrollorgan,1,1,2010:900
+cesium-137,1,1,2021:576
+cfc,1,1,2016:1129
+clearingbolag,1,1,1999:1309
+corsia-flygningar,1,1,2020:1180
+corsia-förteckningen,1,1,2020:1180
+corsia-period,1,1,2020:1180
+dagersättning,1,1,1982:366
+dagligvaror,1,1,2024:1243
+damm,1,1,1998:808
+dammhaveri,1,1,1998:808
+datacenter,1,1,2025:570
+dba,1,1,2015:216
+dca-intyg,1,1,2024:609
+debitera,1,1,2010:751
+dekontaminering,1,1,2007:19
+delavrinningsområde,1,1,2004:660
+delning,1,1,2008:9
+deltagande bolag,1,1,2004:559
+deltagande företag,1,1,2008:9
+deltagande juridisk person,1,1,2006:477
+den andra referensperioden,1,1,2011:846
+den första referensperioden,1,1,2011:846
+den kommunala nämnden,1,1,1998:899
+den offentliga förvaltningen,1,1,2018:1486
+den som har ställt säkerhet,1,1,2010:950
+deponiavfall,1,1,2020:614
+depåbevis,1,1,2007:528
+derivatavtal,1,1,2003:1223
+det digitala kulturarvsprojektet,1,1,2002:287
+det gemensamma protokollet,1,1,2010:950
+det personliga bagaget,1,1,1994:1551
+detaljhandel,1,1,2009:730
+detaljhandelspris,1,1,2022:155
+diesel,1,1,2017:1201
+dieselbrännolja,1,1,2018:471
+dieselolja,1,1,2006:227
+diffusa utsläpp,1,1,2013:254
+digital post,1,1,2023:704
+direkt elektroniskt tillträde,1,1,2007:528
+direkt miljöpåverkan,1,1,2009:907
+direktivet om handel med utsläppsrätter,1,1,2023:200
+direktivet om marknader för finansiella instrument,1,1,2007:528
+direktivet om prioriterade ämnen,1,1,2010:1341
+dispositionsrätt,1,1,2023:692
+distansavtal,1,1,2011:1244
+distribution,1,1,2005:403
+distributionsföretag,1,1,2023:740
+djurenhet,1,1,1998:915
+djurens hälso- och sjukvård,1,1,2009:302
+djurhälsopersonal,1,1,2009:302
+djurskyddskontrollregister,1,1,2009:620
+djurskyddstillstånd,1,1,2025:27
+doktorand,1,1,1993:1153
+domstol eller domstolsinstans,1,1,2015:729
+domän,1,1,2006:24
+domänadministratör,1,1,2006:24
+domännamn,1,1,2006:24
+domännamnssystemet,1,1,2006:24
+dosgräns,1,1,2018:506
+dosrestriktion,1,1,2018:506
+dotterbolag,1,1,2004:559
+dricksvattendirektivet,1,1,2023:200
+driftsäkerhet,1,1,2023:30
+drivmedel,1,1,2011:319
+drivmedelsleverantör,1,1,2011:319
+dryckesbehållare,1,1,2021:996
+dyrkverktyg,1,1,1979:357
+däck,1,1,2023:133
+e-handelstjänst,1,1,2010:1770
+e-vätskor,1,1,2018:696
+eecs-ursprungsgaranti,1,1,2025:1258
+ees-flygningar,1,1,2020:1180
+ees-institut,1,1,2007:528
+ees-medborgare och familjemedlem till ees-medborgare,1,1,2022:700
+ees-stater staterna i europeiska unionen samt,1,1,2007:1157
+effektiv dos,1,1,2018:396
+egendom som,1,1,1974:1066
+egenhantering,1,1,2000:150
+egenvård,1,1,2022:1250
+ekonomibyggnad,1,1,2010:900
+ekonomisk händelse,1,1,2018:597
+ekonomiskt underlag,1,1,1996:1619
+ekvivalent dos,1,1,2018:396
+ekvivalent ljudnivå,1,1,2015:216
+el från högeffektiv kraftvärme,1,1,2025:1258
+elanvändning,1,1,2023:66
+elbil,1,1,2025:1574
+elbuss,1,1,2016:836
+eldningsolja,1,1,1975:1083
+eldriven cykel,1,1,2017:1317
+eldriven utombordsmotor,1,1,2017:1317
+elektrisk anläggning,1,1,2016:732
+elektrisk och elektronisk utrustning,1,1,2012:861
+elektrisk utrustning,1,1,2016:732
+elektromagnetisk störning,1,1,2016:363
+elektronisk anslagstavla,1,1,1998:112
+elektronisk identifiering,1,1,2023:704
+elektronisk kommunikationstjänst,1,1,2010:751
+elektronisk post,1,1,2008:486
+elektroniska fakturor,1,1,2018:1277
+elektroniskt dokument,1,1,2001:1113
+elektroniskt format,1,1,2007:528
+elektroniskt kommunikationsnät,1,1,2010:751
+elhybridbuss,1,1,2006:227
+elinstallationsarbete,1,1,2016:732
+elinstallationsföretag,1,1,2016:732
+elinstallatör,1,1,2016:732
+elslutkund,1,1,2023:233
+elväg,1,1,2017:218
+emissionsbevis,1,1,2005:551
+emissionsprogram,1,1,1991:980
+emittentinstitut,1,1,2003:1223
+en arresteringsorder,1,1,2003:1156
+en donation,1,1,1998:140
+en felaktig utbetalning,1,1,2023:455
+en försöksverksamhet med oberoende barnombud,1,1,2025:119
+en kombinerad transport,1,1,1998:786
+en kommunal koncern,1,1,2018:597
+en kvinnoorganisation,1,1,2010:473
+en medlemsinsats,1,1,2018:672
+en minoritetsorganisation,1,1,2005:765
+en organisation av riksintresse,1,1,2005:765
+en persons hemkommun,1,1,2010:800
+en riksorganisation,1,1,2005:765
+en samisk organisation,1,1,2024:147
+en svensk dom på frihetsberövande påföljd,1,1,2015:96
+en sökande av internationellt skydd,1,1,2026:999
+en utländsk dom på frihetsberövande påföljd,1,1,2015:96
+en utlänning med avlägsnandebeslut,1,1,2026:999
+en utlänning med tillfälligt skydd,1,1,2026:999
+en utlänning med uppehållstillstånd,1,1,2026:999
+energi från fossila energikällor,1,1,2025:1258
+energi från förnybara energikällor,1,1,2025:1258
+energianläggning,1,1,2013:253
+energieffektivitet,1,1,2014:266
+energieffektivitetsdirektivet,1,1,2025:1258
+energieffektivt fönster,1,1,2006:1587
+energikartläggning,1,1,2014:266
+energiledningssystem,1,1,2014:266
+energiprestanda,1,1,2006:985
+energiutvinning,1,1,2022:1274
+engångsmatlåda,1,1,2021:996
+engångsmugg,1,1,2021:996
+engångsprodukt,1,1,2021:996
+enhet,1,1,2015:911
+enhetsaggregat,1,1,2016:1129
+enkel förläggning för vissa utlänningar,1,1,2022:298
+ensamrätt,1,1,2016:1147
+ensamstående kvinna,1,1,2006:351
+enskild anläggning,1,1,2006:412
+enskild väg,1,1,2025:753
+enskilda begravningsplatser,1,1,1990:1144
+entreprenad,1,1,2010:800
+erkänd branschorganisation,1,1,2022:1461
+erkänd organisation,1,1,2003:364
+erkänd producentorganisation,1,1,2022:1461
+erkänt klassificeringssällskap,1,1,2003:364
+eskort,1,1,2004:1167
+etablering,1,1,2009:1079
+etableringsmedlemsstat,1,1,2009:1079
+etappvist typgodkännande,1,1,2011:318
+etias-förordningen,1,1,2005:716
+ett auktorisationssystem,1,1,2023:704
+ett delgivningsföretag,1,1,2010:1933
+ett ensamkommande barn,1,1,2026:999
+ett internationellt hot mot människors hälsa,1,1,2006:1570
+ett kvalificerat innehav,1,1,1995:1000
+ett museum,1,1,2017:563
+ett riksintresse,1,1,2011:1062
+ett svenskt beslut om förverkande,1,1,2011:423
+ett svenskt beslut om övervakningsåtgärder,1,1,2015:485
+ett svårt rörelsehinder,1,1,2010:800
+ett utländskt beslut om förverkande,1,1,2011:423
+ett utländskt beslut om övervakningsåtgärder,1,1,2015:485
+ett vårdår,1,1,2010:110
+ett års tillväxt,1,1,2005:1137
+eu-förordningarna,1,1,2011:318
+eu-förordningen om f-gaser,1,1,2016:1128
+eu-försäkran,1,1,2001:1084
+eu-stat,1,1,2005:716
+eu-stöd,1,1,2025:1267
+eu-återbetalningsdirektivet,1,1,2023:200
+europabolag,1,1,2004:559
+europakooperativ,1,1,2006:477
+eurovinjettdirektivet,1,1,1997:1137
+evenemang,1,1,2021:816
+exploateringsavtal,1,1,2010:900
+extern bedömning,1,1,2017:1106
+extraordinär händelse,1,1,2006:544
+f-gas,1,1,2016:1128
+f-verksamhet,1,1,2000:271
+faktisk betalningstid,1,1,2022:70
+familjehemsförälder,1,1,2010:110
+familjemedlem,1,1,2019:111
+farlig kemisk produkt,1,1,2013:319
+farliga ämnen,1,1,2023:132
+farliga ämnen och blandningar,1,1,2022:1276
+farligt gods,1,1,2006:263
+fasadändring,1,1,2010:900
+fast driftställe,1,1,2023:875
+fast installation,1,1,2016:363
+fastighetsförvaltning,1,1,1993:527
+fastighetsinnehavare,1,1,1998:814
+fastighetsnära insamling,1,1,2020:614
+fastighetsägande företag,1,1,2022:98
+fastprisavtal,1,1,2023:233
+fbn,1,1,2015:216
+felaktiga utbetalningar,1,1,2021:663
+fiatvaluta,1,1,2015:911
+film,1,1,2016:989
+filter,1,1,2021:998
+fimpar,1,1,2021:998
+finansiell analys,1,1,2022:613
+finansiell information,1,1,2022:613
+finansiella derivatinstrument,1,1,2007:528
+finansiellt holdingföretag,1,1,2007:528
+finansiellt institut,1,1,2007:528
+finansiellt moderholdingföretag inom ees,1,1,2007:528
+finansiering av terrorism,1,1,2017:630
+finansieringsbelopp,1,1,2006:647
+finansunderrättelseenhet,1,1,2022:613
+fingeravtryck,1,1,2018:1693
+fiskefartyg,1,1,2022:1461
+fiskvatten,1,1,2001:554
+fjärravläsa,1,1,2023:242
+fjärrkyleföretag,1,1,2022:332
+fjärrkylekund,1,1,2022:332
+fjärrkyleverksamhet,1,1,2022:332
+fjärrvärmeföretag,1,1,2008:263
+fjärrvärmekund,1,1,2008:263
+fjärrvärmeverksamhet,1,1,2008:263
+flerbränsleanläggning,1,1,2013:252
+flexibelt omslag,1,1,2022:1274
+flexibelt system,1,1,1998:1709
+flygarbetstidsdirektivet,1,1,2005:426
+flygpersonal inom civilflyget,1,1,2005:426
+flygplatsansvarig,1,1,2025:747
+flygplatsanvändare,1,1,2011:866
+flygplatsavgift,1,1,2011:866
+flygplatsens ledningsenhet,1,1,2011:866
+flygplatsnät,1,1,2011:866
+flygplatssystem,1,1,2000:150
+flygverksamhet,1,1,2020:1173
+flytande biobränsle,1,1,2018:471
+fondaktie,1,1,2005:551
+fondaktierätt,1,1,2005:551
+fondaktierättsbevis,1,1,2005:551
+fordonsgaslastbil,1,1,2020:750
+fordonslackyta,1,1,2013:254
+fordonsserviceverksamhet,1,1,2011:1244
+fordonstyp,1,1,2009:211
+fordonsår,1,1,1997:1137
+forskningsperson,1,1,2003:460
+forskningsråd,1,1,2012:520
+fosforförening,1,1,2016:1067
+fosterdiagnostik,1,1,2006:351
+framställning i film,1,1,2010:1882
+franchiseavtal,1,1,2006:484
+frifältsvärde,1,1,2015:216
+frigörande av koldioxid från en bränsleverksamhet,1,1,2020:1173
+friköp av kronotorp,1,1,1980:565
+friluftsliv,1,1,2010:2008
+friluftsorganisation,1,1,2010:2008
+fristående fritidshem,1,1,2010:800
+fristående förskola,1,1,2010:800
+fristående skola,1,1,2010:800
+frivillig,1,1,1994:523
+frivillig försvarsverksamhet,1,1,1994:524
+frivillig gruppersonförsäkring,1,1,2005:104
+frivillig gruppskadeförsäkring,1,1,2005:104
+frivillig veteransoldats- och anhörigorganisation,1,1,2013:880
+frivilligt system,1,1,2025:588
+frysning,1,1,2023:677
+frysningsbeslut,1,1,2005:500
+fullgöra informationsansvar,1,1,2010:1770
+fullmäktige,1,1,1988:97
+funktionell tillgång till internet att,1,1,2018:20
+funktionshindersorganisation,1,1,2000:7
+funktionskontrollant,1,1,2010:900
+fusion,1,1,2008:9
+fyndighet,1,1,2013:319
+fysioterapi,1,1,1993:1652
+fysisk infrastruktur,1,1,2016:534
+fängelse,1,1,2026:786
+färdskrivare,1,1,2026:1274
+fågeldirektivet,1,1,2010:1341
+förare,1,1,2008:475
+förare som är egenföretagare,1,1,2005:395
+förarkort,1,1,2026:1274
+förbindelsepunkt,1,1,2006:412
+förbrukning,1,1,2013:251
+förbrukningsprofil,1,1,1999:716
+förbränning,1,1,2020:1180
+förbättrad energieffektivitet,1,1,2014:266
+förebyggande åtgärder,1,1,2022:1395
+förenade kungarikets utträde ur eu,1,1,2019:111
+föreningen,1,1,2002:93
+förenta staternas karibiska havsområde,1,1,2014:509
+föreskrivna krav,1,1,2016:392
+företag av mindre storlek,1,1,1999:1229
+företag med begränsat börsvärde,1,1,1991:980
+företag som är verksamma i sverige,1,1,2022:70
+företagsförsäkring,1,1,2005:104
+företagsgrupp,1,1,2011:427
+företagshemlighet,1,1,2018:558
+företrädare,1,1,1998:293
+förfoga över mark,1,1,2022:1826
+förföljande tjänstemän,1,1,2000:1219
+förgasningsanläggning,1,1,2005:403
+förmåner,1,1,2010:110
+förmånstagare,1,1,2005:104
+förnybar energi,1,1,2026:399
+förnybart drivmedel,1,1,2005:1248
+förordningen om administrativt samarbete,1,1,2023:328
+förordningen om tullbefrielse,1,1,2023:200
+förordningen om värdepapperscentraler,1,1,1998:1479
+förpackning,1,1,2020:614
+förrättning,1,1,1995:1459
+församling,1,1,1990:1144
+förskoleenhet,1,1,2010:800
+förskott med återbetalningsskyldighet,1,1,2012:872
+försäkringen,1,1,2021:1070
+försäkringsavtal,1,1,2015:911
+försäkringsavtal med kontantvärde,1,1,2015:911
+försäkringsföretag,1,1,1995:1560
+försäkringsgivaren,1,1,2021:1070
+försäkringsinrättning,1,1,1967:667
+försäkringssammanslutning,1,1,1998:293
+försäkringstagare,1,1,2005:104
+försöksverksamhet,1,1,2017:309
+förtroendevalda,1,1,2017:725
+förvaltare av hamn,1,1,2022:1461
+gammal skog,1,1,1998:904
+garanterad ljudeffektnivå,1,1,2001:1084
+garanti,1,1,2011:211
+garantigäldenär,1,1,2011:211
+garantimyndigheten,1,1,1995:1571
+garantitagare,1,1,2011:211
+gasmarknadsdirektivet,1,1,2006:1043
+gemensamt styrt företag,1,1,1995:1554
+gemenskapsföretag,1,1,2011:427
+generalagent,1,1,1998:293
+genetisk fosterdiagnostik,1,1,2006:351
+genetisk information,1,1,2006:351
+genetisk undersökning,1,1,2006:351
+genetiskt modifierad mikroorganism,1,1,2000:271
+genomförandeförordningen,1,1,2023:200
+genomförandetiden,1,1,2010:900
+genterapi,1,1,2006:351
+geologisk formation,1,1,2014:21
+geotermisk energi,1,1,2025:1258
+god marknadsföringssed,1,1,2008:486
+godkännande för f-skatt,1,1,2000:980
+godstransporter,1,1,2007:1157
+godtagen marknadspraxis,1,1,2016:1307
+godtagna flygbränslen,1,1,2020:1180
+gottgörelse,1,1,2018:672
+granskningsärende,1,1,2020:878
+gravanordningar,1,1,1990:1144
+gravrätt,1,1,1990:1144
+gravsättning,1,1,1990:1144
+grundkostnad,1,1,2006:647
+grundläggande betaltjänster,1,1,2014:139
+grundläggande kommersiell service,1,1,2024:1243
+grupp,1,1,2010:751
+gruppavtal,1,1,2005:104
+gruppersonförsäkring,1,1,2005:104
+gruppledare,1,1,2014:801
+gruppskadeförsäkring,1,1,2005:104
+grupptalan,1,1,2002:599
+gränsnära områden,1,1,2023:474
+gränspunkt,1,1,1999:716
+gränssnitt,1,1,2013:315
+gränsvärde,1,1,2001:554
+gränsöverskridande delning,1,1,2008:9
+gränsöverskridande driftskompatibel trafik,1,1,2008:475
+gränsöverskridande fråga,1,1,2011:427
+gränsöverskridande fusion,1,1,2008:9
+gränsöverskridande grupptalan,1,1,2023:730
+gränsöverskridande ombildning,1,1,2008:9
+gränsöverskridande projekt,1,1,2023:482
+gränsöverskridande verksamhet,1,1,1998:293
+göta älvdalen,1,1,2018:213
+hamn respektive flygplats,1,1,2006:1570
+handel för egen räkning,1,1,2007:528
+handel på värdepappersmarknaden,1,1,2016:1307
+handeldvapen,1,1,1992:1303
+handelsfartyg,1,1,1983:929
+handelsplats,1,1,2007:528
+handelsplattform,1,1,2007:528
+handhållen motor,1,1,1998:1709
+handläggande myndighet,1,1,2022:1826
+handresgods,1,1,1994:1009
+handräckning,1,1,1990:314
+hantering,1,1,1998:808
+havskonventionerna,1,1,2010:1341
+havsmiljödirektivet,1,1,2010:1341
+havsområde,1,1,2010:1341
+hbfc,1,1,2016:1129
+hcfc,1,1,2016:1129
+helägt utländskt dotterföretag,1,1,1999:1229
+hemförsäljningsavtal,1,1,2011:1244
+hemlig rumsavlyssning,1,1,2007:978
+hemmahörande i utlandet,1,1,1991:591
+herrelös strålkälla,1,1,2018:506
+historiskt konsumentelavfall,1,1,2022:1276
+hjälpmotor,1,1,1998:1709
+holdingföretag med blandad verksamhet,1,1,2007:528
+homogent material,1,1,2016:1067
+hotell- eller pensionatsrörelse,1,1,2024:1082
+huvudbeståndsdelar,1,1,1995:670
+huvudsakligen kommersiell koncern,1,1,2007:528
+huvudslutsatser,1,1,2013:250
+huvudverksamhet,1,1,2013:250
+hydraulisk enhet,1,1,2014:21
+hälso- och sjukvårdsåtgärd,1,1,2022:1250
+händelse inom luftfart,1,1,2010:500
+hästdjur,1,1,2007:629
+hästtävling,1,1,2007:629
+högkoncentrerade e-vätskor,1,1,2018:696
+högspänning,1,1,2017:1040
+högvärdekonto,1,1,2015:911
+höjd beredskap och totalförsvar,1,1,2022:524
+ibruktagande,1,1,2016:392
+icao-ti,1,1,2006:311
+icke täckta fasta kostnader,1,1,2021:198
+icke-farligt avfall,1,1,2020:614
+icke-förorenad jord,1,1,2013:319
+icke-joniserande strålning,1,1,2018:396
+icke-koldioxideffekter,1,1,2020:1173
+identifieringstjänst,1,1,2015:911
+idrottens antidopningsarbete,1,1,2022:926
+idrottslig verksamhet,1,1,1991:591
+idrottsman,1,1,1991:591
+idrottsverksamhet,1,1,1999:1177
+idéburen organisation,1,1,2022:900
+imdg-koden,1,1,2006:311
+in- och utreseförordningen,1,1,2005:716
+indirekt miljöpåverkan,1,1,2009:907
+industrianläggning,1,1,2013:253
+industriell verksamhet,1,1,2004:675
+industriutsläppsverksamhet,1,1,2013:250
+inert avfall,1,1,2013:251
+inert utvinningsavfall,1,1,2013:319
+informationshanteringstjänst,1,1,2010:1767
+infrastrukturförvaltare,1,1,2011:725
+införsel,1,1,1998:808
+inhemsk grupptalan,1,1,2023:730
+inhemsk konsumtion,1,1,2012:806
+initial projektkostnad,1,1,2019:676
+inkomst av tjänst,1,1,2000:980
+inkomstrelaterad sjukersättning och aktivitetsersättning,1,1,2010:110
+inlösen av transaktionsbelopp,1,1,2010:751
+inmatningspunkt,1,1,1999:716
+innehavare av en svensk anläggning,1,1,2010:950
+innehavare av en utländsk anläggning,1,1,2010:950
+innesluten process,1,1,2013:254
+inre fart,1,1,1973:282
+inre och yttre gräns,1,1,2006:97
+inre vattenväg,1,1,2011:1533
+inresa,1,1,2005:716
+insamlingssystem,1,1,2008:834
+insatser av regional art,1,1,1991:931
+institut,1,1,1995:1571
+insättare,1,1,1995:1571
+insättning,1,1,1995:1571
+insättningsgarantidirektivet,1,1,1995:1571
+intelligenta transportsystem,1,1,2013:315
+intermediär,1,1,1998:1479
+internationell bunkring,1,1,2012:873
+internationell oberoende granskning,1,1,2014:1434
+internationell skola,1,1,2010:800
+internationella organ,1,1,1976:661
+internationella sanktioner,1,1,2025:327
+internationella vägtransporter,1,1,2012:210
+interoperabilitetskrav för datadelning,1,1,2026:1379
+intjänandetid,1,1,1999:1229
+intäktsram,1,1,2005:403
+inventarier,1,1,1999:1229
+investering,1,1,2005:746
+investeringsbidrag,1,1,2016:1367
+investeringslån,1,1,2005:746
+investeringsrådgivning,1,1,2007:528
+investeringstjänster och investeringsverksamheter,1,1,2007:528
+ipcc,1,1,2014:1434
+isklassfartyg,1,1,2020:1180
+iso-standard,1,1,2013:252
+iso-verkningsgrad,1,1,2013:252
+its-tillämpning,1,1,2025:1017
+its-tjänst,1,1,2025:1017
+jaktstigsskytte,1,1,1998:944
+joniserande strålning,1,1,2018:396
+jordbruksskifte,1,1,2022:1826
+juridiskt eller ekonomiskt biträde,1,1,1985:354
+jämförpris,1,1,2004:347
+järnväg,1,1,1995:1649
+järnvägsföretag,1,1,2011:725
+järnvägsinfrastruktur,1,1,2011:725
+kabel,1,1,2012:861
+kadmium,1,1,2013:253
+kammarrätten,1,1,1996:382
+kapacitetsleverantör,1,1,2025:835
+kapitaltäckningsdirektivet,1,1,2007:528
+karens,1,1,2018:676
+kassaregister,1,1,2011:1244
+katastroftillstånd,1,1,2017:30
+kemisk biocidprodukt,1,1,2013:63
+kemisk produkt,1,1,1998:808
+kemiskt växtskyddsmedel med begränsad risk,1,1,2013:63
+klampning,1,1,2024:1089
+klimatanpassning,1,1,2018:1428
+klimatkonventionen,1,1,2014:1434
+klimatrapportering,1,1,2014:1434
+klinisk läkemedelsprövning,1,1,2018:1091
+klorförening,1,1,2016:1067
+klusterammunition,1,1,2012:179
+kn-nr,1,1,2017:1201
+koldioxid med biogent ursprung,1,1,2024:626
+koldioxidekvivalent,1,1,2017:1201
+koldioxidplym,1,1,2014:21
+koldioxidström,1,1,2014:21
+koldioxidutsläpp,1,1,2024:173
+koldioxidutsläppsklass,1,1,1997:1137
+kollektivt obeståndsförfarande,1,1,1999:1309
+kommersiella lager,1,1,2012:806
+kommissionsbeslutet,1,1,2010:1341
+kommun,1,1,1998:808
+kommunal internationell skola,1,1,2015:801
+kommunala bostadsföretag,1,1,2018:111
+kommunalt avfall och farligt avfall,1,1,2020:1180
+kommunalt koncernföretag,1,1,2018:597
+komplementbostadshus,1,1,2010:900
+komplementbyggnad,1,1,2010:900
+kompletteringsbelopp,1,1,2006:647
+koncernåterhämtningsplan,1,1,2007:528
+konfessionell inriktning,1,1,2010:800
+konfessionella inslag,1,1,2010:800
+konkurrensutsatt anbudsförfarande,1,1,2015:517
+konsumentelutrustning,1,1,2022:1276
+konsumentförsäkring,1,1,2005:104
+kontaktorgan,1,1,2012:843
+kontinentalsockelns naturtillgångar,1,1,1966:314
+kontobaserad betalning,1,1,2010:751
+kontoförande institut,1,1,1998:1479
+kontoföring av finansiella instrument,1,1,1998:1479
+kontoförvaltande betaltjänstleverantör,1,1,2010:751
+kontoinformationstjänst,1,1,2010:751
+kontrollansvarig,1,1,2010:900
+kontrollerande företag,1,1,2011:427
+kontrollerat företag,1,1,2011:427
+kontrollerbara sjöminor,1,1,2023:623
+konventionen,1,1,1994:1009
+konventionsfart,1,1,1994:1009
+konverteringssats,1,1,2011:318
+konvertibel,1,1,2005:551
+kooperativ hyresgäst,1,1,2002:93
+kooperativ hyresrätt,1,1,2002:93
+kooperativt utvecklingscentrum,1,1,2001:1194
+koppar,1,1,2013:253
+kosmetiskt solarium,1,1,2018:396
+kostnad för trafikrelaterade koldioxidutsläpp,1,1,2024:172
+kostnad för trafikrelaterade luftföroreningar,1,1,2024:172
+kostnad för trafikrelaterat buller,1,1,2024:172
+kostnadseffektiv,1,1,2014:347
+kreditderivat,1,1,2011:211
+kreditera,1,1,2010:751
+kreditgaranti,1,1,2011:211
+kreditgivare,1,1,2026:226
+kreditinstitut och värdepappersbolag,1,1,1995:1600
+kreditupplysning,1,1,1973:1173
+kremering,1,1,1990:1144
+krigsförhållanden,1,1,1999:890
+krigsskada,1,1,1999:889
+krishanteringsdirektivet,1,1,2007:528
+krishanteringsförordningen,1,1,2006:97
+krom,1,1,2013:253
+kropps- och skönhetsvårdsverksamhet,1,1,2011:1244
+kryptotillgång,1,1,2015:911
+kryssningsfartyg,1,1,2020:1180
+kränkande behandling,1,1,2010:800
+kulturtidskrift,1,1,2010:1058
+kulturverksamhet,1,1,2007:1436
+kungliga nationalstadsparken,1,1,2009:55
+kustvatten,1,1,2010:1341
+kvalificerad andel,1,1,1999:1229
+kvalificerade investerare,1,1,1991:980
+kvalificerade skulder,1,1,2015:1016
+kvalitetssäkrande partner,1,1,2022:1461
+kvartersmark,1,1,2010:900
+kvinnoorganisation,1,1,2023:168
+kylgenerator,1,1,2006:985
+kyltorn,1,1,1998:899
+känslig betalningsuppgift,1,1,2010:751
+känsliga personuppgifter,1,1,2018:218
+kärnavfall,1,1,2010:950
+kärnavfallsavgift,1,1,2006:647
+kärnavfallsfonden,1,1,2006:647
+kärnkraftsreaktor i avgiftsklass 1,1,1,2008:463
+kärnkraftsreaktor i avgiftsklass 2,1,1,2008:463
+kärnkraftsreaktor i avgiftsklass 3,1,1,2008:463
+kärnkraftsreaktor i avgiftsklass 4,1,1,2008:463
+kärnreaktor,1,1,2010:950
+kärnteknisk anläggning,1,1,2010:950
+kärnteknisk anläggning kategori 1,1,1,2008:463
+kärnteknisk anläggning kategori 2,1,1,2008:463
+kärnteknisk anläggning kategori 3,1,1,2008:463
+kärnteknisk anläggning kategori 4,1,1,2008:463
+kärnämne,1,1,2010:950
+l-verksamhet,1,1,2000:271
+lack,1,1,2013:254
+laddhybrid,1,1,2025:1574
+laddningspunkt för ac-laddning,1,1,2015:517
+laddningspunkt för dc-laddning,1,1,2015:517
+lagligen bosatt inom ees,1,1,2010:751
+lagringsanläggning,1,1,2005:403
+lagringsbränslen,1,1,2012:806
+lagringskomplex,1,1,2014:21
+lagringsplats,1,1,2014:21
+lagringsår,1,1,2012:806
+lakvatten,1,1,2013:319
+lantbruksegendom,1,1,1979:230
+laponiatjuottjudus,1,1,2011:840
+laxfiskvatten,1,1,2001:554
+leasegivare,1,1,2020:750
+leasetagare,1,1,2020:750
+ledig dag,1,1,2005:426
+ledningsenhet,1,1,2000:150
+leverantör,1,1,1995:670
+leverantör av datarapporteringstjänster,1,1,2007:528
+leverantör av marktjänster,1,1,2000:150
+licens,1,1,2016:526
+likställt avvecklingssystem,1,1,1999:1309
+likvid marknad,1,1,2007:528
+likviditetstäckningsförordningen,1,1,2003:1223
+lim,1,1,2013:254
+litet och icke-sammanlänkat värdepappersbolag,1,1,2007:528
+litteratur,1,1,2010:1058
+livränteavtal,1,1,2015:911
+livsmedels- eller fodergrödor,1,1,2010:598
+livsmedels- och tobaksgrossistverksamhet,1,1,2011:1244
+livsmedelsavfall,1,1,2020:614
+ljudeffektnivå lwa,1,1,2001:1084
+lokalarea,1,1,2023:903
+lokalförsörjning,1,1,1993:528
+lokalt partnerskap,1,1,2008:348
+lokalt utvecklingsavtal,1,1,2008:348
+lokalutrymme,1,1,2023:903
+lokomotiv,1,1,1998:1709
+lovskola,1,1,2010:800
+luftfartyg,1,1,1955:229
+luftkonditioneringssystem,1,1,2006:985
+luftkonditioneringsutrustning i fordon,1,1,2016:1128
+luftkvalitetsdirektivet,1,1,2010:477
+läkarintyg för sjöfolk,1,1,1979:38
+länsstyrelsen,1,1,1919:426
+lärar- och förskollärarutbildning,1,1,2015:566
+lärcentrum,1,1,2017:1303
+lärobok,1,1,2010:800
+läromedel,1,1,2010:800
+lärverktyg,1,1,2010:800
+lätt bil,1,1,2011:846
+lätt buss,1,1,2015:517
+lätt ellastbil,1,1,2020:750
+lätt fordon,1,1,2024:172
+lätt lastbil,1,1,2015:517
+låg elevavgift,1,1,2015:998
+lågfrekventa studievägar,1,1,1986:1080
+lågspänning,1,1,2017:1040
+lågvärdekonto,1,1,2015:911
+löpande avgift,1,1,2025:1568
+lösningsmedelsförbrukning,1,1,2013:254
+lösningsmedelstillförsel,1,1,2013:254
+makars gemensamma bohag,1,1,1987:230
+makars gemensamma bostad,1,1,1987:230
+make-whole-klausul,1,1,2007:528
+mangan,1,1,2013:253
+marin dieselolja,1,1,2014:509
+marint bränsle,1,1,2014:509
+marint dieselbränsle,1,1,2014:509
+mark,1,1,1979:1152
+markavvattning,1,1,1998:808
+marknadsdrivet system för materialåtervinning,1,1,2022:1274
+marknadsföring,1,1,2008:486
+marknadsgarant,1,1,2007:528
+marknadskontroll,1,1,2014:1039
+marknadsoperatör,1,1,2007:528
+marknadsplats online,1,1,2008:486
+marknadsvärde,1,1,2026:226
+marktjänst,1,1,2000:150
+maskinstationer,1,1,2025:655
+mat,1,1,2021:996
+matchad principalhandel,1,1,2007:528
+matlåda,1,1,2021:996
+maximal ljudnivå,1,1,2015:216
+maximal ljudnivå flygtrafik,1,1,2015:216
+medborgare i tredje land,1,1,2026:890
+medel,1,1,2010:751
+medelhavsområdet,1,1,2014:509
+medelstora företag,1,1,2022:1461
+medfinansieringsersättning,1,1,2010:900
+medicinsk exponering att,1,1,2018:396
+medicinteknisk produkt,1,1,2012:861
+medicinteknisk produkt för in vitro-diagnostik,1,1,2012:861
+medlem,1,1,2023:168
+medlem i en barn- och ungdomsorganisation,1,1,2011:65
+medlem i en byggemenskap,1,1,2019:676
+medlemsförening i en barn- och ungdomsorganisation,1,1,2011:65
+medlemsstat,1,1,2011:1244
+medlingsöverenskommelse,1,1,2011:860
+meriterande utbildning,1,1,2025:280
+merkostnad,1,1,2006:647
+mervärdesskattedirektivet,1,1,2023:200
+metallburk,1,1,2022:1274
+metod för att minska utsläpp,1,1,2014:509
+mikroföretag,1,1,2022:1461
+mikroorganism,1,1,2000:271
+miljöanmälan,1,1,2025:27
+miljöarbetsmaskin,1,1,2020:750
+miljöbil,1,1,2020:486
+miljöeffekter,1,1,1998:808
+miljöfarlig olycka,1,1,2006:924
+miljöinformation om drivmedel information om,1,1,2011:346
+miljökvalitetsnorm och åtgärdsprogram,1,1,2010:1341
+miljön i antarktis,1,1,2006:924
+miljönämnden,1,1,2010:900
+miljöprövningsdelegation,1,1,2013:250
+miljörapport,1,1,1998:899
+miljöskyddsprotokollet,1,1,2006:924
+minderårig,1,1,1977:1160
+minkuppfödningsverksamhet,1,1,2025:27
+minoritetsspråk,1,1,2010:21
+misstankeregister,1,1,1999:1135
+mobil arbetstagare,1,1,2005:395
+mobil maskin,1,1,2022:1276
+mobil utrustning,1,1,2016:1128
+mobila maskiner,1,1,1998:1707
+moderföretag inom ees,1,1,2007:528
+moderinstitut inom ees,1,1,2007:528
+modersmjölksersättning,1,1,2013:1054
+moped,1,1,2017:1317
+motorbensin eller dieselbränsle,1,1,2005:1248
+motorcykel,1,1,2017:1317
+motorfamilj,1,1,1998:1709
+motorproduktionsdag,1,1,1998:1709
+motortyp,1,1,1998:1709
+motsvarande bestämmelser i ett annat eu-land,1,1,2023:200
+mottagare,1,1,2024:404
+mottagningsbevis,1,1,2007:186
+mtf-plattform,1,1,2007:528
+mtf-plattform och otf-plattform,1,1,2016:1307
+mugg,1,1,2021:996
+museiföremål,1,1,2017:564
+museihuvudmän,1,1,2017:563
+musselvatten,1,1,2001:554
+musslor,1,1,2001:554
+myndighet,1,1,2014:480
+myndighetsmål,1,1,2018:1428
+målbolag,1,1,1991:980
+månadsbiljett,1,1,2026:1391
+mötesplats för unga hbtqi-personer,1,1,2021:227
+namnserver,1,1,2006:24
+narkotika,1,1,1992:860
+narkotikaprekursorer,1,1,1992:860
+nationalrapport,1,1,2014:1434
+nationell högspecialiserad vård,1,1,2017:30
+nationell toppdomän,1,1,2006:24
+nationellt medelvärde av justerade skattepliktiga inkomster,1,1,2025:1574
+naturgasledning,1,1,2005:403
+naturgasverksamhet,1,1,2005:403
+naturligt uran,1,1,1984:14
+naturolyckor,1,1,2022:1395
+nickel,1,1,2013:253
+nikotinläkemedel,1,1,2009:730
+nitratkänsligt område,1,1,2022:1826
+nominell effekt,1,1,2006:985
+nordamerikaområdena,1,1,2014:509
+nordsjön,1,1,2010:1341
+nordsjöområdet,1,1,2014:509
+normalkubikmeter,1,1,2013:254
+ny användning,1,1,2000:271
+ny deltagare,1,1,2020:1180
+ny förbränningsanläggning,1,1,2013:252
+nybyggnadsår,1,1,2006:1587
+nytt konto,1,1,2015:911
+nyttjanderättshavare,1,1,2026:311
+nyttotal,1,1,2026:955
+näringsverksamhet,1,1,2000:980
+närstående,1,1,1999:1229
+obehörig transaktion,1,1,2010:751
+oberoende granskning,1,1,2014:1434
+oberoende producent,1,1,2021:1234
+oberoende småproducent av en viss alkoholvara,1,1,2022:156
+obeställbart brev,1,1,2010:1045
+obligatorisk gruppersonförsäkring,1,1,2005:104
+obligatorisk gruppskadeförsäkring,1,1,2005:104
+observatör,1,1,2006:924
+odokumenterat konto,1,1,2015:911
+offentlig auktion,1,1,2022:260
+offentliga funktionärer,1,1,1981:1310
+offentliga organ,1,1,2006:985
+offentligt stöd,1,1,2024:626
+offentligt uppköpserbjudande,1,1,1991:980
+officer,1,1,2007:1268
+officerare,1,1,2007:1164
+officersaspirant,1,1,2007:1268
+okontrollerbara sjöminor,1,1,2023:623
+olagligt stöd,1,1,2013:388
+oljeskada,1,1,1994:1009
+omarronderingsområde,1,1,1979:230
+ombyggnad,1,1,2010:900
+omfattande uppgradering,1,1,2014:268
+omgivning med joniserande strålning,1,1,2018:396
+omgivningsenergi,1,1,2025:1258
+områdessamverkan,1,1,2026:955
+omskärelse,1,1,2001:499
+omvänd auktion,1,1,2024:626
+operativt program,1,1,2014:1374
+operatör av en laddningsstation,1,1,2025:589
+oredlighet i forskning,1,1,2019:504
+organiskt lösningsmedel,1,1,2013:254
+otf-plattform,1,1,2007:528
+ottomotor,1,1,2013:252
+ozonnedbrytande ämne,1,1,2016:1129
+pantbank,1,1,1995:1000
+pantbanksverksamhet,1,1,1995:1000
+pantbok,1,1,1995:1000
+pantsedel,1,1,1995:1000
+parisavtalet,1,1,2014:1434
+pariskonventionen,1,1,2010:950
+parkeringsövervakning,1,1,1987:24
+part,1,1,2006:924
+partihandel,1,1,2011:1244
+passagerare,1,1,1994:1009
+passagerarfartyg,1,1,2003:364
+patientsäkerhet,1,1,2010:659
+pcb-vara,1,1,2007:19
+penningmarknadsinstrument,1,1,1991:980
+penningtvätt,1,1,2017:630
+penningöverföring,1,1,2010:751
+period som kan tillgodoräknas,1,1,1988:100
+person och behörig myndighet,1,1,2011:1244
+personbil,1,1,2015:517
+personbil och lätt lastbil,1,1,2003:208
+persondosimetritjänst,1,1,2018:506
+personkontroll,1,1,2006:444
+personlig behörighetsfunktion,1,1,2010:751
+personlig skyddsutrustning,1,1,2020:1003
+persontransporter,1,1,2007:1157
+personuppgifter,1,1,2022:260
+planläggning,1,1,2010:900
+plastbärkasse,1,1,2021:996
+plastflaska,1,1,2022:1274
+pm10,1,1,2010:477
+"pm2,5",1,1,2010:477
+politiska partier,1,1,2006:390
+portföljförvaltning,1,1,2007:528
+postförsändelse,1,1,2010:1045
+postkontroll,1,1,2007:979
+postnummersystemet,1,1,2010:1045
+posttjänst,1,1,2010:1045
+postverksamhet,1,1,2010:1045
+praktik,1,1,1985:123
+prehospital akutsjukvård,1,1,2021:18
+preimplantatorisk genetisk diagnostik,1,1,2006:351
+prima värme,1,1,2008:263
+primär lantbruksförening,1,1,2008:579
+primärleverantör,1,1,2011:13
+primärvård,1,1,2017:30
+prioriterade projekt av europeiskt intresse,1,1,2014:52
+pris,1,1,2004:347
+privatbostadsföretag,1,1,2006:1587
+producentansvarsorganisation,1,1,2022:1276
+producentansvarsorganisations marknadsandel,1,1,2022:1274
+producentorganisation inom frukt- och grönsakssektorn,1,1,2022:1826
+produkt,1,1,2004:347
+produktionskedja,1,1,2010:598
+produktiv skogsmark,1,1,2022:795
+professionell kund,1,1,2007:528
+projektansvarig,1,1,2023:482
+projektverksamhet,1,1,2003:596
+prospektering,1,1,2013:319
+prospektförordningen,1,1,2007:528
+punktutsläpp,1,1,2013:254
+r-verksamhet,1,1,2000:271
+radiobestämning,1,1,2016:392
+radiologisk nödsituation,1,1,2018:396
+radiologisk olycka,1,1,2010:950
+radiologisk skada,1,1,2010:950
+radioutrustning,1,1,2016:392
+radiovågor,1,1,2016:392
+raffinaderibränsle,1,1,2018:471
+raffineringsrestbränsle,1,1,2013:252
+ramavtal,1,1,2010:751
+rankning,1,1,2008:486
+rapport om verksamhetsnivå,1,1,2020:1173
+rapporteringspliktig kryptotillgång,1,1,2015:911
+rapporteringsskyldigt företag,1,1,2022:70
+reaktorinnehavare,1,1,2006:647
+redaktionell personal,1,1,2023:740
+rederi,1,1,2020:1180
+redovisningsenhet,1,1,2021:311
+reduktionsenhet,1,1,2020:1173
+reduktionsplikt,1,1,2017:1201
+reduktionspliktigt drivmedel,1,1,2017:1201
+referensexemplar,1,1,1962:652
+referensnivå,1,1,2018:506
+referensräntesats,1,1,2010:751
+referensvärde,1,1,2016:1307
+referensvärde för koldioxidutsläpp,1,1,2024:173
+referensväxelkurs,1,1,2010:751
+referensår,1,1,2012:806
+regelbunden användare,1,1,2023:740
+regenerering av spillolja,1,1,2020:614
+regional kollektivtrafik,1,1,2010:1065
+regional kollektivtrafikmyndighet,1,1,2016:836
+regioner,1,1,2004:773
+registerförordningen,1,1,2020:1180
+registrerad betaltjänstleverantör,1,1,2010:751
+registrerad jägare,1,1,2021:576
+reglerat yrke,1,1,2009:1079
+regummera däck,1,1,2023:133
+ren lätt bil,1,1,2011:846
+ren tung buss,1,1,2011:846
+rent fordon,1,1,2016:836
+representant,1,1,2023:200
+resa,1,1,2020:1180
+resebyrå,1,1,2023:200
+resegaranti,1,1,2018:1218
+reservdel,1,1,2012:861
+reservofficer,1,1,2007:1268
+resgods,1,1,1994:1009
+residualmix,1,1,2023:242
+resolutionsmyndigheten,1,1,1995:1571
+restaurangverksamhet,1,1,2011:1244
+restavfall,1,1,2020:614
+resurs,1,1,2025:835
+resurssamordning,1,1,2024:672
+resursåtervinning,1,1,2020:614
+retursystem,1,1,2022:1274
+rid,1,1,2006:311
+riksmöte,1,1,2014:801
+riksorganisation för adopterade,1,1,2008:1239
+riktvärde,1,1,2001:554
+risk belägen inom landet,1,1,2007:460
+riskanläggning,1,1,2013:319
+ro-ro-passagerarfartyg,1,1,2020:1180
+rundvirke av industrikvalitet,1,1,2025:1487
+räddningsinsatser under höjd beredskap,1,1,1995:137
+räddningstjänst,1,1,2006:227
+räkenskapsinformation,1,1,2018:597
+ränteinkomster,1,1,1999:1229
+ränteutgifter,1,1,1999:1229
+rättsmedicinsk undersökning,1,1,1995:832
+rådgivare,1,1,2011:1244
+råolja,1,1,1975:1083
+rörlig bild,1,1,2016:989
+s.14-avfall,1,1,2024:1316
+sakkunnig,1,1,2010:900
+samarbetsföretag,1,1,2008:1272
+sambors gemensamma bohag,1,1,2003:376
+sambors gemensamma bostad,1,1,2003:376
+samdistribution,1,1,2023:740
+same,1,1,1992:1433
+samförbränningsanläggning,1,1,2013:253
+samhällsomfattande posttjänst,1,1,2010:1045
+samlokaliserad energilagringsanläggning,1,1,2026:399
+sammanhållen bebyggelse,1,1,2010:900
+samordnande myndighet,1,1,2014:1039
+samverkan,1,1,2010:800
+samverkansavgift,1,1,2026:955
+samverkansbudget,1,1,2026:955
+samverkansfastighet,1,1,2026:955
+samverkansfastighetsägare,1,1,2026:955
+samverkanshuvudman,1,1,2026:955
+samverkanskostnad,1,1,2026:955
+samverkansområde,1,1,2026:955
+samverkansplan,1,1,2026:955
+sanktionsarea,1,1,2011:338
+schablonberäkningsområde,1,1,1999:716
+screening,1,1,2016:659
+sektor,1,1,2014:1434
+sekundäretablering,1,1,1998:293
+serieskada,1,1,2021:1070
+serveringsställe,1,1,2020:614
+sidoslutsatser,1,1,2013:250
+sidotjänster,1,1,2007:528
+sidoverksamhet,1,1,2013:250
+sidoverksamheter,1,1,2007:528
+sjukvårdshuvudman,1,1,1992:863
+sjukvårdsprodukter,1,1,2017:30
+sjöfordran,1,1,1994:1009
+sjöolyckor och tillbud till sjöss,1,1,1990:712
+sjötransportverksamhet,1,1,2020:1173
+skadlig störning,1,1,2016:392
+skalbolag,1,1,1999:1229
+skatt,1,1,2009:400
+skattepliktiga inkomster,1,1,2025:1574
+skatteregistreringsnummer,1,1,2015:911
+skepp,1,1,1994:1776
+skiljedom,1,1,1966:735
+skjutvapen,1,1,2026:408
+skjutvapen och ammunition,1,1,2013:283
+skolbibliotek,1,1,2010:800
+skolenhet,1,1,2010:800
+skolskjutsning,1,1,1970:340
+skolverksamhet,1,1,1991:1195
+skredrisk,1,1,2018:213
+skrotningsintyg,1,1,2007:186
+skrymmande avfall,1,1,2020:614
+skuldförbindelse,1,1,1998:1479
+skyddad person,1,1,2014:406
+skyddat boende,1,1,2022:291
+skyddsvärd verksamhet,1,1,2023:560
+skyddsåtgärd,1,1,2000:271
+skärgård,1,1,2022:1467
+sluten strålkälla,1,1,2018:396
+sluten vattensamling,1,1,2026:311
+slutsatser om bästa tillgängliga teknik,1,1,2013:250
+smittbärare,1,1,2010:110
+smittsamma sjukdomar,1,1,2004:168
+små företag,1,1,2022:1461
+små motorfamiljer,1,1,1998:1709
+små motortillverkare,1,1,1998:1709
+små och medelstora företag,1,1,1996:880
+små och medelstora svenska företag,1,1,2008:1272
+småskaligt vattenkraftverk,1,1,2025:1487
+snabbmat,1,1,2021:996
+socialförsäkringsförmån och tilläggsbelopp till basbelopp,1,1,1983:260
+socialnämnden,1,1,1988:870
+socialtjänstverksamhet,1,1,2020:193
+socialtjänstverksamhet avseende omsorg om äldre personer,1,1,2021:313
+solcellssystem,1,1,2009:689
+somatisk cellkärnöverföring,1,1,2006:351
+sommar,1,1,2011:319
+specialattaché,1,1,1990:1108
+specifikation,1,1,2025:1017
+spetsteknik,1,1,2016:448
+spetsutbildning,1,1,2024:675
+spillolja,1,1,2020:614
+spotavtal avseende råvaror,1,1,2016:1307
+spädbarn,1,1,2013:1054
+stabilitetsförbättrande åtgärder,1,1,2018:213
+stallgödsel,1,1,2025:655
+standard,1,1,2025:1017
+stark kundautentisering,1,1,2010:751
+stark laserpekare,1,1,2018:506
+starkströmsanläggning,1,1,2016:732
+startkapital,1,1,2010:751
+statens verksamhet,1,1,2011:203
+stationeringsort,1,1,2005:426
+statlig emittent,1,1,2007:528
+statligt företagsstöd,1,1,2025:1267
+statslåneränta,1,1,1999:1229
+steril,1,1,2012:503
+stor förbränningsanläggning,1,1,2013:252
+stora företag,1,1,2014:266
+stormskog,1,1,2005:1137
+stormvirke,1,1,2005:1137
+storskalig fast installation,1,1,2022:1276
+storskaligt stationärt industriverktyg,1,1,2022:1276
+strategiska stadsdelsplaner,1,1,2008:348
+stråldos,1,1,2018:396
+studentbostad,1,1,2010:900
+studieavgiftsskyldig,1,1,2010:718
+studieväg,1,1,1986:1080
+studsviksavgifter,1,1,2017:1179
+styrelse,1,1,1988:97
+stängning av en lagringsplats,1,1,2014:21
+ståndortsindex,1,1,2006:171
+stödbelopp,1,1,2024:626
+stödgrundande kostnad,1,1,2023:740
+stödtjänst,1,1,2025:1487
+suspenderat material,1,1,2013:253
+svag bostadsmarknad,1,1,2018:111
+svensk film,1,1,2016:989
+svensk försvarsuppfinning,1,1,1971:1078
+svensk litteratur,1,1,2007:1435
+svensk producent,1,1,2016:989
+svenska kraftnät,1,1,2025:835
+svenskt fartyg,1,1,1991:591
+svenskt moderföretag,1,1,1999:1229
+systematisk internhandlare,1,1,2007:528
+säker kommunikation,1,1,2010:751
+säkerhet,1,1,2010:950
+säkerhetsbrist i el,1,1,2016:732
+säkerhetshöjande åtgärder,1,1,2018:527
+säkerhetsmassa,1,1,2003:1223
+säkerhetsskyddsklassificerade uppgifter,1,1,2011:1029
+säkerhetsstyrningssystem,1,1,2011:725
+säkerställda obligationer,1,1,2003:1223
+säkringsinstrument,1,1,1999:1229
+säljställe,1,1,2005:1248
+särskild mervärdesskattedeklaration,1,1,2023:200
+särskild rätt till fastighet,1,1,1991:45
+särskilt allvarlig brottslighet,1,1,2022:666
+särskilt farlig kemisk produkt,1,1,2008:245
+särskilt vägbidrag,1,1,2025:753
+sådan verksamhetsutövare som,1,1,2017:630
+sökande myndighet,1,1,2011:1537
+tandvård,1,1,1985:125
+tatueringsfärg,1,1,2012:503
+taxiförarlegitimation,1,1,2012:211
+taxitrafik,1,1,2012:211
+teckningsoption,1,1,2005:551
+teckningsoptionsbevis,1,1,2005:551
+teckningsrätt,1,1,2005:551
+teckningsrättsbevis,1,1,2005:551
+tekniker,1,1,2002:574
+teknikupphandling,1,1,2003:564
+teknisk åtgärd,1,1,1960:729
+ten-vägnätet,1,1,2006:418
+terroristorganisation,1,1,2022:666
+textilavfall,1,1,2020:614
+tgl-s,1,1,1995:239
+tillbyggnad,1,1,2010:900
+tilldelningsförordningen,1,1,2020:1180
+tilldelningsperiod,1,1,2020:1180
+tillfällig vårdbyggnad,1,1,2020:254
+tillfälligt anläggningsboende,1,1,2011:338
+tillgängliggöra bränsleprodukter för konsumtion,1,1,2020:1173
+tillgänglighet till data,1,1,2025:1017
+tillgång till data,1,1,2025:1017
+tillhandahålla på marknaden,1,1,2014:425
+tillsatser,1,1,2012:873
+tillskottsnäring,1,1,2013:1054
+tillståndsförfarande,1,1,2023:482
+tillståndsvillkor,1,1,2013:250
+tillsynsobjekt,1,1,2011:13
+tillverkarens representant,1,1,2016:392
+tillväxtmarknad för små och medelstora företag,1,1,2007:528
+tilläggskonventionen,1,1,2010:950
+tilläggskonventionsstat,1,1,2010:950
+tilläggsprotokollet,1,1,2005:278
+tjock plastbärkasse,1,1,2022:1274
+tjänsteleverantör,1,1,2009:1079
+tjänstemottagare,1,1,2009:1079
+tjänstemän,1,1,2002:125
+tobaksvara,1,1,2022:155
+tobaksvaror,1,1,2021:998
+tomt,1,1,2010:900
+ton koldioxidekvivalenter,1,1,2020:1173
+toppdomän,1,1,2006:24
+torg- och marknadshandel,1,1,2011:1244
+totala utsläpp,1,1,2013:254
+trafikförsäkring,1,1,2007:460
+trafikförsäkringsavgift,1,1,2007:460
+trafiksäkerhetsanalys,1,1,2010:1362
+trafiksäkerhetsgranskning,1,1,2010:1362
+traktortyp,1,1,1998:1709
+transeuropeiska stomtransportnätet,1,1,2024:172
+transeuropeiska vägnätet,1,1,2024:172
+transmission,1,1,2005:403
+transmissionsnätsoperatör,1,1,2005:403
+transport,1,1,2006:263
+transportavstånd,1,1,2000:281
+transportdokument,1,1,1994:1009
+transportkostnad,1,1,2000:281
+transportmedel,1,1,2006:263
+transportskydd,1,1,2006:263
+tredjelandskörkort,1,1,1998:488
+trikiner,1,1,2021:576
+truster,1,1,2017:631
+tryckfärg,1,1,2013:254
+tryckt allmän nyhetstidning,1,1,2021:1205
+tröskelvärde för information,1,1,2010:477
+tröskelvärde för larm,1,1,2010:477
+tullbestämmelser,1,1,2000:1219
+tung eldningsolja,1,1,2014:509
+tungt godsfordon,1,1,2014:52
+tunn plastbärkasse,1,1,2021:996
+tunnelns längd,1,1,2006:418
+tvätteriverksamhet,1,1,2011:1244
+tvåbränslemotor,1,1,2018:471
+tvåårsrapport,1,1,2014:1434
+typ av alkoholhaltig dryck,1,1,2021:1234
+typ av tungt fordon,1,1,2024:172
+tätbebyggelse,1,1,2010:477
+tågpersonal,1,1,2008:475
+undantagen säljare,1,1,2016:1067
+underhåll,1,1,2010:900
+underliggande information,1,1,2025:1017
+undertransportör,1,1,1994:1009
+undervisning,1,1,2010:800
+undervisning i b-form,1,1,1986:1080
+undre värmevärde,1,1,2008:1330
+unik identifikationskod,1,1,2010:751
+universitet,1,1,2022:1461
+universitet och högskolor,1,1,2025:727
+upparbetning,1,1,2019:12
+uppdragsgivare,1,1,2013:644
+uppdragsgivare i tidigare led,1,1,2013:644
+uppdragstagare,1,1,1981:1265
+uppdragsutbildning,1,1,1991:1109
+uppgiftsskyldig rådgivare,1,1,2011:1244
+uppgradering,1,1,2026:399
+uppmätt ljudeffektnivå,1,1,2001:1084
+uppvärmningssystem,1,1,2006:985
+urbant utvecklingsarbete,1,1,2008:348
+urskog,1,1,1998:904
+ursprungsgaranti,1,1,2010:601
+urvalsträff,1,1,2023:455
+utarmat uran,1,1,1984:14
+utbetalad lön,1,1,2022:807
+utbetalningar från välfärdssystemen,1,1,2021:663
+utbildning till förskollärare,1,1,2021:1335
+utbildning till lärare,1,1,2021:1335
+utbildningsanordnare,1,1,2008:567
+utbildningsbevis,1,1,2014:425
+utbyte av upplysningar på begäran,1,1,2012:843
+utbyte utan föregående begäran,1,1,2012:843
+uteplats,1,1,2015:216
+utförande av order på kunders uppdrag,1,1,2007:528
+utförsel,1,1,1998:808
+utgivare,1,1,1949:105
+utgivning av betalningsinstrument,1,1,2010:751
+utlandssvensk elev,1,1,2010:800
+utländsk behörig myndighet,1,1,2022:613
+utländsk direktinvestering,1,1,2023:560
+utländsk försvarsuppfinning,1,1,1971:1078
+utländsk skatt,1,1,1986:468
+utländskt ees-körkort,1,1,1998:488
+utländskt kreditinstitut inom ees,1,1,2003:1223
+utländskt tillstånd,1,1,2006:924
+utländskt värdepappersföretag,1,1,2007:528
+utomhusluft,1,1,2010:477
+utredning,1,1,2012:843
+utredningen,1,1,1987:1333
+utresa,1,1,2005:716
+utrustningstillverkare,1,1,1998:1709
+utsett kreditinstitut,1,1,1998:1479
+utsläpp,1,1,2011:318
+utsläpp av växthusgaser,1,1,2020:1173
+utsläppsbegränsande anordningar,1,1,2011:318
+utsläppsfri tung lastbil,1,1,2020:750
+utsläppshandelsdirektivet,1,1,2025:95
+utsläppsminskningskurva,1,1,2024:173
+utsläppsrapport,1,1,2020:1173
+utsläppsrätt,1,1,2020:1173
+utsläppssnålt tungt fordon,1,1,2024:173
+utstationering och förare,1,1,2022:469
+uttjänt bil,1,1,2007:186
+uttjänta däck,1,1,2023:133
+utvinning,1,1,2013:319
+utvinningsavfall,1,1,2013:319
+utvinningsavfallsanläggning,1,1,2013:319
+utvinningsavfallsanläggnings strukturella integritet,1,1,2013:319
+utökat exportintyg,1,1,2021:988
+va-anläggning,1,1,2006:412
+va-installation,1,1,2006:412
+valfrihetssystem,1,1,2010:536
+valperiod,1,1,2014:801
+valuteringsdag,1,1,2010:751
+vanadin,1,1,2013:253
+vapenmagasin,1,1,2026:408
+varor,1,1,1993:1322
+varor som innehåller kvicksilver,1,1,1998:944
+vatten i övergångszon,1,1,2010:1341
+vattenanläggning,1,1,1998:808
+vattenbruk,1,1,2013:251
+vattenbruksföretag,1,1,2022:1461
+vattendrag,1,1,2022:1826
+vattenförsörjning,1,1,2006:412
+vattenmiljödirektivet,1,1,2010:1341
+vattenmyndighet,1,1,2008:218
+vattenreglering,1,1,1998:808
+vattentjänster,1,1,2006:412
+vattentäkt,1,1,1998:808
+vattenverksamhet,1,1,1998:808
+vattenverksamhet för produktion av vattenkraftsel,1,1,1998:808
+vattenöverledning,1,1,1998:808
+ventilationssystem,1,1,2006:985
+verifieringsförordningen,1,1,2020:1180
+verifikation,1,1,2018:597
+verksamhet med joniserande strålning,1,1,2018:396
+verksamhetsområde,1,1,2006:412
+verksamhetspoäng,1,1,2011:1108
+verksamhetsutvecklingsbidrag,1,1,2016:1367
+verksamhetsutövare,1,1,2020:1173
+verksamhetsändringsförordningen,1,1,2020:1180
+veterinär verksamhet,1,1,2025:683
+vidarebosättningsförordningen,1,1,2005:716
+viltvård,1,1,2021:12
+virkesmätning,1,1,2005:1137
+vis-förordningen,1,1,2005:716
+vissa särskilda utbildningsformer,1,1,2007:1436
+vrak,1,1,1994:1009
+väghållare,1,1,2010:1362
+vägprojekt,1,1,2010:1362
+väntetid,1,1,1973:282
+värdepappersbolagsdirektivet,1,1,2007:528
+värdepappersbolagsförordningen,1,1,2007:528
+värdepapperscentral från tredjeland,1,1,1998:1479
+värdepappersinriktat holdingföretag,1,1,2007:528
+värdepappersrörelse,1,1,2007:528
+värmegenerator,1,1,2006:985
+värmegenomgångskoefficient,1,1,2006:1587
+växthusgas,1,1,2015:517
+växtskyddsmedel,1,1,2013:63
+växtsort,1,1,1997:306
+våning,1,1,2011:338
+vård,1,1,1993:1651
+vårdskada,1,1,2010:659
+våtservetter,1,1,2021:1000
+wienkonventionen,1,1,2010:950
+yrkesfiskare,1,1,2022:1461
+yrkesofficer,1,1,2007:1268
+yttersta randområde,1,1,2020:1180
+ytvattenförekomst,1,1,2008:218
+ädellövskog,1,1,1979:429
+ädla lövträd,1,1,1979:429
+ägarförändring,1,1,1999:1229
+ägarintresse,1,1,1995:1554
+ämnesrestriktion,1,1,2018:676
+ämnesråd,1,1,2012:520
+ändring av en byggnad,1,1,2010:900
+ålderspresident,1,1,2014:801
+årligt vägbidrag,1,1,2025:753
+årslön,1,1,1988:243
+årsmedelkväll,1,1,2015:216
+årsmedelnatt,1,1,2015:216
+årsmedelvärde,1,1,2015:216
+återanvändbar förpackning,1,1,2022:1274
+återfylla,1,1,2020:614
+återförsäljare,1,1,1995:670
+återtag,1,1,2024:1316
+återvinning,1,1,2008:834
+återvändandeförordningen,1,1,2005:716
+åtgärd,1,1,1998:808
+åtgärd för gottgörelse,1,1,2023:730
+åttatimmarsmedelvärde,1,1,2010:477
+öppen vård,1,1,2017:30
+överföring av naturgas,1,1,2005:403
+överlåtbara värdepapper,1,1,1991:980
+överskottsmateriel,1,1,2000:278
+övertagande företag,1,1,2008:9
+överträdelse av tullbestämmelse,1,1,2000:1219
+övervaknings- och rapporteringsförordningen,1,1,2020:1180
+övervakningsplan,1,1,2020:1173
+övrig cfc,1,1,2016:1129
+övrig energi,1,1,2025:1258
