@@ -1,0 +1,19 @@
+{
+ "forordningar_in_force": 2498,
+ "with_stated_basis": 469,
+ "citations": {
+  "ok": 821,
+  "staleScope": 4,
+  "changedSince": 17,
+  "noDelegation": 9,
+  "skip_unknownAct": 21,
+  "repealedAct": 1
+ },
+ "flagged_rows": {
+  "repealedAct": 1,
+  "noDelegation": 9,
+  "changedSince": 17,
+  "staleScope": 4
+ },
+ "flagged_acts": 18
+}
