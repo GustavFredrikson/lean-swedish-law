@@ -65,6 +65,7 @@ Lean's standard ones.
 | [`data/time_limits.csv`](data/time_limits.csv) | the "tidsbestämd" end date of each act in force, from Riksdagen open data (fetched 8 December 2026) |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
+| [`results/bemyndigande.csv`](results/bemyndigande.csv) | förordningar whose stated legal basis ("meddelad med stöd av ...") points at a repealed act, a paragraph that gives no power to issue rules, or one changed since; hand-checked verdicts in [`results/bemyndigande_verified.csv`](results/bemyndigande_verified.csv), write-up in [BEMYNDIGANDE.md](BEMYNDIGANDE.md) |
 
 Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
 
