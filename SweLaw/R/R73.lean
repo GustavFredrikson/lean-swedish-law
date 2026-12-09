@@ -34,6 +34,12 @@ namespace SweLaw.R.R73
 open SweLaw
 
 noncomputable def refs : List Ref := [
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 18, "2:3f", "st-2", some 1⟩, ⟨SweLaw.S.y2010.cat, 75, "sfs-2010-800", some 62, "2:25", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 20, "2:5", "st-2", some 1⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 20, "2:5", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 21, "2:6", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 20, "2:5", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 27, "3:4", "st-2", some 1⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 27, "3:4", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 28, "3:5", "st-2", some 1⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 27, "3:4", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 29, "3:6", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 27, "3:4", "st-2", some 1⟩⟩,
   ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 29, "3:6", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 27, "3:4", "st-1", some 0⟩⟩,
   ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 30, "3:7", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 24, "3:1", "st-3", some 2⟩⟩,
   ⟨⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 30, "3:7", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 21, "sfs-2004-168", some 29, "3:6", "", none⟩⟩,
@@ -427,13 +433,7 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 272, "14:2", "st-4", some 6⟩, ⟨SweLaw.S.y2022.cat, 76, "sfs-2022-666", some 6, "6", "", none⟩⟩,
   ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 272, "14:2", "st-5", some 7⟩, ⟨SweLaw.S.y2014.cat, 89, "sfs-2014-968", some 18, "1a:2", "", none⟩⟩,
   ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 272, "14:2", "st-5", some 7⟩, ⟨SweLaw.S.y2014.cat, 89, "sfs-2014-968", some 91, "3:5", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 272, "14:2", "st-5", some 7⟩, ⟨SweLaw.S.y2006.cat, 68, "sfs-2006-531", some 42, "5:16", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 273, "14:2a", "st-2", some 4⟩, ⟨SweLaw.S.y2017.cat, 60, "sfs-2017-630", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 274, "14:2b", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 270, "14:1", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 274, "14:2b", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 270, "14:1", "st-3", some 4⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 275, "14:2c", "st-2", some 1⟩, ⟨SweLaw.S.y2014.cat, 89, "sfs-2014-968", some 18, "1a:2", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 275, "14:2c", "st-2", some 1⟩, ⟨SweLaw.S.y2014.cat, 89, "sfs-2014-968", some 23, "1a:7", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 277, "14:4", "st-1", some 0⟩, ⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 270, "14:1", "", none⟩⟩]
+  ⟨⟨SweLaw.S.y2004.cat, 32, "sfs-2004-297", some 272, "14:2", "st-5", some 7⟩, ⟨SweLaw.S.y2006.cat, 68, "sfs-2006-531", some 42, "5:16", "", none⟩⟩]
 
 /-- Every reference here starts at a stycke that exists and lands on a paragraph, stycke or act in force. -/
 theorem ok : refs.all Ref.ok = true := by decide +kernel

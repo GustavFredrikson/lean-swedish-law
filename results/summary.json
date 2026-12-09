@@ -1,13 +1,13 @@
 {
  "acts_in_catalogue": 11437,
  "acts_in_force": 4732,
- "paragraphs_in_force_acts": 102278,
- "stycken_and_punkter": 282141,
- "references_read": 139116,
- "references_proved_ok": 85002,
+ "paragraphs_in_force_acts": 102279,
+ "stycken_and_punkter": 282147,
+ "references_read": 139118,
+ "references_proved_ok": 85040,
  "references_by_result": {
   "noArt": 1104,
-  "ok": 133607,
+  "ok": 133609,
   "inactive": 226,
   "unknownAct": 221,
   "actInactive": 1751,
@@ -15,14 +15,14 @@
   "noSub": 233,
   "future": 7
  },
- "faults": 919,
+ "faults": 922,
  "unproved_candidates": {
   "noArt": 15,
   "noSub": 97
  },
  "faults_by_kind": {
   "reference/refToInactive/inactive": 87,
-  "reference/refToInactive/actInactive": 832
+  "reference/refToInactive/actInactive": 835
  },
  "modules": {
   "S": 67,
@@ -31,7 +31,7 @@
   "D": 12
  },
  "faults_by_context": {
-  "live": 300,
+  "live": 303,
   "redirected": 20,
   "temporary": 79,
   "past_period": 285,
@@ -40,12 +40,12 @@
  },
  "live_faults_by_result": {
   "inactive": 64,
-  "actInactive": 236
+  "actInactive": 239
  },
- "live_citing_acts": 211,
+ "live_citing_acts": 212,
  "live_checks": {
   "invalid_at_enactment": 70,
-  "inconsistent_update": 18
+  "inconsistent_update": 21
  },
  "definitions_proved": 2296,
  "unique_defined_terms": 1809,
