@@ -12,6 +12,7 @@ python3 -I "$HERE/tools/classify.py" "$HERE" "$SRC"
 python3 -I "$HERE/tools/sfs_defs.py" "$HERE"
 python3 -I "$HERE/tools/sfs_time.py" "$SRC" "$HERE"
 python3 -I "$HERE/tools/bemyndigande.py" "$SRC"
+python3 -I "$HERE/tools/constitutional_audit.py"
 python3 -I "$HERE/tools/build_site.py" "$HERE"
 python3 -I "$HERE/tools/build_graph.py" "$HERE" "$SRC"
 if command -v node >/dev/null 2>&1; then node "$HERE/tools/graph_layout.mjs"; fi

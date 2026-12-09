@@ -66,6 +66,7 @@ Lean's standard ones.
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
 | [`results/bemyndigande.csv`](results/bemyndigande.csv) | förordningar whose stated legal basis ("meddelad med stöd av ...") points at a repealed act, a paragraph that gives no power to issue rules, or one changed since; hand-checked verdicts in [`results/bemyndigande_verified.csv`](results/bemyndigande_verified.csv), write-up in [BEMYNDIGANDE.md](BEMYNDIGANDE.md) |
+| [`results/constitutional_audit.csv`](results/constitutional_audit.csv) | complementary constitutional checks across all 3,067 förordningar/kungörelser in force: `RF 8:7` leakage of criminal penalties (`2019:383 12:1-4`), direct prison sentences (`1956:413`, `1958:272`), orphaned förordningar without a stated basis (55 acts), and `RF 8:10` sub-delegation; write-up in [CONSTITUTIONAL_AUDIT.md](CONSTITUTIONAL_AUDIT.md) |
 
 Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
 
