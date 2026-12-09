@@ -1,0 +1,20 @@
+{
+  "forordningar_in_force": 3067,
+  "split_rf87_forordningar": 199,
+  "without_stated_basis": 2533,
+  "orphaned_past_year_excluded": 35,
+  "counts": {
+    "rf87Leakage": 4,
+    "forordningPrison": 3,
+    "orphanedForordning": 62,
+    "subdelegMissing": 0,
+    "forordningFine": 37
+  },
+  "distinct_acts": {
+    "rf87Leakage": 1,
+    "forordningPrison": 2,
+    "orphanedForordning": 55,
+    "subdelegMissing": 0,
+    "forordningFine": 37
+  }
+}
