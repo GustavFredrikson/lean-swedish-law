@@ -46,13 +46,15 @@ def main():
     lines = [
         "# Cross-Statute Statutory Definition Overlap & Divergence Audit",
         "",
-        f"Cross-joining **2,365 kernel-checked statutory definitions** (`SweLaw/D`) with the SFS cross-reference graph "
+        f"Cross-joining the **kernel-checked statutory definitions** (`SweLaw/D`) with the SFS cross-reference graph "
         f"identifies **{len(linked)} legal terms** defined in 2+ statutes where the defining statutes **directly cite each other**.",
         "",
-        "Some of these are intentional harmonization (e.g. `EES`, `unionstullkodexen`, `polymer`). Others are **genuine semantic "
-        "divergences** where connected statutes assign mutually incompatible meanings to the same Swedish legal term.",
+        "Some of these are intentional harmonization (e.g. `EES`, `unionstullkodexen`, `polymer`). Others are **divergences**: "
+        "connected statutes give the same term different meanings. Each definition is scoped to its own act or chapter "
+        "(\"i denna lag\", \"i detta kapitel\"), so a divergence is not a contradiction in law. It is a place where a reader "
+        "moving between the acts must take care, and where a drafter may want to check that the difference is intended.",
         "",
-        "## Highlighted semantic divergences",
+        "## Highlighted divergences",
         "",
         "1. **`företag` (10 statutes, 11 direct cross-ref pairs, incl. `1999:1229` ↔ `2011:1244`):**",
         "   - `1998:1620` 1 §: *\"Med företag avses i denna lag **fysiska och juridiska personer**.\"*",

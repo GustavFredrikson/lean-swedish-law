@@ -42,8 +42,9 @@ to still matter, and least likely to have been fixed.
   as **4 b §**, and put a new 4 a § in its place (conditions despite 3 b §). 11 § and 12 § were not amended; their
   wording is from 1998 and 2014.
 - **Effect.** By its words, the straffbud now covers conditions under 4 § and the new 4 a §, but not a condition added
-  or changed under 4 b §. Before 1 July 2026 it did. A breach of a condition set under 4 b § after that day is not
-  punishable on the text, and analogy is not allowed. The same gap applies to vite and the stop power in 12 §.
+  or changed under 4 b §. Before 1 July 2026 it did. On the wording, a breach of a condition set under 4 b § after that
+  day does not appear to be covered, and analogy is not allowed in criminal law. Whether a court would read it so is
+  for a court to decide. The same gap applies to vite and the stop power in 12 §.
   The transitional rule (older rules for matters begun before 1 July 2026) does not cover conditions set later.
 - **Checked.** riksdagen.se SFS 1966:314 ("Ändrad: t.o.m. SFS 2026:401"): 11 § and 12 § both read "4 eller 4 a §".
   SFSR: no amendment after 2026:401.

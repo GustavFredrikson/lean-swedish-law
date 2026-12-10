@@ -19,7 +19,7 @@ cannot see:
 All rows are in [`results/constitutional_audit.csv`](results/constitutional_audit.csv) and counts in
 [`results/constitutional_audit_summary.json`](results/constitutional_audit_summary.json). Only act/paragraph repeal
 status (`status == "repealed"`) is structural; the textual pattern matches are deterministic candidates, not Lean
-proofs of unconstitutionality.
+proofs of unconstitutionality. No lawyer has reviewed them, and none of them shows that a rule is void.
 
 ## Key findings
 
@@ -42,7 +42,9 @@ Of the 188 *förordningar* in force that split their stated legal basis between 
 
 Under `RF 8 kap. 3 §`, a government *förordning* cannot introduce prison penalties (*annan rättsverkan av brott än böter*
 requires Riksdag consent by statute, and in modern Swedish legislative practice prison sentences are placed in *lag*).
-Two pre-1974 *förordningar* formally in force in 2026 still prescribe up to six months' imprisonment:
+Two pre-1974 *förordningar* formally in force in 2026 still prescribe up to six months' imprisonment. This is not a
+constitutional defect: provisions issued before the 1974 Instrument of Government stay valid under its transitional
+rules (see Limits). They are listed because a reader would not expect prison penalties in a *förordning*:
 
 1. **Förordning (1956:413) om klassificering av kött, `12` and `13 §§`** — *"döms till böter eller fängelse i högst sex
    månader"*. Enacted under the 1809 Instrument of Government (where joint King-and-Riksdag *förordningar* had the

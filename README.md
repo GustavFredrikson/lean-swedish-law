@@ -48,7 +48,7 @@ These are kept strictly apart:
 | References | `SweLaw/R` (generated) | 85,040 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
 | Faults | `SweLaw/F` (generated) | 922 references to law that is no longer in force, each proved from the structure |
 | Definitions | `SweLaw/D` (generated) | 2,296 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,809 unique terms (244 defined across multiple acts), each proved to sit on an in-force stycke |
-| Rules | `SweLaw/Rules` (handwritten) | Handwritten formalizations linked to kernel-verified `Loc` coordinates: [Inkomstskattelagen (1999:1229)](SweLaw/Rules/Inkomstskattelagen.lean) (`63:3`, `65:5`, `67:6–8`, proving two negative *jobbskatteavdrag* kinks at `8.08 × PBB` and `5.24 × PBB` — confirmed by *Finansdepartementet* on 9 Dec 2026) and [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) |
+| Rules | `SweLaw/Rules` (handwritten) | Handwritten formalizations linked to kernel-verified `Loc` coordinates: [Inkomstskattelagen (1999:1229)](SweLaw/Rules/Inkomstskattelagen.lean) (`63:3`, `65:5`, `67:6–8`, proving two negative *jobbskatteavdrag* kinks at `8.08 × PBB` and `5.24 × PBB` — confirmed by *Finansdepartementet* on 9 Dec 2026) and [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`). The theorems prove properties of the hand-written encoding; whether it matches the statute is checked by reading, not by Lean |
 | Time | `SweLaw/Time` (generated) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 11,437 SFS acts (`Date`, `inForceAt`, `TransitionalRule`), proved date-ordered via `decide +kernel` with historical handover theorems |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
@@ -93,6 +93,13 @@ This is an independent port of the kernel and method of [lexifina/lean-romania-l
 and [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law), both released under CC0 by Lexifina. The Swedish
 text comes from Lexifina's [lexifina/sweden-law](https://github.com/lexifina/sweden-law), built from Riksdagen's open
 data. Lexifina has not reviewed or endorsed this work.
+
+## Disclaimer
+
+This is an independent research project. It is not legal advice, and no lawyer has reviewed it. The findings are
+reference anomalies and transparency defects found by fixed rules: they do not show that any rule is void or
+unenforceable, or that any authority has acted wrongly. The authoritative text of Swedish law is the one printed in
+SFS. Corrections are welcome as issues or pull requests.
 
 ## Licence
 
