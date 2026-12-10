@@ -23,8 +23,9 @@ Two new checks look for this:
   quiet case: a new paragraph takes the old number, so the reference still resolves, to other words, and the
   existing fault check cannot see it. 169 rows: [`results/stale_after_change.csv`](results/stale_after_change.csv).
 - [`tools/sanctions.py`](tools/sanctions.py) lists every unresolved reference (repealed, or not in the text at all) that
-  sits in a stycke with penalty, sanction or appeal words. 193 rows, most of them parser misses where a "12 kap. 41 §
-  jordabalken" is read as the citing act's own chapter: [`results/sanction_candidates.csv`](results/sanction_candidates.csv).
+  sits in a stycke with penalty, sanction or appeal words. After fixing a greedy `"och"` match in `tools/sfs_refs.py`
+  (`TAIL_NAMED` previously swallowed `"jordabalken och <next word>"`), this dropped from 193 to 151 rows:
+  [`results/sanction_candidates.csv`](results/sanction_candidates.csv).
 
 Both lists are candidates. The window is chosen because a fresh change is where an unrepaired reference is most likely
 to still matter, and least likely to have been fixed.
@@ -85,6 +86,42 @@ to still matter, and least likely to have been fixed.
   provision. Brottsbalken 36 kap. may cover many such cases, so the gap is narrower than in finding 2.
 - **Checked.** SFSR for SFS 2010:800: no amendment to 6 a kap. 8 § after 2025:625. The consolidated text on riksdagen.se
   is too long for the fetch used here, so the wording is from the source as of 28 October 2026.
+
+### 4. Försäkringsrörelselagen (2010:2043) 12 kap. 91 §: criminal penalty and vite incorporation cites a deleted `punkt` and `stycke`
+
+- **What the text says.** 12 kap. 91 § (*Lag (2018:731)*): *"Bestämmelserna i 22 kap. 1 § första stycket 2 och 3 och
+  andra och tredje styckena samt 2 och 3 §§ lagen (2018:672) om ekonomiska föreningar om straff och vite gäller för
+  ömsesidiga försäkringsbolag."*
+- **What changed.** SFS 2024:1118 (in force 1 January 2025) restructured 22 kap. 1 § of *lagen (2018:672)* to raise the
+  penalty for *målvaktsbrott* to two years' imprisonment. `första stycket` now has only **punkterna 1 och 2** (no
+  `punkt 3`), and the paragraph has only **första och andra styckena** (no `tredje stycket`). 12 kap. 91 §
+  *försäkringsrörelselagen* was not updated.
+- **Effect.** The incorporation clause for mutual insurance companies cites a non-existent `punkt 3` and a non-existent
+  `tredje stycket` in a criminal penalty provision (`noSub` in `results/sanction_candidates.csv`).
+- **Checked.** Source text as of 28 October 2026 and SFSR amendment register (`data/amendments.csv`: `2018:672` amended
+  by `2024:1118` in force `2025-01-01`; no subsequent amendment to `2010:2043 12 kap. 91 §`).
+
+### 5. Lagen (1998:293) om utländska försäkringsgivares och tjänstepensionsinstituts verksamhet i Sverige 6 kap. 13 § 2: concession forfeiture omits `åtgärdsplan`
+
+- **What the text says.** 6 kap. 13 § 2 (*Lag (2013:454)*): *"En koncession för en försäkringsgivare från tredje land
+  kan förklaras förverkad om försäkringsgivaren ... 2. inte inom angiven tid har fullföljt en plan som har godkänts
+  enligt 9 § första stycket 2 eller 3"*.
+- **What changed.** `Lag (2015:714)` (Solvens II) rewrote 6 kap. 9 § första stycket from three points to two: **1.**
+  *åtgärdsplan* and **2.** *finansiell saneringsplan*. There is no longer a `punkt 3`, and 6 kap. 13 § 2 was never
+  updated.
+- **Effect.** On the text, failure to complete an *åtgärdsplan* (`9 § första stycket 1`) is omitted from the specific
+  forfeiture ground in 6 kap. 13 § 2, which instead points at `2` and non-existent `3` (though the general ground in
+  6 kap. 13 § 3 remains).
+- **Checked.** Source text as of 28 October 2026 and SFSR amendment register.
+
+### 6. Lagen (2004:487) om sjöfartsskydd 24 § 5: criminal fine cites a non-existent delegation `punkt`
+
+- **What the text says.** 24 § 5: *"Till böter döms ... 5. redare och befälhavare som uppsåtligen inte medför en
+  handling som skall finnas ombord på ett fartyg ... eller enligt föreskrifter meddelade med stöd av 21 § andra
+  stycket 5"*.
+- **What changed.** 21 § andra stycket (amended by `2005:854` and `2008:1379`) has only **punkterna 1–4**; there is no
+  `punkt 5`.
+- **Checked.** Source text as of 28 October 2026 and SFSR amendment register.
 
 ## Flagged, not verified
 

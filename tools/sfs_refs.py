@@ -34,7 +34,7 @@ PAR_REF = re.compile(
     rf"(?<![\d:/.])(?<!§\s)(?<!§)(?:(?P<kap>{DES})\s?kap\.?\s?)?(?P<pars>{DES}(?:{SEP}{DES})*)\s?§§?(?:\s{STY})?")
 STY_ONLY = re.compile(rf"(?<!§\s)(?<![a-zåäö])(?P<st0>{ORDRE}(?:{SEP}{ORDRE})*)\s(?:stycket|styckena)"
                       rf"(?:\s(?P<pk0>\d+(?:{SEP}\d+)*)(?![\d§]|\s?kap|\s?§))?")
-ACT_REF = re.compile(r"(?<![A-ZÅÄÖ])\b(?P<w>[a-zåäö][a-zåäö-]*(?:\s+och\s+[a-zåäö-]+)?)\s\((?P<sfs>\d{4}:\d+)\)")
+ACT_REF = re.compile(r"(?<![A-ZÅÄÖ])\b(?P<w>[a-zåäö][a-zåäö-]*-\s+och\s+[a-zåäö-]+|[a-zåäö][a-zåäö-]*)\s\((?P<sfs>\d{4}:\d+)\)")
 NAMED = {
     "brottsbalken": "1962:700", "rättegångsbalken": "1942:740", "föräldrabalken": "1949:381",
     "ärvdabalken": "1958:637", "jordabalken": "1970:994", "äktenskapsbalken": "1987:230",
@@ -53,7 +53,7 @@ GENERIC_LAW = {
 }
 TAIL_INTERNAL = re.compile(r"^\s*(?:i\s+|av\s+)?(?:denna|detta)\s+(?:lag|förordning|balk|kungörelse|grundlag|ordning|"
                            r"stadga|instruktion|reglemente|kapitel|förordnings?|tillkännagivande)\b")
-TAIL_NAMED = re.compile(r"^\s*(?:i\s+|av\s+)?(?P<name>[a-zåäö-]+(?:\s+och\s+[a-zåäö-]+)?)(?:\s\((?P<sfs>\d{4}:\d+)\))?")
+TAIL_NAMED = re.compile(r"^\s*(?:i\s+|av\s+)?(?P<name>[a-zåäö-]+-\s+och\s+[a-zåäö-]+|[a-zåäö-]+)(?:\s\((?P<sfs>\d{4}:\d+)\))?")
 TAIL_AMBIG = re.compile(r"^\s*(?:i\s+|av\s+)?(?:den|dess|samma|nämnda|sistnämnda|förstnämnda|förutnämnda|denne|"
                         r"nya|gamla|ofvanberörda|af|bilaga|bilagan|artikel|tidigare|äldre|sådan|motsvarande|lagen|förordningen|kungörelsen|"
                         r"Europaparlamentets|rådets|kommissionens|konventionen|avtalet|protokollet|direktivet)\b")
@@ -222,7 +222,7 @@ def main():
                         if k >= 0 and chain_end[k] == chain_end[mi]:
                             kap = des(ms[k].group("kap"))
                     before = text[max(0, m.start() - 70):m.start()]
-                    if re.search(r"[a-zåäö](?:lagens|balkens|förordningens|formens|ordningens)\b|\(\d{4}:\d+\)[^.]{0,40}$", before, re.I) \
+                    if re.search(r"[a-zåäö](?:lagens|balkens|förordningens|formens|ordningens)\b|\(\d{4}:\d+\)[^.]{0,65}$", before, re.I) \
                             and not TAIL_INTERNAL.match(tail):
                         stats["skip_act_named_before"] += 1
                         continue

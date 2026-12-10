@@ -141,8 +141,9 @@
         <p>The Swedish statute book (SFS) with every cross-reference checked by Lean’s kernel. Browse the references that still point at repealed law, see what cites an act, and compare statutory definitions.</p>
       </div>
       <div class="header-links">
-        <a class="primary" href="graph/">Graph</a>
+        <a class="primary" href="graph/">3D Graph</a>
         <a href="https://github.com/GustavFredrikson/lean-swedish-law" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/EFFECTS.md" target="_blank" rel="noopener">Effects</a>
         <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPORT.md" target="_blank" rel="noopener">Report</a>
         <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPRODUCE.md" target="_blank" rel="noopener">Reproduce</a>
       </div>
@@ -159,7 +160,8 @@
 
 <nav class="tabs">
   <div class="container tabs-inner">
-    <button class="tab-btn active" data-tab="faults">Faults</button>
+    <button class="tab-btn active" data-tab="findings">Verified findings</button>
+    <button class="tab-btn" data-tab="faults">Faults</button>
     <button class="tab-btn" data-tab="impact">What cites an act</button>
     <button class="tab-btn" data-tab="defs">Definitions</button>
     <button class="tab-btn" data-tab="about">Method</button>
@@ -167,8 +169,64 @@
 </nav>
 
 <main class="container">
+  <!-- TAB 0: VERIFIED FINDINGS -->
+  <section id="tab-findings" class="panel active">
+    <div class="card">
+      <div class="def-card-head">
+        <h2 style="margin:0;">Hand-checked findings</h2>
+        <span class="tag tag-ok">Fixed rules + Lean 4 · No LLMs</span>
+      </div>
+      <p class="subtext" style="margin:6px 0 18px;">Concrete statutory defects surfaced by this repository and checked against consolidated text on riksdagen.se and SFSR. None of these is legal advice or a claim that a rule is automatically void.</p>
+
+      <div class="def-card">
+        <div class="def-card-head">
+          <div><strong>Inkomstskattelagen (1999:1229)</strong> <span class="mono">67 kap. 7–8 §§</span></div>
+          <span class="tag tag-ok">Confirmed by Finansdepartementet (9 Dec 2026)</span>
+        </div>
+        <p style="margin:8px 0 6px;font-size:15px;">Two arithmetic kinks in <em>jobbskatteavdraget</em> proved in Lean 4: at <span class="mono">8.08 × PBB</span> (under 66) earning 100 SEK more lowers the credit by 13 SEK; at <span class="mono">5.24 × PBB</span> (66+) earning 100 SEK more lowers it by 59 SEK. Reported to the Ministry of Finance, which replied that the kinks appear correct and could have been avoided, and that it will bear them in mind if these paragraphs are amended.</p>
+        <div class="subtext"><a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/SweLaw/Rules/Inkomstskattelagen.lean" target="_blank" rel="noopener">SweLaw/Rules/Inkomstskattelagen.lean</a></div>
+      </div>
+
+      <div class="def-card">
+        <div class="def-card-head">
+          <div><strong>Lag (2007:979) om åtgärder för att förhindra vissa särskilt allvarliga brott</strong> <span class="mono">1 c, 1 e, 1 g §§</span></div>
+          <span class="tag tag-live">Coercive measures · Repealed act</span>
+        </div>
+        <p style="margin:8px 0 6px;font-size:15px;">Preventive secret room wiretapping (<em>hemlig rumsavlyssning</em>) and coercive measures against children under 15 still cite <em>grovt vapenbrott</em> in the repealed <em>vapenlagen (1996:67)</em>. The June 2026 reform updated <span class="mono">1 a §</span> to <em>vapenlagen (2026:408)</em> and left these three paragraphs out, with no general redirect rule.</p>
+        <div class="subtext"><a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/EFFECTS.md" target="_blank" rel="noopener">EFFECTS.md (#2)</a></div>
+      </div>
+
+      <div class="def-card">
+        <div class="def-card-head">
+          <div><strong>Lag (1966:314) om kontinentalsockeln</strong> <span class="mono">11–12 §§</span></div>
+          <span class="tag tag-live">Criminal penalty · Renumbered §</span>
+        </div>
+        <p style="margin:8px 0 6px;font-size:15px;">The criminal penalty (<span class="mono">11 §</span>) and <em>vite</em>/stop power (<span class="mono">12 §</span>) cite conditions set under <span class="mono">4 eller 4 a §</span>. SFS 2026:401 (1 July 2026) renumbered the power to add later conditions to <span class="mono">4 b §</span> without updating <span class="mono">11–12 §§</span>.</p>
+        <div class="subtext"><a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/EFFECTS.md" target="_blank" rel="noopener">EFFECTS.md (#1)</a></div>
+      </div>
+
+      <div class="def-card">
+        <div class="def-card-head">
+          <div><strong>Skollagen (2010:800)</strong> <span class="mono">6 a kap. 8 §</span></div>
+          <span class="tag tag-live">Weapon seizure · Repealed act</span>
+        </div>
+        <p style="margin:8px 0 6px;font-size:15px;">The head teacher's duty to report confiscated items to police and power to hold them past four days still cites <span class="mono">9 kap. 5 §</span> of the repealed <em>vapenlagen (1996:67)</em>.</p>
+        <div class="subtext"><a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/EFFECTS.md" target="_blank" rel="noopener">EFFECTS.md (#3)</a></div>
+      </div>
+
+      <div class="def-card">
+        <div class="def-card-head">
+          <div><strong>Stated legal basis of förordningar</strong> <span class="mono">2019:383 · 2025:813 · 2008:834 · 2021:808 · 2014:21</span></div>
+          <span class="tag tag-gold">Transparency / drafting defects</span>
+        </div>
+        <p style="margin:8px 0 6px;font-size:15px;"><em>Förordning (2019:383)</em> omits its criminal traffic fines (<span class="mono">12 kap. 1–4 §§</span>) from the statutory delegation list, placing them under <span class="mono">8 kap. 7 § RF</span>. Four environmental/energy ordinances (<span class="mono">2025:813</span>, <span class="mono">2008:834</span>, <span class="mono">2021:808</span>, <span class="mono">2014:21</span>) cite delegation paragraphs moved or replaced in 2019–2026. Separate audit also inventories 2 pre-1974 ordinances still prescribing prison (<span class="mono">1956:413</span>, <span class="mono">1958:272</span>) and 21 orphaned ordinances without a stated basis.</p>
+        <div class="subtext"><a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/BEMYNDIGANDE.md" target="_blank" rel="noopener">BEMYNDIGANDE.md</a> · <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/CONSTITUTIONAL_AUDIT.md" target="_blank" rel="noopener">CONSTITUTIONAL_AUDIT.md</a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- TAB 1: FAULTS -->
-  <section id="tab-faults" class="panel active">
+  <section id="tab-faults" class="panel">
     <div class="card">
       <div class="controls">
         <input type="search" id="f-search" class="search-grow" placeholder="Search SFS number, title or quoted words">
@@ -261,7 +319,7 @@
   <section id="tab-about" class="panel">
     <div class="card">
       <h2 style="margin-top:0;">Where the proved faults sit</h2>
-      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>922</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>, <span class="mono">tools/redirects.py</span>) then separate live law from redirected, spent, transitional, historical, and treaty provisions. These are reference anomalies, not proven legal contradictions.</p>
+      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong id="m-faults">—</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>, <span class="mono">tools/redirects.py</span>) then separate live law from redirected, spent, transitional, historical, and treaty provisions. These are reference anomalies, not proven legal contradictions.</p>
       <div id="about-bars"></div>
     </div>
 
@@ -269,9 +327,9 @@
       <div class="card">
         <h3 style="margin-top:0;">What Lean proves, and what the rules do</h3>
         <ul style="padding-left:18px;font-size:15px;">
-          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (85,040), every fault (922), and every definition (2,296) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (<span id="m-refs">—</span>), every fault (<span id="m-faults-2">—</span>), and every definition (<span id="m-defs">—</span>) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
           <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace, so none is left out silently.</li>
-          <li><strong>Measured reading accuracy:</strong> In a fresh random sample of 50 live faults (checked by an AI assistant against the source text, not reviewed by a lawyer), the rules read the reference right in <strong>50/50</strong>. Only <strong>25/50</strong> were defects a drafter should fix; the rest name older law on purpose, for old cases. See <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPORT.md" target="_blank" rel="noopener">REPORT.md</a>.</li>
+          <li><strong>Measured regex accuracy:</strong> In a random sample of 50 live faults (Sample D in <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPORT.md" target="_blank" rel="noopener">REPORT.md</a>, not lawyer-reviewed), the fixed rules read the citation right in <strong>50/50</strong>. Only <strong>25/50</strong> were defects a drafter should fix; the rest name older law on purpose, for old cases.</li>
           <li><strong>No language model in the pipeline:</strong> deterministic Python and the Lean 4.35 core library.</li>
         </ul>
       </div>
@@ -322,6 +380,10 @@ fetch("data/summary.json").then(r => r.json()).then(s => {
   document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
   document.getElementById("kpi-defs").textContent = fmt(s.definitions_proved);
   document.getElementById("kpi-multi-defs").textContent = fmt(s.multi_act_defined_terms);
+  document.getElementById("m-faults").textContent = fmt(s.faults);
+  document.getElementById("m-faults-2").textContent = fmt(s.faults);
+  document.getElementById("m-refs").textContent = fmt(s.references_proved_ok);
+  document.getElementById("m-defs").textContent = fmt(s.definitions_proved);
   renderAbout();
 });
 

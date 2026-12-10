@@ -205,7 +205,7 @@ Random samples of live faults were checked by an AI assistant reading the source
   old cases are not, which is why half of the live list is legacy. Skolförordningen's references to skollagen 9 kap.
   (förskoleklassen, repealed 1 July 2026 but applied until 30 June 2028) are an example that stays in the live list.
 - **Little reading of meaning.** The definitions layer (`SweLaw/D`) captures where terms are defined. The hand-written
-  Rules layer (`SweLaw/Rules`) encodes some rules of 17 statutes, but Lean only checks the encoding, not that it matches
+  Rules layer (`SweLaw/Rules`) encodes some rules of two statutes (inkomstskattelagen, semesterlagen), but Lean only checks the encoding, not that it matches
   the statute. There is no general encoding of obligations, permissions, or logical contradictions.
 
 ## Credit
