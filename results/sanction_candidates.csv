@@ -109,7 +109,7 @@ a) mord, människorov eller grov allmänfarlig ödeläggelse enligt 3 kap. 1 §,
 b) synnerligen grovt narkotikabrott enligt 3 § andra stycket narkotikastrafflagen (1968:64),
 
 c) grovt vapenbrott eller synnerlige"
-penalty,actInactive,2007:979,Lag (2007:979) om åtgärder för att förhindra vissa särskilt allvarliga brott,1g,st-1,9 kap. 1 a § andra stycket vapenlagen (1996:67),1996:67,Vapenlag (1996:67),,,sfs,"Ett tillstånd till hemlig rumsavlyssning enligt 27 kap. 20 d § första stycket rättegångsbalken avseende någon som inte har fyllt 15 år får, utöver vad som anges i 1 f §, beviljas om
+penalty,actInactive,2007:979,Lag (2007:979) om åtgärder för att förhindra vissa särskilt allvarliga brott,1g,st-1,vapenlagen (1996:67),1996:67,Vapenlag (1996:67),,,act,"Ett tillstånd till hemlig rumsavlyssning enligt 27 kap. 20 d § första stycket rättegångsbalken avseende någon som inte har fyllt 15 år får, utöver vad som anges i 1 f §, beviljas om
 
 1. det med hänsyn till omständigheterna finns en påtaglig risk för att det inom en organisation eller grupp kommer att utövas brottslig verksamhet som innefattar
 
@@ -140,7 +140,6 @@ penalty,noArt,1974:1065,Lag (1974:1065) om visst stöldgods m.m.,1,st-1,7 §,197
 4. egendom som har varit föremål för brott som avses i 9 kap. 6 a § brottsbalken, och
 
 5. egendom som har varit föremål f"
-penalty,noArt,1991:1559,Lag (1991:1559) med föreskrifter på tryckfrihetsförordningens och yttrandefrihetsgrundlagens områden,3:30,st-1,1 kap. 5 §,1991:1559,Lag (1991:1559) med föreskrifter på tryckfrihetsförordningens och yttrandefrihetsgrundlagens områden,1:5,,internal?,Till böter eller fängelse i högst ett år döms den som uppsåtligen eller av oaktsamhet bryter mot det som i detta kapitel föreskrivs om skyldighet att anteckna eller anmäla utgivare. Detsamma gäller den som bedriver verksamhet med utgivningsbevis enligt 1 kap. 5 § yttrandefrihetsgrundlagen och som uppsåtligen eller av oaktsamhet vid behov inte anmäler ny utgivare.
 penalty,noArt,1994:1220,Stiftelselag (1994:1220),11:2,st-6,5 och 6 §§,1994:1220,Stiftelselag (1994:1220),11:5,,internal?,"5 kap. (skadestånd och straff): 1-3 §§, 4 § första-tredje styckena samt 5 och 6 §§,"
 penalty,noArt,1994:1220,Stiftelselag (1994:1220),11:2,st-6,5 och 6 §§,1994:1220,Stiftelselag (1994:1220),11:6,,internal?,"5 kap. (skadestånd och straff): 1-3 §§, 4 § första-tredje styckena samt 5 och 6 §§,"
 penalty,noArt,1994:1220,Stiftelselag (1994:1220),11:4,st-6,5 och 6 §§,1994:1220,Stiftelselag (1994:1220),11:5,,internal?,"5 kap. (skadestånd och straff): 1-3 §§, 4 § första stycket 1-4, andra och tredje styckena samt 5 och 6 §§,"
@@ -156,102 +155,8 @@ sanction;appeal,noArt,1998:506,Lag (1998:506) om flyttning och kontroll av vissa
 3. verkställighet i 68 kap. 1 §, och
 
 4. indrivning i 70 kap."
-sanction,noArt,1999:158,Lag (1999:158) om investerarskydd,20,st-3,29-36 §§,1999:158,Lag (1999:158) om investerarskydd,36,,internal?,"Om information som anges i första eller andra stycket inte lämnas ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
 penalty;appeal,noArt,2002:1086,Förordning (2002:1086) om utsättning av genetiskt modifierade organismer i miljön,5:10,st-1,19 kap. 1 §,2002:1086,Förordning (2002:1086) om utsättning av genetiskt modifierade organismer i miljön,19:1,,internal?,I 19 kap. 1 § och 29 kap. miljöbalken finns bestämmelser om överklagande samt straff och förverkande.
-sanction,noArt,2002:562,Lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster,15,st-1,29-36 §§,2002:562,Lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster,29,,internal?,"Om en tjänsteleverantör inte ger information i enlighet med 8 och 9 samt 11-13 §§ eller inte tillhandahåller tekniska hjälpmedel enligt 10 § ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2002:562,Lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster,15,st-1,29-36 §§,2002:562,Lag (2002:562) om elektronisk handel och andra informationssamhällets tjänster,36,,internal?,"Om en tjänsteleverantör inte ger information i enlighet med 8 och 9 samt 11-13 §§ eller inte tillhandahåller tekniska hjälpmedel enligt 10 § ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-1,12 kap. 41 §,2002:93,Lag (2002:93) om kooperativ hyresrätt,12:41,,internal?,"I stället för vad som sägs i 12 kap. 42 § första stycket 4 och 7 jordabalken gäller att en kooperativ hyresrätt är förverkad, om
-
-1. lägenheten används i strid med 8 § eller 12 kap. 41 § jordabalken och hyresgästen inte efter tillsägelse vidtar rättelse utan dröjsmål,
-
-2. tillträde till lägenheten vägras i strid med 10 § eller 12 kap. 26 § fjärde stycket jordabalken och hyresgästen inte kan visa någon giltig ursäkt."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-1,12 kap. 26 § fjärde stycket,2002:93,Lag (2002:93) om kooperativ hyresrätt,12:26,,internal?,"I stället för vad som sägs i 12 kap. 42 § första stycket 4 och 7 jordabalken gäller att en kooperativ hyresrätt är förverkad, om
-
-1. lägenheten används i strid med 8 § eller 12 kap. 41 § jordabalken och hyresgästen inte efter tillsägelse vidtar rättelse utan dröjsmål,
-
-2. tillträde till lägenheten vägras i strid med 10 § eller 12 kap. 26 § fjärde stycket jordabalken och hyresgästen inte kan visa någon giltig ursäkt."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:32,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:33,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:34,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:35,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:36,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,"12 kap. 32, 33, 34, 35, 36 eller 37 §",2002:93,Lag (2002:93) om kooperativ hyresrätt,12:37,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-penalty,noArt,2002:93,Lag (2002:93) om kooperativ hyresrätt,3:11,st-2,47 § andra stycket,2002:93,Lag (2002:93) om kooperativ hyresrätt,12:47,,internal?,"En kooperativ hyresrätt är också förverkad och föreningen berättigad att säga upp hyresavtalet att upphöra i förtid, om
-
-1. hyresgästen åsidosätter en i föreningens stadgar föreskriven skyldighet som går utöver hans eller hennes skyldigheter enligt denna lag och det måste anses vara av synnerlig vikt för föreningen att skyldigheten fullgörs, eller
-
-2. hyresgästen har förvärvat hyresrätten på sätt som anges i 12 kap. 32, 33, 34, 35, 36 eller 37 § eller 47 § andra stycket jordabalken och hyresgästen inte efter tillsägelse utan dröjsmål ansöker om medlemskap i föreningen."
-sanction,noArt,2005:104,Försäkringsavtalslag (2005:104),10:10,st-1,29-36 §§,2005:104,Försäkringsavtalslag (2005:104),10:29,,internal?,"Om ett försäkringsbolag vid försäkring som tecknas av en konsument eller ett dödsbo inte lämnar information enligt detta kapitel ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2005:104,Försäkringsavtalslag (2005:104),10:10,st-1,29-36 §§,2005:104,Försäkringsavtalslag (2005:104),10:36,,internal?,"Om ett försäkringsbolag vid försäkring som tecknas av en konsument eller ett dödsbo inte lämnar information enligt detta kapitel ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2005:104,Försäkringsavtalslag (2005:104),2:9,st-1,29-36 §§,2005:104,Försäkringsavtalslag (2005:104),2:29,,internal?,"Om ett försäkringsbolag inte lämnar information enligt detta kapitel ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2005:104,Försäkringsavtalslag (2005:104),2:9,st-1,29-36 §§,2005:104,Försäkringsavtalslag (2005:104),2:36,,internal?,"Om ett försäkringsbolag inte lämnar information enligt detta kapitel ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-penalty,noArt,2005:500,Lag (2005:500) om erkännande och verkställighet av frysningsbeslut i vissa fall,2:1,st-2,36 kap. 6 §,2005:500,Lag (2005:500) om erkännande och verkställighet av frysningsbeslut i vissa fall,36:6,,internal?,"Åklagaren får, under de förutsättningar som anges i 27 kap. 1 § tredje stycket och 17 a § andra stycket rättegångsbalken, besluta om kopiering av handlingar som skäligen kan antas ha betydelse för utredning om brott eller om utvidgat förverkande enligt 36 kap. 6 § brottsbalken och som kan antas komma att påträffas i en annan medlemsstat i Europeiska unionen, trots att handlingarna inte är tillgängliga vid beslutet."
 sanction,noArt,2007:90,Vägmärkesförordning (2007:90),1:6,st-2,41 §,2007:90,Vägmärkesförordning (2007:90),1:41,,internal?,"Ansvarig Plats Ansvaret gäller
-
-1. Kommunen a) På väg inom I andra fall än enligt
-
-tättbebyggt område 2 a, 2 c och 7-10.
-
-som inte är enskild
-
-och på sådan väg
-
-utom tättbebyggt
-
-område där kommunen
-
-är väghållare
-
-b) På enskild väg Hastighetsbegränsningar,
-
-inom tättbebyggt föreskrifter enligt 41 §
-
-område och på sådan väglagen (1971:948),
-
-väg utom tättbebyggt andra lokala
-
-område där kommunen trafikföreskrifter
-
-är väghållare enligt 10 kap. 1 §
-
-trafikförordningen
-
-(1998:1276) än sådana
-
-som endast får meddelas
-
-efter medgivande av
-
-vägens ägare samt
-
-trafiksignaler och
-
-andra anordningar f"
-sanction,noArt,2007:90,Vägmärkesförordning (2007:90),1:6,st-2,10 kap. 14 §,2007:90,Vägmärkesförordning (2007:90),10:14,,internal?,"Ansvarig Plats Ansvaret gäller
 
 1. Kommunen a) På väg inom I andra fall än enligt
 
@@ -333,135 +238,6 @@ vägens ägare samt
 trafiksignaler och
 
 andra anordningar f"
-sanction,noArt,2007:90,Vägmärkesförordning (2007:90),1:6,st-2,10 kap. 14 §,2007:90,Vägmärkesförordning (2007:90),10:14,,internal?,"Ansvarig Plats Ansvaret gäller
-
-1. Kommunen a) På väg inom I andra fall än enligt
-
-tättbebyggt område 2 a, 2 c och 7-10.
-
-som inte är enskild
-
-och på sådan väg
-
-utom tättbebyggt
-
-område där kommunen
-
-är väghållare
-
-b) På enskild väg Hastighetsbegränsningar,
-
-inom tättbebyggt föreskrifter enligt 41 §
-
-område och på sådan väglagen (1971:948),
-
-väg utom tättbebyggt andra lokala
-
-område där kommunen trafikföreskrifter
-
-är väghållare enligt 10 kap. 1 §
-
-trafikförordningen
-
-(1998:1276) än sådana
-
-som endast får meddelas
-
-efter medgivande av
-
-vägens ägare samt
-
-trafiksignaler och
-
-andra anordningar f"
-sanction,noArt,2007:90,Vägmärkesförordning (2007:90),1:6,st-2,10 kap. 14 §,2007:90,Vägmärkesförordning (2007:90),10:14,,internal?,"Ansvarig Plats Ansvaret gäller
-
-1. Kommunen a) På väg inom I andra fall än enligt
-
-tättbebyggt område 2 a, 2 c och 7-10.
-
-som inte är enskild
-
-och på sådan väg
-
-utom tättbebyggt
-
-område där kommunen
-
-är väghållare
-
-b) På enskild väg Hastighetsbegränsningar,
-
-inom tättbebyggt föreskrifter enligt 41 §
-
-område och på sådan väglagen (1971:948),
-
-väg utom tättbebyggt andra lokala
-
-område där kommunen trafikföreskrifter
-
-är väghållare enligt 10 kap. 1 §
-
-trafikförordningen
-
-(1998:1276) än sådana
-
-som endast får meddelas
-
-efter medgivande av
-
-vägens ägare samt
-
-trafiksignaler och
-
-andra anordningar f"
-sanction,noArt,2007:90,Vägmärkesförordning (2007:90),1:6,st-2,10 kap. 14 §,2007:90,Vägmärkesförordning (2007:90),10:14,,internal?,"Ansvarig Plats Ansvaret gäller
-
-1. Kommunen a) På väg inom I andra fall än enligt
-
-tättbebyggt område 2 a, 2 c och 7-10.
-
-som inte är enskild
-
-och på sådan väg
-
-utom tättbebyggt
-
-område där kommunen
-
-är väghållare
-
-b) På enskild väg Hastighetsbegränsningar,
-
-inom tättbebyggt föreskrifter enligt 41 §
-
-område och på sådan väglagen (1971:948),
-
-väg utom tättbebyggt andra lokala
-
-område där kommunen trafikföreskrifter
-
-är väghållare enligt 10 kap. 1 §
-
-trafikförordningen
-
-(1998:1276) än sådana
-
-som endast får meddelas
-
-efter medgivande av
-
-vägens ägare samt
-
-trafiksignaler och
-
-andra anordningar f"
-sanction,noArt,2009:1079,Lag (2009:1079) om tjänster på den inre marknaden,18,st-1,29-36 §§,2009:1079,Lag (2009:1079) om tjänster på den inre marknaden,29,,internal?,"Om en tjänsteleverantör inte lämnar information i enlighet med 16 och 17 §§ ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2009:1079,Lag (2009:1079) om tjänster på den inre marknaden,18,st-1,29-36 §§,2009:1079,Lag (2009:1079) om tjänster på den inre marknaden,36,,internal?,"Om en tjänsteleverantör inte lämnar information i enlighet med 16 och 17 §§ ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2010:751,Lag (2010:751) om betaltjänster,4:21,st-1,29-36 §§,2010:751,Lag (2010:751) om betaltjänster,4:29,,internal?,"Om information inte lämnas i enlighet med 3-6, 10-13 och 19 §§, ska även marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2010:751,Lag (2010:751) om betaltjänster,4:21,st-1,29-36 §§,2010:751,Lag (2010:751) om betaltjänster,4:36,,internal?,"Om information inte lämnas i enlighet med 3-6, 10-13 och 19 §§, ska även marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2010:751,Lag (2010:751) om betaltjänster,4a:5b,st-1,29-36 §§,2010:751,Lag (2010:751) om betaltjänster,4a:29,,internal?,"Om information inte lämnas i enlighet med 4 b, 5 och 5 a §§ ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Vid tillämpningen av 10 § tredje stycket den lagen ska sådan information anses vara väsentlig."
-sanction,noArt,2010:751,Lag (2010:751) om betaltjänster,4a:5b,st-1,29-36 §§,2010:751,Lag (2010:751) om betaltjänster,4a:36,,internal?,"Om information inte lämnas i enlighet med 4 b, 5 och 5 a §§ ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Vid tillämpningen av 10 § tredje stycket den lagen ska sådan information anses vara väsentlig."
 penalty,noArt,2011:1261,Skatteförfarandeförordning (2011:1261),18:8,st-1,10 kap. 5 b §,2011:1261,Skatteförfarandeförordning (2011:1261),10:5b,,internal?,"Skatteverket ska, utöver vad som följer av 17 § skattebrottslagen (1971:69), göra en anmälan till åklagare så snart det finns anledning att anta att någon har gjort sig skyldig till
 
 1. brott enligt 30 kap. 1 § första stycket 4 aktiebolagslagen (2005:551),
@@ -473,20 +249,6 @@ penalty,noArt,2011:1261,Skatteförfarandeförordning (2011:1261),18:8,st-1,10 ka
 4. bokföringsbrott eller grovt bokföringsbrott enligt 11 kap. 5 § brottsbalken,
 
 5. brott enligt 9 kap. 1-3 och 11 §§ brottsbalken, om gärninge"
-sanction,noArt,2011:1261,Skatteförfarandeförordning (2011:1261),19:6,st-1,49 kap. 10 a § andra stycket,2011:1261,Skatteförfarandeförordning (2011:1261),49:10a,,internal?,"Åklagare ska i fråga om en felaktighet eller passivitet som kan leda till skattetillägg underrätta Skatteverket om att
-
-1. en sådan förundersökning om brott som avses i 49 kap. 10 a § första stycket skatteförfarandelagen (2011:1244) har inletts, om förundersökningen har inletts av någon annan anledning än efter en anmälan om brott av Skatteverket enligt 17 § skattebrottslagen (1971:69),
-
-2. felaktigheten eller passiviteten inte längre är föremål för en sådan utredning om brott som avses i 49 kap. 10 a § andra stycket skatteförfarandelagen och inte har prövats slutligt, och
-
-3. felaktigheten el"
-sanction,noArt,2011:1268,Lag (2011:1268) om investeringssparkonto,32,st-1,29-36 §§,2011:1268,Lag (2011:1268) om investeringssparkonto,36,,internal?,"Om information enligt 30 eller 31 § inte lämnas ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2015:671,Lag (2015:671) om alternativ tvistlösning i konsumentförhållanden,13,st-1,29-36 §§,2015:671,Lag (2015:671) om alternativ tvistlösning i konsumentförhållanden,29,,internal?,"Om näringsidkaren inte ger information i enlighet med 10 eller 11 § eller artikel 14 i EU:s tvistlösningsförordning, i den ursprungliga lydelsen, ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2015:671,Lag (2015:671) om alternativ tvistlösning i konsumentförhållanden,13,st-1,29-36 §§,2015:671,Lag (2015:671) om alternativ tvistlösning i konsumentförhållanden,36,,internal?,"Om näringsidkaren inte ger information i enlighet med 10 eller 11 § eller artikel 14 i EU:s tvistlösningsförordning, i den ursprungliga lydelsen, ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2016:415,Lag (2016:415) om förmedlingsavgifter för kortbaserade betalningstransaktioner,3,st-1,29-36 §§,2016:415,Lag (2016:415) om förmedlingsavgifter för kortbaserade betalningstransaktioner,29,,internal?,"Om information inte tillhandahålls i enlighet med artikel 10.4 i förordning (EU) nr 2015/751, ska marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2016:415,Lag (2016:415) om förmedlingsavgifter för kortbaserade betalningstransaktioner,3,st-1,29-36 §§,2016:415,Lag (2016:415) om förmedlingsavgifter för kortbaserade betalningstransaktioner,36,,internal?,"Om information inte tillhandahålls i enlighet med artikel 10.4 i förordning (EU) nr 2015/751, ska marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2017:317,Lag (2017:317) med kompletterande bestämmelser till EU:s förordning om faktablad för Priip-produkter,2,st-1,29-36 §§,2017:317,Lag (2017:317) med kompletterande bestämmelser till EU:s förordning om faktablad för Priip-produkter,29,,internal?,"Om information som enligt EU-förordningen ska framgå av faktablad och marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av förordningen ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2017:317,Lag (2017:317) med kompletterande bestämmelser till EU:s förordning om faktablad för Priip-produkter,2,st-1,29-36 §§,2017:317,Lag (2017:317) med kompletterande bestämmelser till EU:s förordning om faktablad för Priip-produkter,36,,internal?,"Om information som enligt EU-förordningen ska framgå av faktablad och marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av förordningen ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
 sanction,noArt,2018:759,Förordning (2018:759) om ekonomiska föreningar,5:5,st-1,15 kap. 1 §,2018:759,Förordning (2018:759) om ekonomiska föreningar,15:1,,internal?,"Bolagsverket ska genast underrätta föreningen när verket fattar något av följande beslut enligt lagen (2018:672) om ekonomiska föreningar:
 
 1. ett beslut i ett tillståndsärende enligt 15 kap. 1 § 2 eller 16 kap. 18 §,
@@ -564,21 +326,7 @@ sanction,noArt,2018:759,Förordning (2018:759) om ekonomiska föreningar,5:5,st-
 4. ett beslut att avregistrera en ställföreträdare eller revisor enligt 19 kap. 9 eller 9 a §, och
 
 5. ett beslut att förelägga eller döma ut vite enligt 22 kap. 3 §. Förordning (2024:1123)."
-sanction,noArt,2019:181,Lag (2019:181) med kompletterande bestämmelser till EU:s förordning om gränsöverskridande paketleveranstjänster,9,st-1,29-36 §§,2019:181,Lag (2019:181) med kompletterande bestämmelser till EU:s förordning om gränsöverskridande paketleveranstjänster,29,,internal?,"Om en näringsidkare inte tillhandahåller information till konsumenter i enlighet med artikel 7 i EU-förordningen, ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
-sanction,noArt,2019:181,Lag (2019:181) med kompletterande bestämmelser till EU:s förordning om gränsöverskridande paketleveranstjänster,9,st-1,29-36 §§,2019:181,Lag (2019:181) med kompletterande bestämmelser till EU:s förordning om gränsöverskridande paketleveranstjänster,36,,internal?,"Om en näringsidkare inte tillhandahåller information till konsumenter i enlighet med artikel 7 i EU-förordningen, ska marknadsföringslagen (2008:486) tillämpas, med undantag av bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket marknadsföringslagen."
 sanction,noArt,2021:583,Förordning (2021:583) om förbud mot otillbörliga handelsmetoder vid köp av jordbruks- och livsmedelsprodukter,7,st-1,19 § första stycket,2021:583,Förordning (2021:583) om förbud mot otillbörliga handelsmetoder vid köp av jordbruks- och livsmedelsprodukter,19,,internal?,Konkurrensverket ska offentliggöra beslut om förelägganden enligt 19 § första stycket och sanktionsavgift enligt 20 § lagen (2021:579) om förbud mot otillbörliga handelsmetoder vid köp av jordbruks- och livsmedelsprodukter.
-sanction,noArt,2021:899,Lag (2021:899) med kompletterande bestämmelser till EU:s förordning om gräsrotsfinansiering,1:4,st-1,29-36 §§,2021:899,Lag (2021:899) med kompletterande bestämmelser till EU:s förordning om gräsrotsfinansiering,1:29,,internal?,"Om marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av EU-förordningen, ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Detsamma gäller i fråga om information som ska lämnas
-
-1. till kunder enligt artikel 19 i EU-förordningen, och
-
-2. i investeringsfaktablad enligt artikel 23 eller 24 i EU- förordningen."
-sanction,noArt,2021:899,Lag (2021:899) med kompletterande bestämmelser till EU:s förordning om gräsrotsfinansiering,1:4,st-1,29-36 §§,2021:899,Lag (2021:899) med kompletterande bestämmelser till EU:s förordning om gräsrotsfinansiering,1:36,,internal?,"Om marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av EU-förordningen, ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Detsamma gäller i fråga om information som ska lämnas
-
-1. till kunder enligt artikel 19 i EU-förordningen, och
-
-2. i investeringsfaktablad enligt artikel 23 eller 24 i EU- förordningen."
-sanction,noArt,2022:1746,Lag (2022:1746) med kompletterande bestämmelser till EU:s förordning om en paneuropeisk privat pensionsprodukt (PEPP-produkt),2:2,st-1,29-36 §§,2022:1746,Lag (2022:1746) med kompletterande bestämmelser till EU:s förordning om en paneuropeisk privat pensionsprodukt (PEPP-produkt),2:29,,internal?,"Om information som enligt EU-förordningen ska framgå av PEPP-faktablad och marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av förordningen ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
-sanction,noArt,2022:1746,Lag (2022:1746) med kompletterande bestämmelser till EU:s förordning om en paneuropeisk privat pensionsprodukt (PEPP-produkt),2:2,st-1,29-36 §§,2022:1746,Lag (2022:1746) med kompletterande bestämmelser till EU:s förordning om en paneuropeisk privat pensionsprodukt (PEPP-produkt),2:36,,internal?,"Om information som enligt EU-förordningen ska framgå av PEPP-faktablad och marknadsföringsmaterial inte tillhandahålls på det sätt och i den form som följer av förordningen ska även marknadsföringslagen (2008:486) tillämpas, med undantag för bestämmelserna i 29-36 §§ om marknadsstörningsavgift. Sådan information ska anses vara väsentlig enligt 10 § tredje stycket den lagen."
 penalty,noArt,2024:782,Lag (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot,6:5,st-2,23 kap. 9 a §,2024:782,Lag (2024:782) om förfarandet vid förverkande av egendom och åläggande av företagsbot,23:9a,,internal?,"I en utredning om förverkande som har koppling till ett brott får tvångsmedel enligt 23 kap. 6 a, 7 och 9 §§ rättegångsbalken, beslag enligt 27 kap. rättegångsbalken och kroppsvisitation och husrannsakan enligt 28 kap. rättegångsbalken användas mot någon som inte är misstänkt för brottet och som inte har fyllt 15 år. Om det finns särskilda skäl får även penningbeslag, kvarstad, förvar, åtgärder för biometrisk autentisering och genomsökning på distans enligt 23 kap. 9 a §, 26, 27 och 28 kap. rättegångsbalken användas mot den unge."
 penalty,noArt,2026:252,Lag (2026:252) om verkställighet av säkerhetsförvaring,1:3,st-1,10 kap. 2 och 3 §§,2026:252,Lag (2026:252) om verkställighet av säkerhetsförvaring,10:2,,internal?,"Vid verkställighet av säkerhetsförvaring ska följande bestämmelser i fängelselagen (2010:610) tillämpas:
 
