@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Each GitHub release carries a CITATION.cff with its version and release date."
+title: "Lean Swedish Law"
+abstract: "Swedish statutes (SFS) in Lean 4: structure, cross-references and machine-checked faults"
+authors:
+  - family-names: Fredrikson
+    given-names: Gustav
+license: CC0-1.0
+repository-code: "https://github.com/GustavFredrikson/lean-swedish-law"
+type: software

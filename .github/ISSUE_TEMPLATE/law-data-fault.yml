@@ -1,0 +1,32 @@
+name: Fault in the law data
+description: Report text, structure or a reference that differs from the official source.
+labels: ["law-data"]
+body:
+  - type: input
+    id: provision
+    attributes:
+      label: Act and provision
+      description: Which act and which provision (e.g. chapter/section or article).
+    validations:
+      required: true
+  - type: input
+    id: source_link
+    attributes:
+      label: Link to the official source
+      description: A link to riksdagen.se (Svensk författningssamling), e.g. https://www.riksdagen.se/sv/dokument-och-lagar/
+    validations:
+      required: true
+  - type: input
+    id: source_version
+    attributes:
+      label: Source version
+      description: The version or date of the official text you compared with, and the SOURCE_COMMIT shown in the release notes if known.
+    validations:
+      required: true
+  - type: textarea
+    id: fault
+    attributes:
+      label: What is wrong
+      description: What the repository says, and what the official source says.
+    validations:
+      required: true
