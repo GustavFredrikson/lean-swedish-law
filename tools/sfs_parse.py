@@ -27,7 +27,8 @@ STATUS = {"in force": "inForce", "in force (repeal set)": "inForce", "repealed":
           "future": "future", "never in force": "neverInForce", "undated": "future", "error": "unknown"}
 
 PAR_HEAD = re.compile(r"^(\d+\s?[a-z]?)\s§\s*(.*)$", re.S)
-DATED = re.compile(r"/(Upphör att gälla|Träder i kraft) [UI]:[0-9-]+/\s*")
+# also "/Upphör att gälla U:2028-10-01 genom lag (2024:562)./" and "//Upphör ...": 159 paragraphs carry those forms
+DATED = re.compile(r"/{1,2}(Upphör att gälla|Träder i kraft) [UI]:[0-9-]+(?: (?:genom (?:lag|förordning) \(\d{4}:\d+\)\.?|eller den tidigare dag som regeringen bestämmer))?/\s*")
 TRAILER = re.compile(r"^(Lag|Förordning|Kungörelse|Instruktion|Stadga|Reglemente|Tillkännagivande|Kungl\. Maj:ts \w+|"
                      r"Förordningen|Lagen|Cirkulär|Brev|Resolution)\s*\(\d{4}:[0-9a-z .]+\)\.?$", re.I)
 REPEALED_PAR = re.compile(r"^\d+\s?[a-z]?\s§\s+(har upphävts|Har upphävts|upphävd|Upphävd|har upphört|Har upphört)")

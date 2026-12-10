@@ -7,13 +7,13 @@ time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 Dec
 
 ## Summary
 
-- **919 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
+- **922 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
   kernel proves from the structure of the statute book that the cited act is repealed or has expired, or the cited
   paragraph "har upphävts", or the cited chapter was repealed as a whole.
-- **300 of them are in provisions that still read as live law**, spread over 211 acts in force. The other 619 are in
+- **303 of them are in provisions that still read as live law**, spread over 212 acts in force. The other 619 are in
   provisions that are spent or historical by nature, or covered by a general redirect rule. Those are kept, but
   counted apart.
-- **85,002 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
+- **85,040 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
 - **These are reference anomalies, not proven legal contradictions.** The rules read the reference right in all 50
   of a fresh random sample of live faults (95% CI 92.9–100%). But only about half of them (25 of 50, CI 37–63%) are
   defects that a drafter should fix. The rest are legacy references: they name old law on purpose, for old cases, old
@@ -22,18 +22,26 @@ time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 Dec
 
 | Where the citing provision sits | Faults | Cited act repealed or expired | Cited § or chapter repealed |
 |---|---:|---:|---:|
-| **Live law** (none of the rules below apply) | **300** | 236 | 64 |
+| **Live law** (none of the rules below apply) | **303** | 239 | 64 |
 | Redirected: a general rule makes references to the old act read as references to its successor | 20 | 20 | 0 |
 | Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 285 | 274 | 11 |
 | Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 79 | 74 | 5 |
 | Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 119 | 112 | 7 |
 | Treaty (dubbelbeskattningsavtal and other agreements, which cite the laws of their day) | 116 | 116 | 0 |
-| **All** | **919** | 832 | 87 |
+| **All** | **922** | 835 | 87 |
 
 The split is made by fixed rules on the citing act's title and text and on the redirect rules found in the statute
 book (`tools/classify.py`, `tools/redirects.py`). Lean does not prove it. The live list is
 [`results/faults_live.csv`](results/faults_live.csv). The full list, with `context` and `checks` columns, is
 [`results/faults.csv`](results/faults.csv).
+
+**Faults with effects** are in [EFFECTS.md](EFFECTS.md): references that were not updated when the provision they
+cite was renumbered or repealed in 2023–2026. Three are verified, among them a straffbud that since 1 July 2026 no longer
+covers the conditions it was written to cover (lagen (1966:314) om kontinentalsockeln 11 §), and preventive secret
+coercive measures that cite the repealed vapenlagen (1996:67).
+
+A parser fix (dated-version markers of the form "/Upphör att gälla U:... genom lag (...)./") adds 3 live faults since
+the first numbers of this release (919 / 300). Sample D below was drawn from the 300.
 
 ### What changed since v0.1.0
 
@@ -155,8 +163,8 @@ analysis of Swedish law built on consolidated texts alone will count those acts 
    rules can tell for certain which act it means. That leaves out "i den lagen", "lagen om ..." with no number, EU acts,
    lists of another act's paragraphs, repealing clauses, and any reference in a stycke that speaks of an earlier
    wording ("i dess lydelse före"). "5 § lagen (2011:1244)" counts once, as a reference to the paragraph.
-3. **Proof.** For the 85,002 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
-   punkt exists and is in force. For the 919 faults, `decide +kernel` proves from the structure that the cited thing
+3. **Proof.** For the 85,040 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
+   punkt exists and is in force. For the 922 faults, `decide +kernel` proves from the structure that the cited thing
    is not in force.
 
 A theorem proves the fault **given the reading and the source's statuses**. It does not prove that the rules read

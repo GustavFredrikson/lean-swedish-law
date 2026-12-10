@@ -21,7 +21,6 @@ import SweLaw.S.y2004
 import SweLaw.S.y2005
 import SweLaw.S.y2006
 import SweLaw.S.y2007
-import SweLaw.S.y2008
 import SweLaw.S.y2017
 import SweLaw.S.y2018
 
@@ -126,9 +125,9 @@ noncomputable def faults : List Fault := [
   ⟨"64ad0531ff03", .refToInactive, ⟨SweLaw.S.y2007.cat, 109, "sfs-2007-789", some 1, "2", "st-1", some 0⟩, "förordningen (1980:400)", .actInactive SweLaw.S.y1980.cat 37 "sfs-1980-400", "2 § SFS 2007:789 stycke 1 cites Förordning (1980:400) om ersättning vid vissa viltskador, m.m., which is repealed."⟩,
   ⟨"24f4ce385314", .refToInactive, ⟨SweLaw.S.y2007.cat, 120, "sfs-2007-833", some 0, "1", "st-2", some 5⟩, "förordningen (1991:1427)", .actInactive SweLaw.S.y1991.cat 186 "sfs-1991-1427", "1 § SFS 2007:833 stycke 2 cites Förordning (1991:1427) om tjänstepension och tjänstegrupplivförsäkring för vissa arbetstagare med icke-statlig anställning, which is repealed."⟩,
   ⟨"b76201b02a2f", .refToInactive, ⟨SweLaw.S.y2007.cat, 127, "sfs-2007-845", some 44, "29", "st-3", some 4⟩, "förordningen (2018:1939)", .actInactive SweLaw.S.y2018.cat 190 "sfs-2018-1939", "29 § SFS 2007:845 stycke 3 cites Förordning (2018:1939) om invasiva främmande arter, which is repealed."⟩,
-  ⟨"a69408153e4e", .refToInactive, ⟨SweLaw.S.y2008.cat, 129, "sfs-2008-1080", some 15, "16", "st-1", some 0⟩, "8 kap. 31 § sekretesslagen (1980:100)", .actInactive SweLaw.S.y1980.cat 14 "sfs-1980-100", "16 § SFS 2008:1080 stycke 1 cites Sekretesslag (1980:100), which is repealed."⟩,
-  ⟨"544be897ab00", .refToInactive, ⟨SweLaw.S.y2008.cat, 141, "sfs-2008-1281", some 0, "ingress", "st-1", some 0⟩, "16 § första stycket förordningen (1990:1361)", .actInactive SweLaw.S.y1990.cat 189 "sfs-1990-1361", "SFS 2008:1281 stycke 1 cites Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar, which is repealed."⟩,
-  ⟨"10a4dfdc3146", .refToInactive, ⟨SweLaw.S.y2008.cat, 147, "sfs-2008-1314", some 0, "ingress", "st-1", some 0⟩, "36 § lagen (1996:1030)", .actInactive SweLaw.S.y1996.cat 176 "sfs-1996-1030", "SFS 2008:1314 stycke 1 cites Lag (1996:1030) om underhållsstöd, which is repealed."⟩]
+  ⟨"743024ab6aec", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 3, "1c", "st-1", some 0⟩, "9 kap. 1 a § första eller andra stycket vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1c § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
+  ⟨"e7ca8fcce4ce", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 7, "1g", "st-1", some 0⟩, "9 kap. 1 a § andra stycket vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1g § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
+  ⟨"f99bee2ba9f6", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 5, "1e", "st-1", some 0⟩, "9 kap. 1 a § vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1e § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel
