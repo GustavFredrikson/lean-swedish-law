@@ -1,17 +1,2 @@
 import SweLaw.Rules.Semesterlagen
 import SweLaw.Rules.Inkomstskattelagen
-import SweLaw.Rules.LAS
-import SweLaw.Rules.Arbetstidslagen
-import SweLaw.Rules.Rantelagen
-import SweLaw.Rules.Preskriptionslagen
-import SweLaw.Rules.Distansavtalslagen
-import SweLaw.Rules.Aktiebolagslagen
-import SweLaw.Rules.Brottsbalken
-import SweLaw.Rules.Arvdabalken
-import SweLaw.Rules.Hyreslagen
-import SweLaw.Rules.Konsumentkoplagen
-import SweLaw.Rules.Foraldrapenning
-import SweLaw.Rules.Sjuklonelagen
-import SweLaw.Rules.Mervardesskattelagen
-import SweLaw.Rules.Forvaltningslagen
-import SweLaw.Rules.Upphovsratt

@@ -12,8 +12,8 @@ A second check looks for faults with real effects: references left behind when t
 repealed. See [EFFECTS.md](EFFECTS.md).
 
 Read [REPORT.md](REPORT.md) for the findings, hand-checked examples, what they mean, and how reliable they are, or browse
-the interactive [Web Explorer](https://gustavfredrikson.github.io/lean-swedish-law/) (faults, blast radius, and
-statutory definitions). The [3D graph](https://gustavfredrikson.github.io/lean-swedish-law/graph/) shows every act in
+the interactive [Web Explorer](https://gustavfredrikson.se/lean-swedish-law/) (verified findings, faults, blast radius,
+and statutory definitions). The [3D graph](https://gustavfredrikson.se/lean-swedish-law/graph/) shows every act in
 force as a point and every proved reference between two acts as a link, with the references to repealed law in red:
 search an act, click it for what it cites and what cites it, focus its neighbourhood, or find the shortest chain of
 citations between two acts.
@@ -48,7 +48,7 @@ These are kept strictly apart:
 | References | `SweLaw/R` (generated) | 85,040 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
 | Faults | `SweLaw/F` (generated) | 922 references to law that is no longer in force, each proved from the structure |
 | Definitions | `SweLaw/D` (generated) | 2,296 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,809 unique terms (244 defined across multiple acts), each proved to sit on an in-force stycke |
-| Rules | `SweLaw/Rules` (handwritten) | End-to-end Rules-as-Code pilot: [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) linked to kernel-verified `Loc` coordinates, with 13 machine-checked theorems on entitlement, ceiling rounding, leap years, monotonicity, and the 20-day rest floor |
+| Rules | `SweLaw/Rules` (handwritten) | Handwritten formalizations linked to kernel-verified `Loc` coordinates: [Inkomstskattelagen (1999:1229)](SweLaw/Rules/Inkomstskattelagen.lean) (`63:3`, `65:5`, `67:6–8`, proving two negative *jobbskatteavdrag* kinks at `8.08 × PBB` and `5.24 × PBB` — confirmed by *Finansdepartementet* on 9 Dec 2026) and [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) |
 | Time | `SweLaw/Time` (generated) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 11,437 SFS acts (`Date`, `inForceAt`, `TransitionalRule`), proved date-ordered via `decide +kernel` with historical handover theorems |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
