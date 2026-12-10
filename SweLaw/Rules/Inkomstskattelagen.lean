@@ -19,11 +19,12 @@ directly to kernel-verified `Loc` coordinates in `SweLaw.S.y1999.cat`.
    `7.88 * PBB` bracket boundary (`0.770 - 0.10 * (7.88 - 3.11) = 0.293`).
 3. **`grundavdrag_jump_at_272_pbb`**: Exhibits a taxpayer-favorable `+0.001 * PBB` upward jump
    in *grundavdrag* at `2.72 * PBB` (`0.423 + 0.20 * (2.72 - 0.99) = 0.769 < 0.770`).
-4. **`jobbskatteavdrag_cliff_at_808_pbb`** & **`net_income_cliff_2026`**: Proves a genuine
-   **statutory cliff (non-monotonicity)** in `67 kap. 7 §` (`Lag 2025:1376`) at `8.08 * PBB`:
-   Bracket 3 reaches `3.02784 * PBB` at `8.08 * PBB`, whereas Bracket 4 drops to `3.027 * PBB`
-   (`-0.00084 * PBB`). For 2026 (`PBB = 59,200 SEK`, municipal tax `32%`), earning 1 SEK over
-   `478,336 SEK` causes net take-home pay to **drop** (effective marginal tax > 100% on that krona).
+4. **`jobbskatteavdrag_cliff_at_808_pbb`** & **`jsa_under66_exact_100kr_drop_2026`**: Proves a small
+   **step down (non-monotonicity)** in `67 kap. 7 §` (`Lag 2025:1376`) at `8.08 * PBB`:
+   Bracket 3 reaches `3.02784 * PBB` at `8.08 * PBB`, whereas Bracket 4 is `3.027 * PBB`
+   (`-0.00084 * PBB`). For 2026 (`PBB = 59,200 SEK`, municipal tax `32%`), with income rounded to
+   whole hundreds as `67 kap. 6 §` requires, the credit falls by about 13 SEK when income crosses
+   `478,336 SEK`. The amounts are small; the point is that the bracket constants do not meet.
 -/
 
 namespace SweLaw.Rules.Inkomstskattelagen

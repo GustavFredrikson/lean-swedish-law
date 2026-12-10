@@ -181,6 +181,7 @@
       <div class="pills" id="f-ctx-pills">
         <button class="pill active" data-ctx="live">Live law</button>
         <button class="pill" data-ctx="all">All contexts</button>
+        <button class="pill" data-ctx="redirected">Redirected</button>
         <button class="pill" data-ctx="past_period">Past period</button>
         <button class="pill" data-ctx="temporary">Temporary or transitional</button>
         <button class="pill" data-ctx="earlier_law">Earlier law named</button>
@@ -260,7 +261,7 @@
   <section id="tab-about" class="panel">
     <div class="card">
       <h2 style="margin-top:0;">Where the proved faults sit</h2>
-      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>1,683</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>) then separate live law from spent, transitional, historical, and treaty provisions.</p>
+      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>922</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>, <span class="mono">tools/redirects.py</span>) then separate live law from redirected, spent, transitional, historical, and treaty provisions. These are reference anomalies, not proven legal contradictions.</p>
       <div id="about-bars"></div>
     </div>
 
@@ -268,9 +269,9 @@
       <div class="card">
         <h3 style="margin-top:0;">What Lean proves, and what the rules do</h3>
         <ul style="padding-left:18px;font-size:15px;">
-          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (87,797), every fault (1,683), and every definition (2,365) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (85,040), every fault (922), and every definition (2,296) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
           <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace, so none is left out silently.</li>
-          <li><strong>Measured regex accuracy:</strong> In a held-out random sample of 80 live faults (AI-assisted check against source text, not lawyer-reviewed), the reading was right in <strong>78/80 (97.5%)</strong> and substantively stale in <strong>69/80 (86.3%)</strong>.</li>
+          <li><strong>Measured reading accuracy:</strong> In a fresh random sample of 50 live faults (checked by an AI assistant against the source text, not reviewed by a lawyer), the rules read the reference right in <strong>50/50</strong>. Only <strong>25/50</strong> were defects a drafter should fix; the rest name older law on purpose, for old cases. See <a href="https://github.com/GustavFredrikson/lean-swedish-law/blob/main/REPORT.md" target="_blank" rel="noopener">REPORT.md</a>.</li>
           <li><strong>No language model in the pipeline:</strong> deterministic Python and the Lean 4.35 core library.</li>
         </ul>
       </div>
@@ -278,7 +279,7 @@
         <h3 style="margin-top:0;">Attribution and licence</h3>
         <p style="font-size:15px;">Independent port of the CC0 Lean 4 kernel and method from <a href="https://github.com/lexifina/lean-romania-law" target="_blank" rel="noopener">lexifina/lean-romania-law</a> and <a href="https://github.com/lexifina/lean-us-law" target="_blank" rel="noopener">lexifina/lean-us-law</a>.</p>
         <p style="font-size:15px;">Swedish statute text from <a href="https://github.com/lexifina/sweden-law" target="_blank" rel="noopener">lexifina/sweden-law</a> (commit <span class="mono">773972bb09</span>, SFS in force 28 October 2026, Riksdagen open data / Regeringskansliet SFST). Lexifina has not reviewed or endorsed this port.</p>
-        <p style="font-size:15px;">Released under <strong>CC0 1.0 Universal</strong>. Swedish statutes are not protected by copyright (<em>upphovsrättslagen (1960:729) 1 kap. 9 §</em>). Not legal advice.</p>
+        <p style="font-size:15px;">Released under <strong>CC0 1.0 Universal</strong>. Swedish statutes are not protected by copyright (<em>upphovsrättslagen (1960:729) 1 kap. 9 §</em>). Not legal advice, and no lawyer has reviewed the results.</p>
       </div>
     </div>
   </section>
@@ -586,6 +587,7 @@ function renderAbout() {
   if (!s) return;
   const rows = [
     ["Live law", s.faults_by_context.live, true],
+    ["Redirected", s.faults_by_context.redirected || 0, false],
     ["Past period", s.faults_by_context.past_period, false],
     ["Temporary / transitional", s.faults_by_context.temporary, false],
     ["Earlier law named", s.faults_by_context.earlier_law, false],

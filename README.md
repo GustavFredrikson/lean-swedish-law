@@ -48,7 +48,7 @@ These are kept strictly apart:
 | References | `SweLaw/R` (generated) | 85,040 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
 | Faults | `SweLaw/F` (generated) | 922 references to law that is no longer in force, each proved from the structure |
 | Definitions | `SweLaw/D` (generated) | 2,296 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,809 unique terms (244 defined across multiple acts), each proved to sit on an in-force stycke |
-| Rules | `SweLaw/Rules` (handwritten) | End-to-end Rules-as-Code pilot: [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`) linked to kernel-verified `Loc` coordinates, with 13 machine-checked theorems on entitlement, ceiling rounding, leap years, monotonicity, and the 20-day rest floor |
+| Rules | `SweLaw/Rules` (handwritten) | Rules-as-Code pilot for 17 statutes (semesterlagen, LAS, arbetstidslagen, inkomstskattelagen, brottsbalken and others), each rule linked to kernel-verified `Loc` coordinates. The theorems prove properties of the hand-written encoding; whether the encoding matches the statute is checked by reading, not by Lean |
 | Time | `SweLaw/Time` (generated) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 11,437 SFS acts (`Date`, `inForceAt`, `TransitionalRule`), proved date-ordered via `decide +kernel` with historical handover theorems |
 
 `lake build` checks it all: Lean 4.35, core library only, no `sorry`, no `native_decide`, and no axioms beyond
@@ -93,6 +93,13 @@ This is an independent port of the kernel and method of [lexifina/lean-romania-l
 and [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law), both released under CC0 by Lexifina. The Swedish
 text comes from Lexifina's [lexifina/sweden-law](https://github.com/lexifina/sweden-law), built from Riksdagen's open
 data. Lexifina has not reviewed or endorsed this work.
+
+## Disclaimer
+
+This is an independent research project. It is not legal advice, and no lawyer has reviewed it. The findings are
+reference anomalies and transparency defects found by fixed rules: they do not show that any rule is void or
+unenforceable, or that any authority has acted wrongly. The authoritative text of Swedish law is the one printed in
+SFS. Corrections are welcome as issues or pull requests.
 
 ## Licence
 

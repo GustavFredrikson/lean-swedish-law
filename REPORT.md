@@ -176,7 +176,7 @@ Random samples of live faults were checked by an AI assistant reading the source
 
 - **Samples A, B and C (v0.1.0)** were used to find and fix mistakes in the rules. They did not catch the expired
   acts, because the text of an expired act looks like the text of an act in force.
-- **Sample D (50, drawn from the 300 live faults of this release)**:
+- **Sample D (50, drawn from the 300 live faults of v0.2.1; later parser fixes moved the count to 303)**:
   - **Reading right:** 50 of 50 (Wilson 95% CI 92.9–100%).
   - **Defect:** 25 of 50 (CI 36.6–63.4%). The reference points at ended law in a provision that is still meant to
     apply, for example jäv under förvaltningslagen (1986:223) in a rule last changed in 2015, or rules on läkarintyg
@@ -204,8 +204,9 @@ Random samples of live faults were checked by an AI assistant reading the source
 - **Transitional rules are read only in part.** General redirect rules are found. Rules that keep the old act for
   old cases are not, which is why half of the live list is legacy. Skolförordningen's references to skollagen 9 kap.
   (förskoleklassen, repealed 1 July 2026 but applied until 30 June 2028) are an example that stays in the live list.
-- **No reading of meaning.** The definitions layer (`SweLaw/D`) captures where terms are defined, but there is no
-  formal encoding of obligations, permissions, or logical contradictions yet.
+- **Little reading of meaning.** The definitions layer (`SweLaw/D`) captures where terms are defined. The hand-written
+  Rules layer (`SweLaw/Rules`) encodes some rules of 17 statutes, but Lean only checks the encoding, not that it matches
+  the statute. There is no general encoding of obligations, permissions, or logical contradictions.
 
 ## Credit
 
