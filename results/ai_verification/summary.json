@@ -1,0 +1,79 @@
+{
+ "faults": 921,
+ "haiku": {
+  "real_defect": 200,
+  "redirected": 185,
+  "legacy_harmless": 512,
+  "parser_false_positive": 20,
+  "unverifiable": 4
+ },
+ "final": {
+  "real_defect": 202,
+  "redirected": 186,
+  "legacy_harmless": 523,
+  "unverifiable": 4,
+  "parser_false_positive": 6
+ },
+ "live_final": {
+  "real_defect": 177,
+  "legacy_harmless": 112,
+  "redirected": 6,
+  "unverifiable": 4,
+  "parser_false_positive": 4
+ },
+ "final_by_context": {
+  "earlier_law": {
+   "legacy_harmless": 100,
+   "real_defect": 16,
+   "redirected": 2,
+   "parser_false_positive": 1
+  },
+  "live": {
+   "real_defect": 177,
+   "legacy_harmless": 112,
+   "redirected": 6,
+   "unverifiable": 4,
+   "parser_false_positive": 4
+  },
+  "past_period": {
+   "legacy_harmless": 201,
+   "redirected": 81,
+   "real_defect": 3
+  },
+  "redirected": {
+   "redirected": 20
+  },
+  "temporary": {
+   "real_defect": 3,
+   "redirected": 8,
+   "legacy_harmless": 66,
+   "parser_false_positive": 1
+  },
+  "treaty": {
+   "legacy_harmless": 44,
+   "redirected": 69,
+   "real_defect": 3
+  }
+ },
+ "spot_check": {
+  "sample_size": 50,
+  "seed": 7,
+  "stratified": {
+   "real_defect": 20,
+   "redirected": 10,
+   "legacy_harmless": 12,
+   "parser_false_positive": 8
+  },
+  "exact_agreement": 42,
+  "defect_vs_not_agreement": 49,
+  "per_verdict": {
+   "real_defect": "20/20",
+   "redirected": "10/10",
+   "legacy_harmless": "10/12",
+   "parser_false_positive": "2/8"
+  }
+ },
+ "reviewed_total": 62,
+ "overrides": 16,
+ "real_defect_acts": 151
+}
