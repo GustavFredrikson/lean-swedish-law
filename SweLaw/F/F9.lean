@@ -19,7 +19,6 @@ namespace SweLaw.F.F9
 open SweLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"2a3b9f5b234d", .refToInactive, ⟨SweLaw.S.y2023.cat, 5, "sfs-2023-66", some 18, "19", "st-1", some 0⟩, "förordningen (2022:1363)", .actInactive SweLaw.S.y2022.cat 130 "sfs-2022-1363", "19 § SFS 2023:66 stycke 1 cites Förordning (2022:1363) om statligt stöd för ökade bränslekostnader för yrkesfiskare, which is repealed."⟩,
   ⟨"691a35386550", .refToInactive, ⟨SweLaw.S.y2023.cat, 5, "sfs-2023-66", some 16, "17", "st-1", some 0⟩, "förordningen (2022:1363)", .actInactive SweLaw.S.y2022.cat 130 "sfs-2022-1363", "17 § SFS 2023:66 stycke 1 cites Förordning (2022:1363) om statligt stöd för ökade bränslekostnader för yrkesfiskare, which is repealed."⟩,
   ⟨"b8ba3cc4e85e", .refToInactive, ⟨SweLaw.S.y2023.cat, 5, "sfs-2023-66", some 20, "21", "st-1", some 0⟩, "förordningen (2022:1363)", .actInactive SweLaw.S.y2022.cat 130 "sfs-2022-1363", "21 § SFS 2023:66 stycke 1 cites Förordning (2022:1363) om statligt stöd för ökade bränslekostnader för yrkesfiskare, which is repealed."⟩,
   ⟨"2203eee16e93", .refToInactive, ⟨SweLaw.S.y2023.cat, 84, "sfs-2023-677", some 3, "4", "st-2", some 4⟩, "lagen (2002:444)", .actInactive SweLaw.S.y2002.cat 47 "sfs-2002-444", "4 § SFS 2023:677 stycke 2 cites Lag (2002:444) om straff för finansiering av särskilt allvarlig brottslighet i vissa fall, which is repealed."⟩,
@@ -45,6 +44,6 @@ noncomputable def faults : List Fault := [
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel
 
-theorem proved : (faults.filter (·.evidence.proves)).length = 22 := by decide +kernel
+theorem proved : (faults.filter (·.evidence.proves)).length = 21 := by decide +kernel
 
 end SweLaw.F.F9

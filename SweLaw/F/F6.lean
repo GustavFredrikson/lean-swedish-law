@@ -21,6 +21,7 @@ import SweLaw.S.y2004
 import SweLaw.S.y2005
 import SweLaw.S.y2006
 import SweLaw.S.y2007
+import SweLaw.S.y2008
 import SweLaw.S.y2017
 import SweLaw.S.y2018
 
@@ -28,7 +29,6 @@ namespace SweLaw.F.F6
 open SweLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"066ab4297ac4", .refToInactive, ⟨SweLaw.S.y2003.cat, 86, "sfs-2003-635", some 0, "ingress", "st-1", some 0⟩, "1 kap. 6 § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 2003:635 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
   ⟨"d28b87a059c6", .refToInactive, ⟨SweLaw.S.y2003.cat, 87, "sfs-2003-636", some 0, "ingress", "st-1", some 0⟩, "1 kap. 5 § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 2003:636 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
   ⟨"801b3bac51b6", .refToInactive, ⟨SweLaw.S.y2003.cat, 101, "sfs-2003-816", some 0, "ingress", "st-1", some 0⟩, "2 § första stycket lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "SFS 2003:816 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
   ⟨"031791c21d6b", .refToInactive, ⟨SweLaw.S.y2003.cat, 102, "sfs-2003-821", some 6, "7", "st-1", some 0⟩, "4 § lagen (1997:324)", .actInactive SweLaw.S.y1997.cat 48 "sfs-1997-324", "7 § SFS 2003:821 stycke 1 cites Lag (1997:324) om begränsning av skatt, which is repealed."⟩,
@@ -126,8 +126,9 @@ noncomputable def faults : List Fault := [
   ⟨"24f4ce385314", .refToInactive, ⟨SweLaw.S.y2007.cat, 120, "sfs-2007-833", some 0, "1", "st-2", some 5⟩, "förordningen (1991:1427)", .actInactive SweLaw.S.y1991.cat 186 "sfs-1991-1427", "1 § SFS 2007:833 stycke 2 cites Förordning (1991:1427) om tjänstepension och tjänstegrupplivförsäkring för vissa arbetstagare med icke-statlig anställning, which is repealed."⟩,
   ⟨"b76201b02a2f", .refToInactive, ⟨SweLaw.S.y2007.cat, 127, "sfs-2007-845", some 44, "29", "st-3", some 4⟩, "förordningen (2018:1939)", .actInactive SweLaw.S.y2018.cat 190 "sfs-2018-1939", "29 § SFS 2007:845 stycke 3 cites Förordning (2018:1939) om invasiva främmande arter, which is repealed."⟩,
   ⟨"743024ab6aec", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 3, "1c", "st-1", some 0⟩, "9 kap. 1 a § första eller andra stycket vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1c § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
-  ⟨"e7ca8fcce4ce", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 7, "1g", "st-1", some 0⟩, "9 kap. 1 a § andra stycket vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1g § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
-  ⟨"f99bee2ba9f6", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 5, "1e", "st-1", some 0⟩, "9 kap. 1 a § vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1e § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩]
+  ⟨"e7ca8fcce4ce", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 7, "1g", "st-1", some 0⟩, "vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1g § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
+  ⟨"f99bee2ba9f6", .refToInactive, ⟨SweLaw.S.y2007.cat, 165, "sfs-2007-979", some 5, "1e", "st-1", some 0⟩, "9 kap. 1 a § vapenlagen (1996:67)", .actInactive SweLaw.S.y1996.cat 15 "sfs-1996-67", "1e § SFS 2007:979 stycke 1 cites Vapenlag (1996:67), which is repealed."⟩,
+  ⟨"a69408153e4e", .refToInactive, ⟨SweLaw.S.y2008.cat, 129, "sfs-2008-1080", some 15, "16", "st-1", some 0⟩, "8 kap. 31 § sekretesslagen (1980:100)", .actInactive SweLaw.S.y1980.cat 14 "sfs-1980-100", "16 § SFS 2008:1080 stycke 1 cites Sekretesslag (1980:100), which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

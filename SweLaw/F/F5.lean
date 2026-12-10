@@ -28,14 +28,12 @@ import SweLaw.S.y2006
 import SweLaw.S.y2010
 import SweLaw.S.y2011
 import SweLaw.S.y2014
-import SweLaw.S.y2017
 import SweLaw.S.y2018
 
 namespace SweLaw.F.F5
 open SweLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"dcd9ff76b43d", .refToInactive, ⟨SweLaw.S.y1999.cat, 165, "sfs-1999-1395", some 12, "2:4", "st-4", some 8⟩, "lagen (2017:353)", .actInactive SweLaw.S.y2017.cat 34 "sfs-2017-353", "2 kap. 4 § SFS 1999:1395 stycke 4 cites Lag (2017:353) om uppehållstillstånd för studerande på gymnasial nivå, which is time-limited until 2025-01-20."⟩,
   ⟨"fd92383dc692", .refToInactive, ⟨SweLaw.S.y1999.cat, 165, "sfs-1999-1395", some 72, "4:11", "st-1", some 0⟩, "22-25 §§", .inactive ⟨SweLaw.S.y1999.cat, 165, "sfs-1999-1395", some 83, "4:22", "", none⟩, "4 kap. 11 § SFS 1999:1395 stycke 1 cites 4 kap. 22 § SFS 1999:1395, a paragraph that har upphävts."⟩,
   ⟨"7da37bdd0a29", .refToInactive, ⟨SweLaw.S.y1999.cat, 167, "sfs-1999-1419", some 0, "ingress", "st-1", some 0⟩, "1 kap. 5 § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 1999:1419 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
   ⟨"37840ca8f1c0", .refToInactive, ⟨SweLaw.S.y1999.cat, 168, "sfs-1999-1420", some 0, "ingress", "st-1", some 0⟩, "7 § lagen (1998:675)", .actInactive SweLaw.S.y1998.cat 92 "sfs-1998-675", "SFS 1999:1420 stycke 1 cites Lag (1998:675) om införande av lagen (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
@@ -134,7 +132,8 @@ noncomputable def faults : List Fault := [
   ⟨"2c3aa889a722", .refToInactive, ⟨SweLaw.S.y2003.cat, 61, "sfs-2003-490", some 0, "1", "st-2", some 1⟩, "lagen (1997:324)", .actInactive SweLaw.S.y1997.cat 48 "sfs-1997-324", "1 § SFS 2003:490 stycke 2 cites Lag (1997:324) om begränsning av skatt, which is repealed."⟩,
   ⟨"2284c65226a1", .refToInactive, ⟨SweLaw.S.y2003.cat, 72, "sfs-2003-576", some 0, "ingress", "st-1", some 0⟩, "1 kap. 6 § lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "SFS 2003:576 stycke 1 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
   ⟨"1352912a8672", .refToInactive, ⟨SweLaw.S.y2003.cat, 83, "sfs-2003-623", some 2, "3", "st-2", some 1⟩, "11 § förordningen (1990:927)", .inactive ⟨SweLaw.S.y1990.cat, 132, "sfs-1990-927", some 11, "11", "", none⟩, "3 § SFS 2003:623 stycke 2 cites 11 § SFS 1990:927, a paragraph that har upphävts."⟩,
-  ⟨"47d2abbdd047", .refToInactive, ⟨SweLaw.S.y2003.cat, 85, "sfs-2003-634", some 0, "ingress", "st-1", some 0⟩, "1 kap. 5 a § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 2003:634 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩]
+  ⟨"47d2abbdd047", .refToInactive, ⟨SweLaw.S.y2003.cat, 85, "sfs-2003-634", some 0, "ingress", "st-1", some 0⟩, "1 kap. 5 a § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 2003:634 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩,
+  ⟨"066ab4297ac4", .refToInactive, ⟨SweLaw.S.y2003.cat, 86, "sfs-2003-635", some 0, "ingress", "st-1", some 0⟩, "1 kap. 6 § lagen (1998:674)", .actInactive SweLaw.S.y1998.cat 91 "sfs-1998-674", "SFS 2003:635 stycke 1 cites Lag (1998:674) om inkomstgrundad ålderspension, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

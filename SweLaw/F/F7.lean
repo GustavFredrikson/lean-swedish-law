@@ -3,7 +3,6 @@ import SweLaw.S.d1940
 import SweLaw.S.d1950
 import SweLaw.S.d1960
 import SweLaw.S.y1972
-import SweLaw.S.y1980
 import SweLaw.S.y1982
 import SweLaw.S.y1984
 import SweLaw.S.y1985
@@ -38,7 +37,6 @@ namespace SweLaw.F.F7
 open SweLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"a69408153e4e", .refToInactive, ⟨SweLaw.S.y2008.cat, 129, "sfs-2008-1080", some 15, "16", "st-1", some 0⟩, "8 kap. 31 § sekretesslagen (1980:100)", .actInactive SweLaw.S.y1980.cat 14 "sfs-1980-100", "16 § SFS 2008:1080 stycke 1 cites Sekretesslag (1980:100), which is repealed."⟩,
   ⟨"544be897ab00", .refToInactive, ⟨SweLaw.S.y2008.cat, 141, "sfs-2008-1281", some 0, "ingress", "st-1", some 0⟩, "16 § första stycket förordningen (1990:1361)", .actInactive SweLaw.S.y1990.cat 189 "sfs-1990-1361", "SFS 2008:1281 stycke 1 cites Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar, which is repealed."⟩,
   ⟨"10a4dfdc3146", .refToInactive, ⟨SweLaw.S.y2008.cat, 147, "sfs-2008-1314", some 0, "ingress", "st-1", some 0⟩, "36 § lagen (1996:1030)", .actInactive SweLaw.S.y1996.cat 176 "sfs-1996-1030", "SFS 2008:1314 stycke 1 cites Lag (1996:1030) om underhållsstöd, which is repealed."⟩,
   ⟨"bdfc5f80266c", .refToInactive, ⟨SweLaw.S.y2008.cat, 157, "sfs-2008-1411", some 0, "1", "st-1", some 0⟩, "lagen (1998:489)", .actInactive SweLaw.S.y1998.cat 63 "sfs-1998-489", "1 § SFS 2008:1411 stycke 1 cites Lag (1998:489) om försöksverksamhet med villkorlig körkortsåterkallelse, which is time-limited until 2012-01-01."⟩,
@@ -137,7 +135,8 @@ noncomputable def faults : List Fault := [
   ⟨"35948c3e3b36", .refToInactive, ⟨SweLaw.S.y2015.cat, 68, "sfs-2015-504", some 1, "2", "st-1", some 0⟩, "förordningen (2015:503)", .actInactive SweLaw.S.y2015.cat 67 "sfs-2015-503", "2 § SFS 2015:504 stycke 1 cites Förordning (2015:503) om särskilt anställningsstöd, which is repealed."⟩,
   ⟨"35e1fba0100b", .refToInactive, ⟨SweLaw.S.y2015.cat, 90, "sfs-2015-596", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2015:596 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
   ⟨"0f1c61750ff2", .refToInactive, ⟨SweLaw.S.y2015.cat, 118, "sfs-2015-847", some 0, "1", "st-1", some 0⟩, "16 § första stycket förordningen (1990:1361)", .actInactive SweLaw.S.y1990.cat 189 "sfs-1990-1361", "1 § SFS 2015:847 stycke 1 cites Förordning (1990:1361) om lån till hemutrustning för flyktingar och vissa andra utlänningar, which is repealed."⟩,
-  ⟨"d356d483d948", .refToInactive, ⟨SweLaw.S.y2016.cat, 118, "sfs-2016-1020", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2016:1020 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩]
+  ⟨"d356d483d948", .refToInactive, ⟨SweLaw.S.y2016.cat, 118, "sfs-2016-1020", some 0, "1", "st-1", some 0⟩, "42 § lagen (1994:1563)", .actInactive SweLaw.S.y1994.cat 246 "sfs-1994-1563", "1 § SFS 2016:1020 stycke 1 cites Lag (1994:1563) om tobaksskatt, which is repealed."⟩,
+  ⟨"8e439d307029", .refToInactive, ⟨SweLaw.S.y2016.cat, 134, "sfs-2016-1108", some 89, "9:7", "st-1", some 0⟩, "lagen (1988:589)", .actInactive SweLaw.S.y1988.cat 152 "sfs-1988-589", "9 kap. 7 § SFS 2016:1108 stycke 1 cites Lag (1988:589) om ersättning m. m. till riksdagens ledamöter, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel
