@@ -1,8 +1,8 @@
 # Complementary constitutional audits of förordningar
 
-A set of four fixed-rule checks (no language model) extending [`BEMYNDIGANDE.md`](BEMYNDIGANDE.md) across all 3,067
-*förordningar* and *kungörelser* formally in force in the source snapshot (commit `773972bb09`, excluding
-*grundlagar*).
+A set of four fixed-rule checks (no language model) extending [`BEMYNDIGANDE.md`](BEMYNDIGANDE.md) across all 2,611
+*förordningar* and *kungörelser* formally in force in the source snapshot (commit `773972bb09`, excluding expired acts
+and *grundlagar*).
 
 Whereas `tools/bemyndigande.py` checks only the cited authority paragraphs inside the 469 *förordningar* that include a
 `"meddelad med stöd av"` clause, `tools/constitutional_audit.py` checks four structural questions that `bemyndigande.py`
@@ -12,9 +12,9 @@ cannot see:
 |---|---|---|
 | `rf87Leakage` | Split-basis *förordningar* (`"8 kap. 7 § regeringsformen i fråga om övriga bestämmelser"`) where an `"övriga"` paragraph prescribes criminal penalties, a *sanktionsavgift*, a fee, or *vite* | **4 paragraphs, 1 act** |
 | `forordningPrison` | *Förordningar*/*kungörelser* formally in force that directly prescribe *fängelse* (prison) | **3 paragraphs, 2 acts** |
-| `orphanedForordning` | *Förordningar*/*kungörelser* **without** `"meddelad med stöd av"` (2,533 acts) whose parent act named in the title or opening paragraph is repealed (excluding 35 past-year/transitional acts) | **55 acts** (62 links) |
+| `orphanedForordning` | *Förordningar*/*kungörelser* **without** `"meddelad med stöd av"` (2,141 acts) whose parent act named in the title or opening paragraph is repealed (excluding 21 past-year/transitional acts) | **21 acts** (28 links) |
 | `subdelegMissing` | `RF 8 kap. 10 §` *vidaredelegation*: *förordningar* with a stated statutory basis that sub-delegate substantive (non-*verkställighet*) rulemaking where no cited parent *lag* contains sub-delegation words | **0** |
-| `forordningFine` | Inventory of *förordningar*/*kungörelser* in force directly prescribing *böter* or *penningböter* | **37 acts** |
+| `forordningFine` | Inventory of *förordningar*/*kungörelser* in force directly prescribing *böter* or *penningböter* | **35 acts** |
 
 All rows are in [`results/constitutional_audit.csv`](results/constitutional_audit.csv) and counts in
 [`results/constitutional_audit_summary.json`](results/constitutional_audit_summary.json). Only act/paragraph repeal
@@ -25,7 +25,7 @@ proofs of unconstitutionality.
 
 ### 1. Criminal penalties left under `RF 8 kap. 7 §` (`rf87Leakage`)
 
-Of the 199 *förordningar* in force that split their stated legal basis between specific statutory delegations and
+Of the 188 *förordningar* in force that split their stated legal basis between specific statutory delegations and
 `"8 kap. 7 § regeringsformen i fråga om övriga bestämmelser"`, exactly one leaves criminal penalty provisions in
 `"övriga"`:
 
@@ -52,25 +52,25 @@ Two pre-1974 *förordningar* formally in force in 2026 still prescribe up to six
    pre-1974 *förordning*; `12 §` carries the amendment note `Förordning (2014:1111)` (amending the second *stycke*,
    which prescribes *böter* for failure to return a service ID card).
 
-An additional **37 *förordningar* and *kungörelser*** in force directly prescribe *böter* or *penningböter*, spanning
+An additional **35 *förordningar* and *kungörelser*** in force directly prescribe *böter* or *penningböter*, spanning
 from *Kungörelse (1885:56 s.1)* on submarine telegraph cables to *Förordning (2019:383)*.
 
 ### 3. Orphaned *förordningar* without `"meddelad med stöd av"` (`orphanedForordning`)
 
-`tools/bemyndigande.py` skips the 2,533 *förordningar*/*kungörelser* in force that do not carry a `"meddelad med stöd
+`tools/bemyndigande.py` skips the 2,141 *förordningar*/*kungörelser* in force that do not carry a `"meddelad med stöd
 av"` clause. Matching parent statutes explicitly cited in the title or opening paragraph (`ansluter till`,
-`tillämpningsföreskrifter till`, `kompletterar`) finds **55 non-past-year *förordningar*/*kungörelser*** formally in
-force whose parent act is repealed (after excluding 35 annual/periodical acts such as *medelvärde för år 19XX*).
+`tillämpningsföreskrifter till`, `kompletterar`) finds **21 non-past-year *förordningar*/*kungörelser*** formally in
+force whose parent act is repealed (after excluding 21 annual/periodical acts such as *medelvärde för år 19XX*).
 
 Notable examples include:
 
 - **Förordning (1999:1155) om Polisens utlandsstyrka** (21 paragraphs): `1 §` states *"Förordningen ansluter till vad
   som föreskrivs i lagen (1999:568) om utlandsstyrkan inom Försvarsmakten"*, which was repealed in 2010.
+- **Förordningar (2007:703), (2011:66), (2012:113), and (2014:1447)** (Iran, North Korea, Libya, Russia), applying the
+  repealed *lagen (1996:95) om vissa internationella sanktioner*.
 - **Kungörelse (1971:1065)** and **Förordning (1992:360)**, both implementing *lagen (1939:608) om enskilda vägar*
   (repealed).
 - **Förordning (1993:1637)**, applying Annex 1 to the repealed *EES-lagen (1992:1317)*.
-- **Förordning (2001:386)** and **Förordning (2003:755)**, one-off 2001/2004 orders suspending registration days under
-  repealed *lagen (1984:649) om företagshypotek* and *lagen (2003:528) om företagsinteckning*, never formally repealed.
 
 ### 4. `RF 8 kap. 10 §` *vidaredelegation* (`subdelegMissing`)
 
