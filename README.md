@@ -73,6 +73,15 @@ Lean's standard ones.
 
 Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
 
+## VLRS
+
+[`vlrs/`](vlrs/README.md) gives the proved faults as rows of [VLRS](https://github.com/checkablelaw/vlrs), a draft
+standard for dated, checkable references in law. Each row adds the day the citing text took its words and the day
+the cited act or unit ended, read from the amendment register at rkrattsbaser.gov.se, so a fault says whether the
+reference broke after it was written or was dead from the start. The rows are checkable by schema with
+[Checkable CLI](https://github.com/checkablelaw/checkable-cli): `check law vlrs`. They claim no conformance level:
+VLRS has no annex for Sweden yet.
+
 ## Build
 
 You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`) and Python 3.10 or later.
