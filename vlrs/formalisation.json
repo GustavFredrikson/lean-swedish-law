@@ -1,0 +1,35 @@
+{
+  "jurisdiction": "SE",
+  "scope": [
+    "lagar",
+    "förordningar"
+  ],
+  "as_of": "2026-10-28",
+  "as_known_on": "2026-12-12",
+  "sources": [
+    {
+      "name": "lean-swedish-law, reference faults",
+      "url": "https://github.com/GustavFredrikson/lean-swedish-law",
+      "commit": "35a4cefb3d9858358a713fc997a5a4baa41755c8",
+      "file": "results/faults.jsonl",
+      "sha256": "3cdabe1a8a39212fb6f4f90f1e446d694ef1756ea15bc7f787c55093dc375121",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Regeringskansliets rättsdatabaser: SFSR, the amendment register, and SFST, the text as in force when read",
+      "register": "rkrattsbaser",
+      "url": "https://rkrattsbaser.gov.se/",
+      "retrieved": "2026-12-12",
+      "note": "Dates only: entry into force and repeal from SFSR, the repealing act from repeal notes in SFST. No text as it stood on a past date was read; the register serves none."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (register lookups)",
+  "results": "results/",
+  "licence": {
+    "code": "CC0-1.0",
+    "data": "CC0-1.0"
+  }
+}
