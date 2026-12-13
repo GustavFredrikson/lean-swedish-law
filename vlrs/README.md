@@ -4,9 +4,9 @@
 
 | Their result | Rows | Ended after S | Ended before S | Ended on S | Undetermined |
 |---|---:|---:|---:|---:|---:|
-| `actInactive` (a whole act is cited) | 835 | 474 | 120 | 51 | 190 |
-| `inactive` (a chapter or paragraph) | 84 | 60 | 11 | 2 | 11 |
-| All | 919 | 534 | 131 | 53 | 201 |
+| `actInactive` (a whole act is cited) | 835 | 474 | 119 | 51 | 191 |
+| `inactive` (a chapter or paragraph) | 84 | 59 | 11 | 2 | 12 |
+| All | 919 | 533 | 130 | 53 | 203 |
 
 Of the 53 that ended on S, 30 are cited by the act that repealed them, on the day it took effect. 2 of the list's 921 rows aren't here: the register shows no end for their target, so under VLRS they're no fault. They're in `results/not-faults.csv`.
 
@@ -18,7 +18,8 @@ Of the 53 that ended on S, 30 are cited by the act that repealed them, on the da
 - Every result is mechanical. The undetermined rows have no `resolution`; `se_undetermined` says why. VLRS has no reason code for these yet:
   - `source_in_force_not_in_register`: SFSR gives the citing act no date in force, so only its issue date is known, and the end falls on or after it.
   - `source_date_not_in_register`: SFSR gives the amendment the marker names no date in force, or lists a different number for it.
-  - `target_end_not_in_register`: SFSR names the repealing act but gives that repeal no date in force.
+  - `target_end_not_in_register`: SFSR names the repealing act but gives that repeal no date in force. The repealer's year can fall after S, but a year bounds the end without dating it.
+  - `source_changed_after_d`: the citing words in force today took effect after the list's date (D), so the words the list read are older, and the register doesn't date them.
 - `controls/seeded.jsonl` and `results/references.jsonl` are empty: `check law` reads both and fails when one is missing, and these rows have no seeded controls.
 
 Nobody has reviewed these rows, so they make no precision claim. `formalisation.json` claims no conformance level: VLRS has no annex for Sweden yet.
