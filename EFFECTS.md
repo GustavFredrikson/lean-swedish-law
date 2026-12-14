@@ -5,7 +5,7 @@ come from fixed rules (no language model). The three findings below were checked
 text on riksdagen.se and the amendment register on rkrattsbaser.gov.se (SFSR) on 9 December 2026. No lawyer has
 reviewed them.
 
-## Why these are different from the 921 reference faults
+## Why these are different from the 924 reference faults
 
 Most reference faults in [REPORT.md](REPORT.md) are cosmetic: an "om ... finns bestämmelser i ..." sentence points
 at a repealed act, and the rule still works. A reference matters when the rule's scope *is* the reference: a
@@ -21,7 +21,7 @@ Two new checks look for this:
   the register says was **renumbered** ("nuvarande 4 a § betecknas 4 b §"), or an act or paragraph that was
   **repealed** in that window, when the citing paragraph got its wording before the change. A renumbering is the
   quiet case: a new paragraph takes the old number, so the reference still resolves, to other words, and the
-  existing fault check cannot see it. 169 rows: [`results/stale_after_change.csv`](results/stale_after_change.csv).
+  existing fault check cannot see it. 170 rows: [`results/stale_after_change.csv`](results/stale_after_change.csv).
 - [`tools/sanctions.py`](tools/sanctions.py) lists every unresolved reference (repealed, or not in the text at all) that
   sits in a stycke with penalty, sanction or appeal words. After fixing a greedy `"och"` match in `tools/sfs_refs.py`
   (`TAIL_NAMED` previously swallowed `"jordabalken och <next word>"`), this dropped from 193 to 151 rows:
@@ -72,7 +72,7 @@ to still matter, and least likely to have been fixed.
   All three paragraphs are time-limited and lapse on 1 October 2028.
 - **Found because of a parser bug.** The dated-version marker "/Upphör att gälla U:2028-10-01 genom lag (2024:562)./"
   was not stripped, so the words "upphör att gälla" made the stycke look historical and its references were never
-  counted. Fixed in `tools/sfs_parse.py` (159 paragraphs carried that form). This adds 3 live faults (922 / 303 at the time; 921 / 303 now).
+  counted. Fixed in `tools/sfs_parse.py` (159 paragraphs carried that form). This adds 3 live faults (922 / 303 at the time; 924 / 305 now).
 
 ### 3. Skollagen (2010:800) 6 a kap. 8 § andra stycket: the school's power to hold a weapon cites the repealed weapons act
 
