@@ -28,6 +28,7 @@
   "S": 67,
   "R": 213,
   "F": 10,
+  "D": 12,
   "Scope": 12
  },
  "faults_by_context": {
@@ -47,6 +48,9 @@
   "invalid_at_enactment": 70,
   "inconsistent_update": 21
  },
+ "definitions_proved": 2296,
+ "unique_defined_terms": 1809,
+ "multi_act_defined_terms": 244,
  "terms_several_meanings": {
   "terms": 244,
   "definitions": 714,
