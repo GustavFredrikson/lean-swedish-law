@@ -7,6 +7,8 @@
      <FRBRthis value="/akn/se/act/1977-06-09/1977-480/!main" />
      <FRBRuri value="/akn/se/act/1977-06-09/1977-480" />
      <FRBRalias value="Semesterlag (1977:480)" name="title" />
+     <FRBRalias value="1977:480" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-1977-480.html" name="officialSource" />
      <FRBRdate date="1977-06-09" name="issued" />
      <FRBRdate date="1978-01-01" name="entryIntoForce" />
      <FRBRauthor href="#sfs" />
@@ -36,6 +38,7 @@
    <proprietary source="#lean-swedish-law">
     <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="1977/480/" official="https://data.riksdagen.se/dokument/sfs-1977-480.html" />
     <lsl:status amendedThrough="2014:424" department="Arbetsmarknadsdepartementet ARM" completeInSource="true" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
    </proprietary>
   </meta>
   <body>

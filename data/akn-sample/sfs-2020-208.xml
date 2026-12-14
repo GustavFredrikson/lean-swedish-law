@@ -7,6 +7,8 @@
      <FRBRthis value="/akn/se/act/2020-04-03/2020-208/!main" />
      <FRBRuri value="/akn/se/act/2020-04-03/2020-208" />
      <FRBRalias value="Förordning (2020:208) om stöd vid korttidsarbete" name="title" />
+     <FRBRalias value="2020:208" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-2020-208.html" name="officialSource" />
      <FRBRdate date="2020-04-03" name="issued" />
      <FRBRdate date="2020-04-07" name="entryIntoForce" />
      <FRBRauthor href="#sfs" />
@@ -56,6 +58,7 @@
    <proprietary source="#lean-swedish-law">
     <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="2020/208/" official="https://data.riksdagen.se/dokument/sfs-2020-208.html" />
     <lsl:status amendedThrough="2022:152" department="Finansdepartementet S1" completeInSource="true" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
    </proprietary>
   </meta>
   <body>

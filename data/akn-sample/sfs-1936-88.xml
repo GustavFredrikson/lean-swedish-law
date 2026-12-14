@@ -7,6 +7,8 @@
      <FRBRthis value="/akn/se/act/1936-03-27/1936-88/!main" />
      <FRBRuri value="/akn/se/act/1936-03-27/1936-88" />
      <FRBRalias value="Lag (1936:88) om pantsättning av lös egendom som innehaves av tredje man" name="title" />
+     <FRBRalias value="1936:88" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-1936-88.html" name="officialSource" />
      <FRBRdate date="1936-03-27" name="issued" />
      <FRBRdate date="1985-07-01" name="entryIntoForce" />
      <FRBRauthor href="#sfs" />
@@ -36,6 +38,7 @@
    <proprietary source="#lean-swedish-law">
     <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="1936/88/" official="https://data.riksdagen.se/dokument/sfs-1936-88.html" />
     <lsl:status amendedThrough="1985:173" department="Justitiedepartementet L2" completeInSource="true" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
    </proprietary>
   </meta>
   <body>

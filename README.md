@@ -99,6 +99,14 @@ pip install --require-hashes -r tools/requirements-akn.txt   # lxml, for the val
 python3 -I tools/validate_akn.py build/akn
 ```
 
+**Identifiers are local and unofficial.** Sweden has no official Akoma Ntoso naming, so the URIs are made here
+(scheme `lsl-local-1`, declared in each file as `<lsl:naming scheme="lsl-local-1" official="false">`): the work is
+`/akn/se/act/<issue date>/<SFS number with "-">`, e.g. `/akn/se/act/1977-06-09/1977-480`. Each work also names the
+official identifiers that exist: `FRBRalias name="SFS"` (the SFS number) and `name="officialSource"` (the source URL).
+`work_uris.csv`, written with the export, lists every work URI the files use. If an official scheme comes,
+`tools/remap_akn.py <export> <map.csv> <out>` rewrites every href and FRBR URI from a map of old to new work URIs;
+eIds do not change.
+
 The export is a format conversion of what the parser reads. It is not an official text, the Lean kernel does not
 check it, and it leaves out source headings, transitional provisions and annexes. See [REPORT.md](REPORT.md#akoma-ntoso-export)
 for the counts and limits.

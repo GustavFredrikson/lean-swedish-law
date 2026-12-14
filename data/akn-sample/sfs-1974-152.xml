@@ -7,6 +7,8 @@
      <FRBRthis value="/akn/se/act/1974-02-28/1974-152/!main" />
      <FRBRuri value="/akn/se/act/1974-02-28/1974-152" />
      <FRBRalias value="Kungörelse (1974:152) om beslutad ny regeringsform" name="title" />
+     <FRBRalias value="1974:152" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-1974-152.html" name="officialSource" />
      <FRBRdate date="1974-02-28" name="issued" />
      <FRBRdate date="2023-01-01" name="entryIntoForce" />
      <FRBRauthor href="#sfs" />
@@ -36,6 +38,7 @@
    <proprietary source="#lean-swedish-law">
     <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="1974/152/" official="https://data.riksdagen.se/dokument/sfs-1974-152.html" />
     <lsl:status amendedThrough="2022:1600" department="Justitiedepartementet L6" completeInSource="true" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
    </proprietary>
   </meta>
   <body>

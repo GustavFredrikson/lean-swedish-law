@@ -14,10 +14,15 @@ body. A section or chapter that har upphävts is kept with status="removed", so 
 
 eIds follow the Akoma Ntoso naming convention: chp_3, chp_3__sec_5a, chp_3__sec_5a__para_2, ..__para_2__point_4.
 
-FRBR: the Work is /akn/se/act/<issued>/<number>, the number being the SFS number with "-" for ":" and spaces
-("1962:700" -> 1962-700). The Expression is the consolidated Swedish text as the source runs to it
-(<work>/swe@2026-10-28). Dates come from the same fields as the Time layer (tools/sfs_time.py): issued, and
-in_force / record_from / issued for entry into force.
+FRBR: the identifiers are local and unofficial (Sweden has no official Akoma Ntoso naming). The whole scheme is in
+the "Naming" block below, named NAMING ("lsl-local-1"), and every file says so in <lsl:naming>. The Work is
+/akn/se/act/<issued>/<number>, the number being the SFS number with "-" for ":" and spaces ("1962:700" -> 1962-700).
+The Expression is the consolidated Swedish text as the source runs to it (<work>/swe@2026-10-28). Each Work also
+carries the identifiers that are official: FRBRalias name="SFS" (the SFS number) and name="officialSource" (the
+official source URL from laws.csv). <out-dir>/work_uris.csv lists every work URI the files name (the acts exported,
+and the acts they only link to) with its SFS number, expression URI (exported acts) and official URL, so a consumer
+can re-map every href to another scheme (tools/remap_akn.py). Dates come from the same
+fields as the Time layer (tools/sfs_time.py): issued, and in_force / record_from / issued for entry into force.
 
 Cross-references: each reference that tools/sfs_refs.py read is wrapped as <ref href> at the place the rules read it
 (its "at" offsets in refs.jsonl; the words are not searched for). A reference in the same act points at "#<eId>"; one
@@ -64,6 +69,36 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BAD_XML = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f￾￿]")
 TRAILING = re.compile(r"(?:[\s,;]|\b(?:och|eller|samt)\b)*$")
 NORM = re.compile(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b")   # as tools/sfs_refs.py
+
+
+# Naming: every identifier the export makes up is built here, and nowhere else. A later official scheme changes this
+# block (and NAMING); tools/remap_akn.py rewrites an existing export with a map from work_uris.csv.
+NAMING = "lsl-local-1"   # this scheme: local, unofficial; bump it on any change to the URIs below
+WORK_PREFIX = "/akn/se/act"
+
+
+def work_uri_of(issued, aid):
+    """issued "1977-06-09" (or the year), act id "sfs-1977-480" -> /akn/se/act/1977-06-09/1977-480"""
+    return f"{WORK_PREFIX}/{issued}/{aid[4:]}"
+
+
+def expression_uri_of(wuri):
+    return f"{wuri}/swe@{SOURCE_DATE}"
+
+
+def manifestation_uri_of(euri):
+    return euri + ".akn"
+
+
+# FRBRauthor at each level: (eId, href, showAs). Not the body that enacted the act: the series (Work), the database
+# the consolidated text comes from (Expression), and this exporter (Manifestation).
+AUTHORS = {
+    "work": ("sfs", "/ontology/organization/se/sfs", "Svensk författningssamling"),
+    "expression": ("rkrattsbaser", "/ontology/organization/se/rkrattsbaser",
+                   "Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law"),
+    "manifestation": ("lean-swedish-law", "/ontology/organization/lean-swedish-law",
+                      "lean-swedish-law (tools/export_akn.py)"),
+}
 
 
 def q(tag):
@@ -258,10 +293,13 @@ def main():
     byid = {a["id"]: a for a in acts}
     faults_pub = [json.loads(l) for l in open(os.path.join(ROOT, "results", "faults.jsonl"), encoding="utf-8")]
 
+    used = set()   # every act whose work URI a file names (exported, or only linked to)
+
     def work_uri(aid):
+        used.add(aid)
         a = byid[aid]
         issued = date_of(laws.get(a["sfs"], {}).get("issued")) or f"{a['year']:04d}"
-        return f"/akn/se/act/{issued}/{aid[4:]}"
+        return work_uri_of(issued, aid)
 
     # eIds of every exported act, to check each target
     eids = {}
@@ -341,7 +379,7 @@ def main():
         law = laws.get(a["sfs"], {})
         aid = a["id"]
         wuri = work_uri(aid)
-        euri = f"{wuri}/swe@{SOURCE_DATE}"
+        euri = expression_uri_of(wuri)
         issued = date_of(law.get("issued")) or f"{a['year']:04d}-01-01"
         valid_from = date_of(law.get("in_force")) or date_of(law.get("record_from")) or issued
         notes = {}
@@ -349,14 +387,17 @@ def main():
         root = ET.Element(q("akomaNtoso"))
         act = ET.SubElement(root, q("act"), {"name": "act", "contains": "singleVersion"})
         meta = ET.SubElement(act, q("meta"))
-        ident = ET.SubElement(meta, q("identification"), {"source": "#lean-swedish-law"})
+        ident = ET.SubElement(meta, q("identification"), {"source": "#" + AUTHORS["manifestation"][0]})
         w = ET.SubElement(ident, q("FRBRWork"))
         ET.SubElement(w, q("FRBRthis"), {"value": wuri + "/!main"})
         ET.SubElement(w, q("FRBRuri"), {"value": wuri})
         ET.SubElement(w, q("FRBRalias"), {"value": clean(a["title"]), "name": "title"})
+        ET.SubElement(w, q("FRBRalias"), {"value": a["sfs"], "name": "SFS"})
+        if law.get("source"):
+            ET.SubElement(w, q("FRBRalias"), {"value": law["source"], "name": "officialSource"})
         ET.SubElement(w, q("FRBRdate"), {"date": issued, "name": "issued"})
         ET.SubElement(w, q("FRBRdate"), {"date": valid_from, "name": "entryIntoForce"})
-        ET.SubElement(w, q("FRBRauthor"), {"href": "#sfs"})
+        ET.SubElement(w, q("FRBRauthor"), {"href": "#" + AUTHORS["work"][0]})
         ET.SubElement(w, q("FRBRcountry"), {"value": "se"})
         ET.SubElement(w, q("FRBRnumber"), {"value": a["sfs"]})
         ET.SubElement(w, q("FRBRname"), {"value": "SFS " + a["sfs"]})
@@ -364,20 +405,17 @@ def main():
         ET.SubElement(e, q("FRBRthis"), {"value": euri + "/!main"})
         ET.SubElement(e, q("FRBRuri"), {"value": euri})
         ET.SubElement(e, q("FRBRdate"), {"date": SOURCE_DATE, "name": "consolidatedTextAsOf"})
-        ET.SubElement(e, q("FRBRauthor"), {"href": "#rkrattsbaser"})
+        ET.SubElement(e, q("FRBRauthor"), {"href": "#" + AUTHORS["expression"][0]})
         ET.SubElement(e, q("FRBRlanguage"), {"language": "swe"})
         m = ET.SubElement(ident, q("FRBRManifestation"))
         ET.SubElement(m, q("FRBRthis"), {"value": euri + "/!main.xml"})
-        ET.SubElement(m, q("FRBRuri"), {"value": euri + ".akn"})
+        ET.SubElement(m, q("FRBRuri"), {"value": manifestation_uri_of(euri)})
         ET.SubElement(m, q("FRBRdate"), {"date": SOURCE_DATE, "name": "generation"})
-        ET.SubElement(m, q("FRBRauthor"), {"href": "#lean-swedish-law"})
+        ET.SubElement(m, q("FRBRauthor"), {"href": "#" + AUTHORS["manifestation"][0]})
         refs_el = ET.SubElement(meta, q("references"), {"source": "#lean-swedish-law"})
-        ET.SubElement(refs_el, q("TLCOrganization"), {"eId": "sfs", "href": "/ontology/organization/se/sfs",
-                                                       "showAs": "Svensk författningssamling"})
-        ET.SubElement(refs_el, q("TLCOrganization"), {"eId": "rkrattsbaser", "href": "/ontology/organization/se/rkrattsbaser",
-                                                       "showAs": "Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law"})
-        ET.SubElement(refs_el, q("TLCOrganization"), {"eId": "lean-swedish-law", "href": "/ontology/organization/lean-swedish-law",
-                                                       "showAs": "lean-swedish-law (tools/export_akn.py)"})
+        for k in ("work", "expression", "manifestation"):
+            tid, thref, tshow = AUTHORS[k]
+            ET.SubElement(refs_el, q("TLCOrganization"), {"eId": tid, "href": thref, "showAs": tshow})
         notes_el = ET.Element(q("notes"), {"source": "#lean-swedish-law"})
         prop = ET.SubElement(meta, q("proprietary"), {"source": "#lean-swedish-law"})
         ET.SubElement(prop, f"{{{LSL}}}source", {"repository": "https://github.com/lexifina/sweden-law",
@@ -386,6 +424,7 @@ def main():
         ET.SubElement(prop, f"{{{LSL}}}status", {"amendedThrough": law.get("amended_through", ""),
                                                   "department": law.get("department", ""),
                                                   "completeInSource": "true" if a["complete"] else "false"})
+        ET.SubElement(prop, f"{{{LSL}}}naming", {"scheme": NAMING, "official": "false"})
         body = ET.SubElement(act, q("body"))
 
         def mark_fault(el, f, cls):
@@ -545,7 +584,7 @@ def main():
     n_refs = sum(1 for r in refs if not ONLY or byid[r["src"][0]]["sfs"] in ONLY)
     n_faults = sum(1 for k in pub if not ONLY or byid[k[0][0]]["sfs"] in ONLY)
     summary = {
-        "source_commit": SRC_COMMIT, "source_date": SOURCE_DATE,
+        "source_commit": SRC_COMMIT, "source_date": SOURCE_DATE, "naming": NAMING,
         "acts_in_force": n_in_force,
         "acts_exported": stats["acts_exported"],
         "refs_read": n_refs,
@@ -564,6 +603,14 @@ def main():
         "faults_marked_inline": len(faults_marked) - stats["faults_marked_at_stycke"],
         "faults_marked_at_stycke_end": stats["faults_marked_at_stycke"],
     }
+    with open(os.path.join(OUT, "work_uris.csv"), "w", encoding="utf-8", newline="") as f:
+        cw = csv.writer(f, lineterminator="\n")
+        cw.writerow(["sfs", "work_uri", "expression_uri", "official_url", "exported", "naming"])
+        done = set(exported)
+        for aid in sorted(used, key=work_uri):
+            wu = work_uri(aid)
+            cw.writerow([byid[aid]["sfs"], wu, expression_uri_of(wu) if aid in done else "",
+                         laws.get(byid[aid]["sfs"], {}).get("source", ""), "true" if aid in done else "false", NAMING])
     with open(os.path.join(OUT, "export_summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
         f.write("\n")

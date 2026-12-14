@@ -12,7 +12,9 @@ The full export (every act in force) is not committed: CI builds it and keeps it
 | `sfs-2015-1016.xml` | Lag (2015:1016) om resolution | the README example: cites aktiebolagslagen 8 kap. 6 §, which is repealed |
 | `sfs-2020-208.xml` | Förordning (2020:208) om stöd vid korttidsarbete | a förordning with punkter and proved faults |
 
-`export_summary.json` has the counts for these five acts.
+`export_summary.json` has the counts for these five acts. `work_uris.csv` lists every work URI the five files name
+(the five acts, and the acts they link to). The identifiers are local and unofficial (scheme `lsl-local-1`); see
+[REPORT.md](../../REPORT.md#identifiers) for the scheme and how to re-map it.
 
 Rebuild and check (CI does the same, and fails if the files differ):
 
