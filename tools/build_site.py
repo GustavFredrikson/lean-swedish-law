@@ -6,6 +6,7 @@ Reads results/ and build/{structure,refs}.jsonl and writes compact JSON:
   docs/data/faults.json       all kernel-proved faults with context, Lean module, and source link
   docs/data/definitions.json  all kernel-proved statutory definitions grouped by term
   docs/data/impact.json       compact incoming/outgoing cross-reference index for blast-radius lookup
+  docs/data/terms.json        terms defined in more than one act, with scope wording and scope proof
 """
 import csv, json, os, sys
 from collections import Counter, defaultdict
@@ -21,6 +22,17 @@ def dump(name, obj):
         json.dump(obj, fh, ensure_ascii=False, separators=(",", ":"))
     kb = os.path.getsize(path) / 1024
     print(f"  wrote {name}: {kb:.1f} KB")
+
+
+def dump_terms():
+    """Terms with several meanings (results/terms_several_meanings.csv, from tools/terms_several_meanings.py)."""
+    os.makedirs(OUT, exist_ok=True)
+    rows = []
+    with open(os.path.join(ROOT, "results", "terms_several_meanings.csv"), encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            rows.append([r["term"], int(r["acts"]), r["src_act"], r["src_title"], r["loc"], r["scope_wording"],
+                         r["scope_object"], r["scope_proof"], r["words"]])
+    dump("terms.json", rows)
 
 
 def main():
@@ -73,6 +85,8 @@ def main():
         defs_grouped.append({"term": term, "acts": n_acts, "items": items})
     defs_grouped.sort(key=lambda x: (-x["acts"], -len(x["items"]), x["term"]))
     dump("definitions.json", defs_grouped)
+
+    dump_terms()
 
     # 4. Blast-radius / impact index (per-statute incoming & outgoing external cross-references)
     acts = {}

@@ -164,6 +164,7 @@
     <button class="tab-btn" data-tab="faults">Faults</button>
     <button class="tab-btn" data-tab="impact">What cites an act</button>
     <button class="tab-btn" data-tab="defs">Definitions</button>
+    <button class="tab-btn" data-tab="terms">Terms with several meanings</button>
     <button class="tab-btn" data-tab="about">Method</button>
   </div>
 </nav>
@@ -315,6 +316,25 @@
     </div>
   </section>
 
+  <!-- TAB 3b: TERMS WITH SEVERAL MEANINGS -->
+  <section id="tab-terms" class="panel">
+    <div class="card">
+      <div class="controls">
+        <input type="search" id="t-search" class="search-grow" placeholder="Search a term or an act, such as företag or 1999:1229">
+      </div>
+      <div class="meta-bar">
+        <span id="t-count">Loading...</span>
+        <span>Each definition states its own scope. "Proved" means Lean's kernel checked that the act, chapter or paragraph its scope words name is where the definition sits (<span class="mono">SweLaw/Scope</span>).</span>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Term</th><th>Act and place</th><th>Scope wording</th><th>Scope covers</th><th>Definition</th></tr></thead>
+          <tbody id="t-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <!-- TAB 4: METHODOLOGY -->
   <section id="tab-about" class="panel">
     <div class="card">
@@ -398,6 +418,7 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
     if (t === "faults") ensureFaults();
     if (t === "impact") ensureImpact();
     if (t === "defs") ensureDefs();
+    if (t === "terms") ensureTerms();
   });
 });
 
@@ -642,6 +663,28 @@ document.querySelectorAll("#d-filter-pills .pill").forEach(p => p.addEventListen
   state.dMode = p.dataset.mode;
   renderDefs();
 }));
+
+// ---------------- TERMS WITH SEVERAL MEANINGS ----------------
+let termRows = null, termQuery = "";
+async function ensureTerms() {
+  if (!termRows) termRows = await fetch("data/terms.json").then(r => r.json());
+  renderTerms();
+}
+function renderTerms() {
+  const q = termQuery.trim().toLowerCase();
+  const list = termRows.filter(r => !q || r[0].includes(q) || r[2].includes(q) || r[3].toLowerCase().includes(q));
+  const nTerms = new Set(list.map(r => r[0])).size;
+  document.getElementById("t-count").textContent = `${fmt(nTerms)} terms, ${fmt(list.length)} definitions`;
+  document.getElementById("t-tbody").innerHTML = list.slice(0, 400).map(r => `
+    <tr>
+      <td><strong>${esc(r[0])}</strong><div class="subtext">${r[1]} acts</div></td>
+      <td>${esc(r[2])} <span class="mono">${esc(r[4])}</span><div class="subtext">${esc(r[3])}</div></td>
+      <td>“${esc(r[5])}”</td>
+      <td>${r[6] ? `${esc(r[6])}<div class="mono subtext">${esc(r[7])}</div>` : `<span class="tag">not proved</span>`}</td>
+      <td class="subtext">${esc(r[8])}</td>
+    </tr>`).join("");
+}
+document.getElementById("t-search").addEventListener("input", e => { termQuery = e.target.value; if (termRows) renderTerms(); });
 
 // ---------------- ABOUT ----------------
 function renderAbout() {

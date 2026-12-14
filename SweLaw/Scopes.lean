@@ -1,0 +1,12 @@
+import SweLaw.Scope.Sc0
+import SweLaw.Scope.Sc1
+import SweLaw.Scope.Sc2
+import SweLaw.Scope.Sc3
+import SweLaw.Scope.Sc4
+import SweLaw.Scope.Sc5
+import SweLaw.Scope.Sc6
+import SweLaw.Scope.Sc7
+import SweLaw.Scope.Sc8
+import SweLaw.Scope.Sc9
+import SweLaw.Scope.Sc10
+import SweLaw.Scope.Sc11

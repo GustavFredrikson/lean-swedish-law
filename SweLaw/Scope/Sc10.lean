@@ -1,0 +1,78 @@
+import SweLaw.Kernel.Scope
+import SweLaw.D.D10
+
+namespace SweLaw.Scope.Sc10
+open SweLaw
+
+/-- Definitions in `SweLaw.D.D10.defs` (by position) of terms defined in more than one act, with the act, chapter or paragraph their scope words name. -/
+def claims : List (Nat × String × ScopeObj) := [
+  (11, "transportör", .chapter "sfs-1994-1009" "13"),
+  (12, "transportör", .chapter "sfs-1994-1009" "15"),
+  (13, "transportör", .act "sfs-2024-172"),
+  (14, "tredjeland", .act "sfs-2006-1043"),
+  (15, "tredjeland", .act "sfs-2016-1067"),
+  (16, "tredjeland", .act "sfs-2018-696"),
+  (25, "tungt fordon", .act "sfs-2024-172"),
+  (26, "tungt fordon", .act "sfs-2024-173"),
+  (35, "typgodkännande", .act "sfs-1998-1709"),
+  (36, "typgodkännande", .act "sfs-2011-318"),
+  (40, "undergrupp av fordon", .act "sfs-1997-1137"),
+  (41, "undergrupp av fordon", .act "sfs-2024-173"),
+  (48, "unionstullkodexen", .act "sfs-1994-1776"),
+  (49, "unionstullkodexen", .act "sfs-2016-1067"),
+  (50, "unionstullkodexen", .act "sfs-2018-696"),
+  (51, "unionstullkodexen", .act "sfs-2022-155"),
+  (52, "unionstullkodexen", .act "sfs-2022-156"),
+  (53, "unionstullkodexen", .act "sfs-2023-200"),
+  (60, "uppgiftsincident", .act "sfs-1990-314"),
+  (61, "uppgiftsincident", .act "sfs-2015-912"),
+  (62, "uppgiftsincident", .act "sfs-2017-182"),
+  (65, "upphandlande enhet", .act "sfs-2016-1146"),
+  (66, "upphandlande enhet", .act "sfs-2016-1147"),
+  (69, "uppskovsförfarandet", .act "sfs-1994-1776"),
+  (70, "uppskovsförfarandet", .act "sfs-2022-155"),
+  (71, "uppskovsförfarandet", .act "sfs-2022-156"),
+  (79, "utbildning", .act "sfs-1995-137"),
+  (80, "utbildning", .act "sfs-2010-800"),
+  (98, "utländskt kreditinstitut", .act "sfs-2007-528"),
+  (99, "utländskt kreditinstitut", .act "sfs-2010-751"),
+  (106, "utrustning", .act "sfs-2001-1084"),
+  (107, "utrustning", .act "sfs-2014-299"),
+  (108, "utrustning", .act "sfs-2016-363"),
+  (113, "utsläppande på marknaden", .act "sfs-2012-861"),
+  (114, "utsläppande på marknaden", .act "sfs-2016-392"),
+  (117, "utsläppsfritt fordon", .act "sfs-2016-836"),
+  (118, "utsläppsfritt fordon", .act "sfs-2024-172"),
+  (125, "uttagspunkt", .act "sfs-1999-716"),
+  (126, "uttagspunkt", .act "sfs-2017-1040"),
+  (129, "utträdesavtalet mellan förenade kungariket och eu", .act "sfs-2005-716"),
+  (130, "utträdesavtalet mellan förenade kungariket och eu", .act "sfs-2006-97"),
+  (143, "vara", .act "sfs-1989-978"),
+  (144, "vara", .chapter "sfs-1998-808" "14"),
+  (145, "vara", .act "sfs-2008-486"),
+  (146, "vara", .act "sfs-2022-260"),
+  (147, "vara etablerad i sverige", .act "sfs-2021-1000"),
+  (148, "vara etablerad i sverige", .act "sfs-2021-1001"),
+  (149, "vara etablerad i sverige", .act "sfs-2021-998"),
+  (150, "vara etablerad i sverige", .act "sfs-2021-999"),
+  (151, "vara etablerad i sverige", .act "sfs-2022-1274"),
+  (152, "vara etablerad i sverige", .act "sfs-2022-1276"),
+  (153, "vara etablerad i sverige", .act "sfs-2023-132"),
+  (154, "vara etablerad i sverige", .act "sfs-2023-133"),
+  (155, "vara etablerad i sverige", .act "sfs-2025-813"),
+  (156, "vara med digitala delar", .act "sfs-2008-486"),
+  (157, "vara med digitala delar", .act "sfs-2022-260"),
+  (168, "vattenområde", .chapter "sfs-1998-808" "11"),
+  (169, "vattenområde", .chapter "sfs-2013-251" "3"),
+  (171, "vattenskoter", .act "sfs-1993-1053"),
+  (172, "vattenskoter", .act "sfs-2021-626"),
+  (183, "verksamhet eller åtgärd för förnybar energi", .act "sfs-2005-403"),
+  (184, "verksamhet eller åtgärd för förnybar energi", .act "sfs-2006-1043"),
+  (185, "verksamhet eller åtgärd för förnybar energi", .act "sfs-2026-399"),
+  (187, "verksamhetsbidrag", .act "sfs-2010-2008"),
+  (188, "verksamhetsbidrag", .act "sfs-2021-12")]
+
+/-- Each claim names its definition's term, and its scope object covers the place of the definition. -/
+theorem covers : ScopeObj.checkAll SweLaw.D.D10.defs claims = true := by decide +kernel
+
+end SweLaw.Scope.Sc10

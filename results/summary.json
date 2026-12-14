@@ -27,7 +27,8 @@
  "modules": {
   "S": 67,
   "R": 213,
-  "F": 10
+  "F": 10,
+  "Scope": 12
  },
  "faults_by_context": {
   "live": 303,
@@ -45,5 +46,15 @@
  "live_checks": {
   "invalid_at_enactment": 70,
   "inconsistent_update": 21
+ },
+ "terms_several_meanings": {
+  "terms": 244,
+  "definitions": 714,
+  "scope_proved": {
+   "act": 664,
+   "chapter": 41,
+   "paragraph": 5
+  },
+  "scope_not_proved": 4
  }
 }

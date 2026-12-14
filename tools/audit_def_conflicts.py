@@ -81,6 +81,11 @@ def main():
     out_path = os.path.join(ROOT, "results", "definition_conflicts.md")
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
+    with open(os.path.join(ROOT, "results", "definition_conflicts.csv"), "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["term", "acts", "citing_pairs", "distinct_wordings"])
+        for n_pairs, n_words, n_acts, term, _, _ in linked:
+            w.writerow([term, n_acts, n_pairs, n_words])
     print(f"Wrote {out_path} ({len(linked)} cross-referencing multi-statute terms)")
 
 

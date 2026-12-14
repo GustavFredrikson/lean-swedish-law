@@ -1,0 +1,76 @@
+import SweLaw.Kernel.Scope
+import SweLaw.D.D1
+
+namespace SweLaw.Scope.Sc1
+open SweLaw
+
+/-- Definitions in `SweLaw.D.D1.defs` (by position) of terms defined in more than one act, with the act, chapter or paragraph their scope words name. -/
+def claims : List (Nat × String × ScopeObj) := [
+  (17, "betydande filial", .act "sfs-2004-297"),
+  (18, "betydande filial", .act "sfs-2007-528"),
+  (26, "bidragsår", .act "sfs-1991-931"),
+  (27, "bidragsår", .act "sfs-2010-2008"),
+  (28, "bidragsår", .act "sfs-2011-65"),
+  (29, "bidragsår", .act "sfs-2021-12"),
+  (32, "bilinspektör", .act "sfs-1998-786"),
+  (33, "bilinspektör", .act "sfs-2002-574"),
+  (34, "bilinspektör", .act "sfs-2012-211"),
+  (35, "bilinspektör", .act "sfs-2012-237"),
+  (42, "biodrivmedel", .act "sfs-2010-598"),
+  (43, "biodrivmedel", .act "sfs-2011-319"),
+  (44, "biodrivmedel", .act "sfs-2012-873"),
+  (45, "biodrivmedel", .act "sfs-2017-1201"),
+  (49, "biomassa", .act "sfs-2010-598"),
+  (50, "biomassa", .act "sfs-2013-252"),
+  (51, "biomassa", .act "sfs-2017-1201"),
+  (52, "biomassa", .act "sfs-2024-626"),
+  (53, "biomassa", .act "sfs-2025-1258"),
+  (55, "blandat finansiellt holdingföretag", .act "sfs-2004-297"),
+  (56, "blandat finansiellt holdingföretag", .act "sfs-2007-528"),
+  (57, "blandat finansiellt moderholdingföretag inom ees", .act "sfs-2004-297"),
+  (58, "blandat finansiellt moderholdingföretag inom ees", .act "sfs-2007-528"),
+  (59, "blandning", .chapter "sfs-1998-808" "14"),
+  (60, "blandning", .act "sfs-2013-254"),
+  (70, "bostadslägenhet", .act "sfs-1991-614"),
+  (71, "bostadslägenhet", .act "sfs-2002-93"),
+  (73, "bredbandsnät", .act "sfs-2016-534"),
+  (74, "bredbandsnät", .act "sfs-2022-1491"),
+  (81, "bränsle", .act "sfs-2013-252"),
+  (82, "bränsle", .act "sfs-2018-471"),
+  (101, "byggnad", .act "sfs-2010-900"),
+  (102, "byggnad", .act "sfs-2016-837"),
+  (112, "bästa tillgängliga teknik", .act "sfs-2013-250"),
+  (113, "bästa tillgängliga teknik", .act "sfs-2020-614"),
+  (114, "börs", .act "sfs-1991-980"),
+  (115, "börs", .act "sfs-2007-528"),
+  (118, "central motpart", .act "sfs-1999-1309"),
+  (119, "central motpart", .act "sfs-2007-528"),
+  (124, "certifikat", .act "sfs-2007-528"),
+  (125, "certifikat", .act "sfs-2010-900"),
+  (128, "chefsöverläkare", .act "sfs-1991-1128"),
+  (129, "chefsöverläkare", .act "sfs-1991-1129"),
+  (156, "det datoriserade systemet", .act "sfs-1994-1776"),
+  (157, "det datoriserade systemet", .act "sfs-2022-155"),
+  (158, "det datoriserade systemet", .act "sfs-2022-156"),
+  (166, "dieselbränsle", .act "sfs-2011-319"),
+  (167, "dieselbränsle", .act "sfs-2014-509"),
+  (171, "digital tjänst", .act "sfs-2008-486"),
+  (172, "digital tjänst", .act "sfs-2022-260"),
+  (173, "digitalt innehåll", .act "sfs-2008-486"),
+  (174, "digitalt innehåll", .act "sfs-2022-260"),
+  (182, "distansförsäljning", .act "sfs-2016-1067"),
+  (183, "distansförsäljning", .act "sfs-2018-696"),
+  (184, "distansundervisning", .act "sfs-2007-1470"),
+  (185, "distansundervisning", .act "sfs-2010-800"),
+  (188, "distributör", .act "sfs-2012-861"),
+  (189, "distributör", .act "sfs-2014-425"),
+  (190, "distributör", .act "sfs-2016-392"),
+  (196, "dna-analys", .act "sfs-2018-1693"),
+  (197, "dna-analys", .act "sfs-2020-422"),
+  (198, "dna-profil", .act "sfs-2018-1693"),
+  (199, "dna-profil", .act "sfs-2020-422")]
+
+/-- Each claim names its definition's term, and its scope object covers the place of the definition. -/
+theorem covers : ScopeObj.checkAll SweLaw.D.D1.defs claims = true := by decide +kernel
+
+end SweLaw.Scope.Sc1

@@ -192,6 +192,28 @@ Random samples of live faults were checked by an AI assistant reading the source
 - **AI-flagged contradictions: none.** The pipeline makes no LLM calls. Any future AI-read finding will go in its own
   file and will never be marked proved.
 
+## Terms with several meanings
+
+A word does not have to mean the same thing in every act, and here it does not. The definitions layer
+(`SweLaw/D`) holds 2,296 definitions of 1,809 terms; 244 terms are defined in more than one act, by 714
+definitions. `tools/terms_several_meanings.py` lists each of them with its act, its place and its scope words
+("i denna lag", "i denna förordning", "i denna balk", "i detta kapitel", "i denna paragraf") in
+`results/terms_several_meanings.csv` (short view: `results/terms_several_meanings.md`). Each definition is kept
+apart from the others: `företag` in 1998:1620 and `företag` in 33 a kap. of skatteförfarandelagen are two `Def`s
+with two scopes, not one meaning. The column `in_definition_conflicts` marks the 127 terms of
+[`results/definition_conflicts.md`](results/definition_conflicts.md) (from `tools/audit_def_conflicts.py`), whose
+defining acts cite each other: there a reader moving between the acts meets both meanings.
+
+**Proved** (`SweLaw/Scope`, `decide +kernel`): for 710 of the 714 definitions, the scope object that the words name
+covers the place of the definition. 664 act scopes: the scope is the act the definition sits in. 41 chapter scopes
+("i detta kapitel"): the definition sits in a paragraph "K:N" of that act, and the scope is chapter K of that act.
+5 paragraph scopes: the scope is that paragraph. `ScopeObj.checkAll_sound` states what the check gives.
+
+**Not proved** (`results/terms_scope_not_proved.csv`, 4, with the reason): scope words that go on past the act or
+paragraph ("i denna lag, om inte annat anges, ...", "i denna paragraf och 20 § ..."). Those need legal reading.
+The proof says where a scope applies; it does not say whether two definitions of a term differ in substance, nor
+does it read narrower rules inside a definition ("1. i 8 a, 8 b och 25 b kap., ...").
+
 ## Limits
 
 - **The source.** The structure is that of `lexifina/sweden-law`. That source leaves out some paragraphs with dated
