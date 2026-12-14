@@ -1,0 +1,52 @@
+name: Full Lean build (no cache)
+
+# Re-checks every proof from scratch: no actions/cache for .lake, so Lake
+# rebuilds all modules. Only the elan toolchain download is cached.
+# Runs weekly, on demand, on manually pushed v* tags, and as a required gate
+# inside the Release workflow (workflow_call). Tags created by Release itself use
+# GITHUB_TOKEN and do not trigger the tag-push event; the workflow_call gate covers them.
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # Mon 01:00 UTC = 02:00 CET / 03:00 CEST, the night after Sunday in Stockholm
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  full-build:
+    name: Full Lean build (no .lake cache)
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # When called from Release (workflow_run), build the commit CI tested.
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Check for sorry, native_decide, or custom axioms
+        run: |
+          if grep -rnE '\b(sorry|native_decide|axiom|admit)\b' SweLaw/ SweLaw.lean; then
+            echo "Forbidden proof escape found!"
+            exit 1
+          fi
+
+      # Toolchain download is ~1 GB; cache it per lean-toolchain.
+      - name: Cache elan and Lean toolchain
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ hashFiles('lean-toolchain') }}
+
+      - name: Install elan and Lean toolchain
+        run: |
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build and verify all Lean modules from scratch (fresh checkout, no .lake)
+        run: lake build
