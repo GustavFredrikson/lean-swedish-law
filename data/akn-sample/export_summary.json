@@ -1,0 +1,26 @@
+{
+ "source_commit": "773972bb09",
+ "source_date": "2026-10-28",
+ "acts_in_force": 5,
+ "acts_exported": 5,
+ "refs_read": 970,
+ "refs_placed_inline": 970,
+ "refs_merged_same_words_same_target": 0,
+ "refs_not_placed": 0,
+ "mref_groups": 180,
+ "refs_nested_in_ref": 9,
+ "punkter_renumbered": 0,
+ "punkter_not_found": 0,
+ "refs_resolved": 949,
+ "refs_by_class": {
+  "repealed-target": 8,
+  "repealed-target-unproved": 1,
+  "resolved": 516,
+  "uncertain-scope": 433,
+  "unresolved-target": 12
+ },
+ "faults_published": 8,
+ "faults_marked": 8,
+ "faults_marked_inline": 8,
+ "faults_marked_at_stycke_end": 0
+}

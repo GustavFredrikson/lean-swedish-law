@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:lsl="https://github.com/GustavFredrikson/lean-swedish-law/ns/akn-export">
+ <act name="act" contains="singleVersion">
+  <meta>
+   <identification source="#lean-swedish-law">
+    <FRBRWork>
+     <FRBRthis value="/akn/se/act/2020-04-03/2020-208/!main" />
+     <FRBRuri value="/akn/se/act/2020-04-03/2020-208" />
+     <FRBRalias value="Förordning (2020:208) om stöd vid korttidsarbete" name="title" />
+     <FRBRdate date="2020-04-03" name="issued" />
+     <FRBRdate date="2020-04-07" name="entryIntoForce" />
+     <FRBRauthor href="#sfs" />
+     <FRBRcountry value="se" />
+     <FRBRnumber value="2020:208" />
+     <FRBRname value="SFS 2020:208" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/se/act/2020-04-03/2020-208/swe@2026-10-28/!main" />
+     <FRBRuri value="/akn/se/act/2020-04-03/2020-208/swe@2026-10-28" />
+     <FRBRdate date="2026-10-28" name="consolidatedTextAsOf" />
+     <FRBRauthor href="#rkrattsbaser" />
+     <FRBRlanguage language="swe" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/se/act/2020-04-03/2020-208/swe@2026-10-28/!main.xml" />
+     <FRBRuri value="/akn/se/act/2020-04-03/2020-208/swe@2026-10-28.akn" />
+     <FRBRdate date="2026-10-28" name="generation" />
+     <FRBRauthor href="#lean-swedish-law" />
+    </FRBRManifestation>
+   </identification>
+   <references source="#lean-swedish-law">
+    <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
+    <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
+    <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
+   </references>
+   <notes source="#lean-swedish-law">
+    <note eId="note_fault_e069f3c9f988" class="repealed-target">
+     <p>Reference to law not in force (proved fault e069f3c9f988): 1 § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+    <note eId="note_fault_48e12f36e0e9" class="repealed-target">
+     <p>Reference to law not in force (proved fault 48e12f36e0e9): 4 § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+    <note eId="note_fault_68d09f9e76df" class="repealed-target">
+     <p>Reference to law not in force (proved fault 68d09f9e76df): 6 § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+    <note eId="note_fault_73007033d6d5" class="repealed-target">
+     <p>Reference to law not in force (proved fault 73007033d6d5): 8a § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+    <note eId="note_fault_9ea7cd735ed7" class="repealed-target">
+     <p>Reference to law not in force (proved fault 9ea7cd735ed7): 8b § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+    <note eId="note_fault_648af2b2081f" class="repealed-target">
+     <p>Reference to law not in force (proved fault 648af2b2081f): 8c § SFS 2020:208 stycke 1 cites Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete, which is time-limited until 2023-01-01. Context: live. Proved in SweLaw.F.F8.</p>
+    </note>
+   </notes>
+   <proprietary source="#lean-swedish-law">
+    <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="2020/208/" official="https://data.riksdagen.se/dokument/sfs-2020-208.html" />
+    <lsl:status amendedThrough="2022:152" department="Finansdepartementet S1" completeInSource="true" />
+   </proprietary>
+  </meta>
+  <body>
+   <section eId="sec_1">
+    <num>1 §</num>
+    <paragraph eId="sec_1__para_1">
+     <content>
+      <p>Denna förordning gäller vid tillämpning av <ref href="/akn/se/act/2013-11-28/2013-948">lagen (2013:948)</ref> om stöd vid korttidsarbete och <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">lagen (2021:937)</ref><noteRef href="#note_fault_e069f3c9f988" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_1__para_2">
+     <content>
+      <p>Förordningen är meddelad med stöd av</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_1__para_3">
+     <content>
+      <p>- 4 § lagen om stöd vid korttidsarbete i fråga om <ref href="#sec_5" class="uncertain-scope">5 §</ref>,</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_1__para_4">
+     <content>
+      <p>- <ref href="/akn/se/act/1974-02-28/1974-152#chp_8__sec_11">8 kap. 11 § regeringsformen</ref> i fråga om <ref href="#sec_9" class="uncertain-scope">9 §</ref>,</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_1__para_5">
+     <content>
+      <p>- <ref href="/akn/se/act/1974-02-28/1974-152#chp_8__sec_7">8 kap. 7 § regeringsformen</ref> i fråga om övriga bestämmelser.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_2">
+    <num>2 §</num>
+    <paragraph eId="sec_2__para_1">
+     <intro>
+      <p>En ansökan om godkännande enligt <ref href="/akn/se/act/2013-11-28/2013-948#sec_5a">5 a § lagen (2013:948)</ref> om stöd vid korttidsarbete ska innehålla uppgifter om</p>
+     </intro>
+     <point eId="sec_2__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>den ansökande arbetsgivaren, och</p>
+      </content>
+     </point>
+     <point eId="sec_2__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>huruvida förutsättningarna för stöd enligt 5 a och 5 b §§ lagen om stöd vid korttidsarbete är uppfyllda.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_2__para_2">
+     <content>
+      <p>Tillsammans med ansökan ska det lämnas ekonomiskt eller annat underlag som styrker uppgifterna enligt <ref href="#sec_2__para_1__point_2">första stycket 2</ref>.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_3">
+    <num>3 §</num>
+    <paragraph eId="sec_3__para_1">
+     <intro>
+      <p>En ansökan om preliminärt stöd enligt <ref href="/akn/se/act/2013-11-28/2013-948#sec_18">18 § lagen (2013:948)</ref> om stöd vid korttidsarbete ska innehålla uppgifter om</p>
+     </intro>
+     <point eId="sec_3__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>den ansökande arbetsgivaren,</p>
+      </content>
+     </point>
+     <point eId="sec_3__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>huruvida arbetsgivaren är bunden av ett sådant kollektivavtal som avses i 15 § lagen om stöd vid korttidsarbete,</p>
+      </content>
+     </point>
+     <point eId="sec_3__para_1__point_3">
+      <num>3.</num>
+      <content>
+       <p>huruvida förutsättningarna för stöd är uppfyllda, och</p>
+      </content>
+     </point>
+     <point eId="sec_3__para_1__point_4">
+      <num>4.</num>
+      <content>
+       <p>det belopp som begärs.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_3__para_2">
+     <content>
+      <p>Uppgifterna enligt <mref><ref href="#sec_3__para_1__point_3">första</ref> stycket <ref href="#sec_3__para_1__point_4">3</ref> och 4</mref> ska redovisas för varje arbetstagare som preliminärt stöd söks för. Person- eller samordningsnummer ska anges för varje arbetstagare.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_3__para_3">
+     <content>
+      <p>Uppgifterna i en ansökan om preliminärt stöd ska lämnas på heder och samvete.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_3__para_4">
+     <intro>
+      <p>Tillsammans med ansökan ska det lämnas</p>
+     </intro>
+     <point eId="sec_3__para_4__point_1">
+      <num>1.</num>
+      <content>
+       <p>sådana kollektivavtal som avses i <ref href="/akn/se/act/2020-04-03/2020-208" class="unresolved-target">15 §</ref> 1 och 2 <ref href="/akn/se/act/2013-11-28/2013-948">lagen (2013:948)</ref> om stöd vid korttidsarbete, eller</p>
+      </content>
+     </point>
+     <point eId="sec_3__para_4__point_2">
+      <num>2.</num>
+      <content>
+       <p>sådant skriftligt avtal mellan arbetsgivaren och arbetstagaren som avses i 16 § 1 lagen om stöd vid korttidsarbete samt handlingar som visar att övriga förutsättningar i 16 § lagen om stöd vid korttidsarbete är uppfyllda. Förordning (2020:933).</p>
+      </content>
+     </point>
+    </paragraph>
+   </section>
+   <section eId="sec_4">
+    <num>4 §</num>
+    <paragraph eId="sec_4__para_1">
+     <intro>
+      <p>En anmälan om avstämning enligt <ref href="/akn/se/act/2013-11-28/2013-948#sec_29">29 § lagen (2013:948)</ref> om stöd vid korttidsarbete och 3 § <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">lagen (2021:937)</ref><noteRef href="#note_fault_48e12f36e0e9" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete ska innehålla uppgifter om</p>
+     </intro>
+     <point eId="sec_4__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>arbetsgivaren,</p>
+      </content>
+     </point>
+     <point eId="sec_4__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>omfattningen av arbetstagarens frånvaro under avstämningsperioden,</p>
+      </content>
+     </point>
+     <point eId="sec_4__para_1__point_3">
+      <num>3.</num>
+      <content>
+       <p>det eventuella belopp som begärs, och</p>
+      </content>
+     </point>
+     <point eId="sec_4__para_1__point_4">
+      <num>4.</num>
+      <content>
+       <p>det eventuella belopp som arbetsgivaren är skyldig att betala.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_4__para_2">
+     <content>
+      <p>Uppgifterna enligt <mref><ref href="#sec_4__para_1__point_2">första</ref> stycket 2-<ref href="#sec_4__para_1__point_4">4</ref></mref> ska redovisas för varje arbetstagare som preliminärt stöd lämnats för. Person- eller samordningsnummer ska anges för varje arbetstagare.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_4__para_3">
+     <content>
+      <p>Uppgifterna i en anmälan om avstämning ska lämnas på heder och samvete. Förordning (2021:940).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_5">
+    <num>5 §</num>
+    <paragraph eId="sec_5__para_1">
+     <content>
+      <p>Det gränsbelopp som avses i <ref href="/akn/se/act/2013-11-28/2013-948#sec_4">4 § 2 lagen (2013:948)</ref> om stöd vid korttidsarbete ska vara 44 000 kronor.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_6">
+    <num>6 §</num>
+    <paragraph eId="sec_6__para_1">
+     <content>
+      <p>Stöd enligt <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">9 § första stycket första meningen lagen (2021:937)</ref><noteRef href="#note_fault_68d09f9e76df" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete ska betalas ut skyndsamt av Tillväxtverket till arbetsgivaren. Förordning (2022:152).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_7">
+    <num>7 §</num>
+    <paragraph eId="sec_7__para_1">
+     <content>
+      <p>Om det finns ett överskott på skattekontot efter att preliminärt eller slutligt stöd har krediterats enligt <ref href="/akn/se/act/2013-11-28/2013-948#sec_32">32 § lagen (2013:948)</ref> om stöd vid korttidsarbete, ska det överskjutande beloppet automatiskt betalas ut till det konto som har registrerats hos ett bank- eller kreditmarknadsföretag enligt <ref href="/akn/se/act/2011-12-01/2011-1261#chp_14__sec_8">14 kap. 8 § skatteförfarandeförordningen (2011:1261)</ref>. Skatteverket får besluta om utbetalning på annat sätt om särskilda förhållanden motiverar det. Förordning (2022:152).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_8" status="removed">
+    <num>8 §</num>
+    <content>
+     <p>Har upphävts genom förordning (2022:152).</p>
+    </content>
+   </section>
+   <section eId="sec_8a">
+    <num>8 a §</num>
+    <paragraph eId="sec_8a__para_1">
+     <content>
+      <p>Arbetsförmedlingen, Försäkringskassan, Kronofogdemyndigheten, Migrationsverket, Pensionsmyndigheten, Skatteverket och Tillväxtverket ska underrätta handläggande myndighet om det i fråga om arbetsgivare kan antas att godkännande enligt <ref href="/akn/se/act/2013-11-28/2013-948#sec_5a">5 a § lagen (2013:948)</ref> om stöd vid korttidsarbete har beslutats felaktigt eller att stöd enligt den lagen eller <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">lagen (2021:937)</ref><noteRef href="#note_fault_73007033d6d5" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete har beslutats eller betalats ut felaktigt eller med ett för högt belopp. Skyldigheten gäller dock inte i Skatteverkets brottsbekämpande verksamhet.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_8b">
+    <num>8 b §</num>
+    <paragraph eId="sec_8b__para_1">
+     <content>
+      <p>Tillväxtverket ska göra en anmälan till åklagare så snart det finns anledning att anta att någon har gjort sig skyldig till brott enligt <mref>9 kap. <ref href="/akn/se/act/1962-12-21/1962-700#chp_9__sec_1">1</ref>-<ref href="/akn/se/act/1962-12-21/1962-700#chp_9__sec_3">3</ref> och <ref href="/akn/se/act/1962-12-21/1962-700#chp_9__sec_11">11</ref> §§ brottsbalken</mref>, om gärningen har samband med <ref href="/akn/se/act/2013-11-28/2013-948">lagen (2013:948)</ref> om stöd vid korttidsarbete eller <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">lagen (2021:937)</ref><noteRef href="#note_fault_9ea7cd735ed7" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete. En skyldighet för Skatteverket att anmäla sådana brott om gärningen har samband med lagen om stöd vid korttidsarbete finns i <ref href="/akn/se/act/2011-12-01/2011-1261#chp_18__sec_8">18 kap. 8 § skatteförfarandeförordningen (2011:1261)</ref>. Förordning (2021:940).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_8c">
+    <num>8 c §</num>
+    <paragraph eId="sec_8c__para_1">
+     <content>
+      <p>Tillväxtverket ska på begäran av Skatteverket lämna de uppgifter om beslut i ärenden enligt <ref href="/akn/se/act/2013-11-28/2013-948">lagen (2013:948)</ref> om stöd vid korttidsarbete och <ref href="/akn/se/act/2021-10-22/2021-937" class="repealed-target">lagen (2021:937)</ref><noteRef href="#note_fault_648af2b2081f" class="repealed-target" /> om ny anmälan om avstämning av stöd vid korttidsarbete som behövs för Skatteverkets handläggning enligt lagen om stöd vid korttidsarbete eller för beskattningsverksamheten.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_9">
+    <num>9 §</num>
+    <paragraph eId="sec_9__para_1">
+     <content>
+      <p>Skatteverket får meddela ytterligare föreskrifter om verkställigheten av <ref href="/akn/se/act/2013-11-28/2013-948">lagen (2013:948)</ref> om stöd vid korttidsarbete och föreskrifter om verkställigheten av denna förordning. Förordning (2022:152).</p>
+     </content>
+    </paragraph>
+   </section>
+  </body>
+ </act>
+</akomaNtoso>

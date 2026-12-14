@@ -1,0 +1,793 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:lsl="https://github.com/GustavFredrikson/lean-swedish-law/ns/akn-export">
+ <act name="act" contains="singleVersion">
+  <meta>
+   <identification source="#lean-swedish-law">
+    <FRBRWork>
+     <FRBRthis value="/akn/se/act/1977-06-09/1977-480/!main" />
+     <FRBRuri value="/akn/se/act/1977-06-09/1977-480" />
+     <FRBRalias value="Semesterlag (1977:480)" name="title" />
+     <FRBRdate date="1977-06-09" name="issued" />
+     <FRBRdate date="1978-01-01" name="entryIntoForce" />
+     <FRBRauthor href="#sfs" />
+     <FRBRcountry value="se" />
+     <FRBRnumber value="1977:480" />
+     <FRBRname value="SFS 1977:480" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/se/act/1977-06-09/1977-480/swe@2026-10-28/!main" />
+     <FRBRuri value="/akn/se/act/1977-06-09/1977-480/swe@2026-10-28" />
+     <FRBRdate date="2026-10-28" name="consolidatedTextAsOf" />
+     <FRBRauthor href="#rkrattsbaser" />
+     <FRBRlanguage language="swe" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/se/act/1977-06-09/1977-480/swe@2026-10-28/!main.xml" />
+     <FRBRuri value="/akn/se/act/1977-06-09/1977-480/swe@2026-10-28.akn" />
+     <FRBRdate date="2026-10-28" name="generation" />
+     <FRBRauthor href="#lean-swedish-law" />
+    </FRBRManifestation>
+   </identification>
+   <references source="#lean-swedish-law">
+    <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
+    <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
+    <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
+   </references>
+   <proprietary source="#lean-swedish-law">
+    <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="1977/480/" official="https://data.riksdagen.se/dokument/sfs-1977-480.html" />
+    <lsl:status amendedThrough="2014:424" department="Arbetsmarknadsdepartementet ARM" completeInSource="true" />
+   </proprietary>
+  </meta>
+  <body>
+   <section eId="sec_1">
+    <num>1 §</num>
+    <paragraph eId="sec_1__para_1">
+     <content>
+      <p>Arbetstagare har rätt till semesterförmåner enligt denna lag. Semesterförmånerna utgörs av semesterledighet, semesterlön och semesterersättning.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_1__para_2">
+     <intro>
+      <p>Särskilda bestämmelser för vissa arbetstagare finns i</p>
+     </intro>
+     <point eId="sec_1__para_2__point_1">
+      <num>1.</num>
+      <content>
+       <p><ref href="/akn/se/act/1963-05-17/1963-115">lagen (1963:115)</ref> om förlängd semester för vissa arbetstagare med radiologiskt arbete,</p>
+      </content>
+     </point>
+     <point eId="sec_1__para_2__point_2">
+      <num>2.</num>
+      <content>
+       <p><ref href="/akn/se/act/2010-05-27/2010-449">lagen (2010:449)</ref> om Försvarsmaktens personal vid internationella militära insatser, och</p>
+      </content>
+     </point>
+     <point eId="sec_1__para_2__point_3">
+      <num>3.</num>
+      <content>
+       <p><ref href="/akn/se/act/2012-05-31/2012-332">lagen (2012:332)</ref> om vissa försvarsmaktsanställningar.</p>
+      </content>
+     </point>
+    </paragraph>
+   </section>
+   <section eId="sec_2">
+    <num>2 §</num>
+    <paragraph eId="sec_2__para_1">
+     <content>
+      <p>Ett avtal, som innebär att arbetstagares rättigheter enligt denna lag inskränks, är ogiltigt i den delen. Detta gäller dock inte, om något annat framgår av lagen.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_2a">
+    <num>2 a §</num>
+    <paragraph eId="sec_2a__para_1">
+     <content>
+      <p>Genom avtal får avvikelse göras från <mref><ref href="#sec_5">5</ref>, <ref href="#sec_12">12</ref>, <ref href="#sec_12b">12 b</ref>, <ref href="#sec_19">19</ref>-<ref href="#sec_21">21</ref> och <ref href="#sec_30a">30 a</ref> §§</mref>, i den utsträckning som framgår av de bestämmelserna.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_2a__para_2">
+     <content>
+      <p>Genom kollektivavtal, som på arbetstagarsidan har slutits eller godkänts av en central arbetstagarorganisation, får avvikelse göras från <mref><ref href="#sec_3">3</ref>, <ref href="#sec_3a">3 a</ref>, <ref href="#sec_9">9</ref>, <ref href="#sec_11">11</ref> § andra stycket</mref>, <mref><ref href="#sec_16">16</ref>-<ref href="#sec_16b">16 b</ref>, <ref href="#sec_22">22</ref>, <ref href="#sec_26">26</ref>, <ref href="#sec_26a">26 a</ref>, <ref href="#sec_29">29</ref>, <ref href="#sec_29a">29 a</ref> och <ref href="#sec_30">30</ref> §§</mref>.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_2a__para_3">
+     <content>
+      <p>En arbetsgivare, som är bunden av ett kollektivavtal som omfattar frågor som avses i <mref><ref href="#sec_2a__para_1">första</ref> och <ref href="#sec_2a__para_2">andra</ref> styckena</mref>, får i dessa frågor tillämpa avtalet även på en arbetstagare som inte är medlem av den avtalsslutande arbetstagarorganisationen. Detta gäller under förutsättning att arbetstagaren sysselsätts i arbete som avses med avtalet och inte omfattas av något annat tillämpligt kollektivavtal.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_3">
+    <num>3 §</num>
+    <paragraph eId="sec_3__para_1">
+     <content>
+      <p>Med semesterår avses tiden från och med den 1 april ett år till och med den 31 mars påföljande år. Motsvarande tid närmast före ett semesterår kallas intjänandeår.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_3a">
+    <num>3 a §</num>
+    <paragraph eId="sec_3a__para_1">
+     <content>
+      <p>Semesterledighet avser hela dagar. I ledigheten ingår enstaka semesterdagar eller en period av semesterdagar, inklusive arbetsfria dagar. Ledigheten börjar och slutar med en semesterdag.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_3a__para_2">
+     <content>
+      <p>Lördag och söndag räknas inte som semesterdagar annat än i fall som avses i <ref href="#sec_9__para_3">9 § tredje stycket</ref>. Med söndag jämställs allmän helgdag samt midsommarafton, julafton och nyårsafton.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4">
+    <num>4 §</num>
+    <paragraph eId="sec_4__para_1">
+     <content>
+      <p>En arbetstagare har rätt till tjugofem semesterdagar varje semesterår. Om anställningen påbörjas efter den 31 augusti under semesteråret, har arbetstagaren rätt till endast fem semesterdagar.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_4__para_2">
+     <content>
+      <p>Under semesterledighet ska arbetstagaren ha semesterlön, om sådan har tjänats in enligt <ref href="#sec_7" class="uncertain-scope">7 §</ref>. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_5">
+    <num>5 §</num>
+    <paragraph eId="sec_5__para_1">
+     <content>
+      <p>När det gäller en anställning som avses pågå i högst tre månader och som inte varar längre tid, får det avtalas att semesterledighet inte ska läggas ut. I sådant fall har arbetstagaren rätt till semesterersättning.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_5__para_2">
+     <content>
+      <p>Arbetstagare i gymnasial lärlingsanställning har rätt till semesterledighet enbart om detta har avtalats särskilt. En arbetstagare i sådan anställning har rätt till semesterersättning för den semesterlön som tjänats in men inte tagits ut. Sådan ersättning ska, om inte annat avtalats eller följer av <mref>28 § <ref href="#sec_28__para_1">första</ref> och <ref href="#sec_28__para_2">andra</ref> styckena</mref> eller <ref href="#sec_30">30 §</ref>, betalas ut senast en månad efter vårterminens slut.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_6">
+    <num>6 §</num>
+    <paragraph eId="sec_6__para_1">
+     <content>
+      <p>En arbetstagare som byter anställning har rätt till semesterledighet i den nya anställningen endast i den utsträckning arbetstagaren inte redan har haft sådan ledighet i den tidigare anställningen.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_6__para_2">
+     <content>
+      <p>Om överföring av semesterförmåner till ny anställning hos samma arbetsgivare finns bestämmelser i <ref href="#sec_30b">30 b §</ref>.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_7">
+    <num>7 §</num>
+    <paragraph eId="sec_7__para_1">
+     <content>
+      <p>Antalet semesterdagar med semesterlön beräknas på följande sätt. Från de dagar arbetstagaren har varit anställd hos arbetsgivaren under intjänandeåret (anställningstiden) subtraheras de dagar då arbetstagaren varit helt frånvarande från arbetet utan lön. Frånvaro som beror på semesterledighet, permittering, korttidsarbete eller ledighet som enligt <mref><ref href="#sec_17" class="uncertain-scope">17</ref>-<ref href="#sec_17b" class="uncertain-scope">17 b</ref> §§</mref> är semesterlönegrundande, liksom arbetsfria dagar som infaller under sådana frånvaroperioder, ska dock räknas in i anställningstiden. Differensen divideras med antalet dagar under intjänandeåret. Kvoten multipliceras med tjugofem. Om ett brutet tal då uppstår, avrundas detta till närmast högre hela tal. Lag (2013:950).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_8">
+    <num>8 §</num>
+    <paragraph eId="sec_8__para_1">
+     <content>
+      <p>En arbetstagare får avstå från rätt till semesterledighet som inte är förenad med semesterlön.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_8__para_2">
+     <content>
+      <p>En arbetstagare ska på begäran lämna arbetsgivaren besked om sina önskemål när det gäller utläggningen av semesterledighet utan semesterlön eller i vilken omfattning arbetstagaren önskar avstå från sådan ledighet. Besked behöver inte lämnas innan arbetsgivaren har meddelat hur många semesterdagar utan lön arbetstagaren har eller kan beräknas få rätt till.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_8__para_3">
+     <content>
+      <p>Har semesterledighet utan lön lagts ut med anledning av arbetstagarens besked enligt <ref href="#sec_8__para_1">första stycket</ref>, får arbetstagaren inte senare avstå från ledigheten utom i fall som anges i <ref href="#sec_13" class="uncertain-scope">13 §</ref>. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_9">
+    <num>9 §</num>
+    <paragraph eId="sec_9__para_1">
+     <content>
+      <p>En arbetstagare, som regelbundet arbetar lördag eller söndag eller båda dessa dagar, har vid semesterledighet som omfattar minst fem dagar rätt till ledighet motsvarande tid av veckoslut, dels under semesterledigheten, dels antingen omedelbart före eller omedelbart efter denna. Omfattar semesterledigheten minst nitton dagar har arbetstagaren rätt till ledighet motsvarande tid av veckoslut såväl omedelbart före som omedelbart efter ledigheten, om inte särskilda skäl talar emot detta.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_9__para_2">
+     <content>
+      <p>Har i fall som avses i <ref href="#sec_9__para_1">första stycket</ref> arbetstagaren ledighet av motsvarande omfattning en veckodag, som inte är lördag eller söndag, och som infaller under semesterledigheten, räknas den veckodagen som semesterdag.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_9__para_3">
+     <content>
+      <p>Om semesterledigheten är kortare än fem dagar och arbetstagaren är ledig en lördag eller söndag, som annars skulle ha utgjort arbetsdag, räknas sådan dag som semesterdag. Arbetsfri dag ska då inte anses som semesterdag.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_10">
+    <num>10 §</num>
+    <paragraph eId="sec_10__para_1">
+     <content>
+      <p>Mellan parter som träffar kollektivavtal om löner och allmänna anställningsvillkor bör det, om arbetstagarparten begär det, även träffas kollektivavtal om medbestämmanderätt för arbetstagarna i frågor som rör förläggningen av semesterledighet. I fråga om en arbetstagare för vilken ett sådant avtal inte har träffats gäller bestämmelserna i <mref><ref href="#sec_10__para_2">andra</ref> och <ref href="#sec_10__para_3">tredje</ref> styckena</mref>.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_10__para_2">
+     <content>
+      <p>Det som föreskrivs om arbetsgivares förhandlingsskyldighet i <mref><ref href="/akn/se/act/1976-06-10/1976-580#sec_11">11</ref> och <ref href="/akn/se/act/1976-06-10/1976-580#sec_13">13</ref> §§ lagen (1976:580)</mref> om medbestämmande i arbetslivet ska tillämpas på motsvarande sätt när det gäller förläggning av sådan semesterledighet som avses i <ref href="#sec_12" class="uncertain-scope">12 §</ref>. Om arbetstagaren inte företräds av en förhandlingsberättigad organisation eller om en sådan organisation inte önskar förhandla, ska arbetsgivaren samråda med arbetstagaren om ledighetens förläggning.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_10__para_3">
+     <content>
+      <p>När det gäller förläggningen av annan semesterledighet än sådan som avses i <ref href="#sec_12" class="uncertain-scope">12 §</ref>, ska arbetsgivaren samråda med arbetstagaren, om förhandling med arbetstagarens organisation inte har ägt rum. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_11">
+    <num>11 §</num>
+    <paragraph eId="sec_11__para_1">
+     <content>
+      <p>Om det inte går att komma överens om hur semesterledighet ska förläggas, bestämmer arbetsgivaren om förläggningen, om inte något annat har avtalats.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_11__para_2">
+     <content>
+      <p>Har beslut om förläggning av semesterledigheten träffats på något annat sätt än genom överenskommelse med en arbetstagare eller dennes företrädare, ska arbetsgivaren underrätta arbetstagaren om beslutet. Underrättelsen ska lämnas senast två månader före ledighetens början. Om det finns särskilda skäl, får den lämnas senare, dock om möjligt minst en månad före ledighetens början. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_12">
+    <num>12 §</num>
+    <paragraph eId="sec_12__para_1">
+     <content>
+      <p>Om inte annat har avtalats, ska semesterledigheten förläggas så, att arbetstagaren får en ledighetsperiod av minst fyra veckor under juni-augusti. Även utan stöd av avtal får en sådan semesterperiod förläggas till annan tid, när särskilda skäl föranleder det. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_12a">
+    <num>12 a §</num>
+    <paragraph eId="sec_12a__para_1">
+     <content>
+      <p>Semesterledighet ska förläggas så, att arbetstagare med lägre sysselsättningsgrad än heltid eller med oregelbunden arbetstid får lika lång ledighet som en arbetstagare som arbetar heltid eller en arbetstagare med regelbunden arbetstid. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_12b">
+    <num>12 b §</num>
+    <paragraph eId="sec_12b__para_1">
+     <content>
+      <p>Av semesterdagar som läggs ut under ett visst semesterår ska dagar med semesterlön läggas ut först, om inte annat har avtalats. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_13">
+    <num>13 §</num>
+    <paragraph eId="sec_13__para_1">
+     <content>
+      <p>Beslutar en arbetsgivare om permittering som arbetstagaren inte hade anledning att räkna med när besked lämnades enligt <ref href="#sec_8" class="uncertain-scope">8 §</ref>, har arbetstagaren rätt att avstå från utlagd semesterledighet utan semesterlön, om ledigheten sammanfaller med permitteringsperioden.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_13__para_2">
+     <content>
+      <p>Har en arbetstagare lämnat besked enligt <ref href="#sec_8" class="uncertain-scope">8 §</ref> innan han eller hon fått information om hur arbetstiden ska läggas ut vid korttidsarbete, har arbetstagaren rätt att avstå från utlagd semesterledighet utan semesterlön, om semesterledigheten sammanfaller med tid då arbetstagaren ska vara helt frånvarande på grund av korttidsarbete.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_13__para_3">
+     <content>
+      <p>Första och <ref href="#sec_13__para_2">andra styckena</ref> gäller dock endast om arbetstagaren underrättar arbetsgivaren senast två veckor före semesterledighetens början. Får arbetstagaren först senare kännedom om permitteringen eller hur arbetstiden ska läggas ut vid korttidsarbete, får arbetstagaren avstå från semesterledigheten om han eller hon utan dröjsmål underrättar arbetsgivaren. Har semesterledigheten då inletts, upphör ledigheten vid utgången av den dag då arbetsgivaren underrättades. Lag (2013:950).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_14">
+    <num>14 §</num>
+    <paragraph eId="sec_14__para_1">
+     <content>
+      <p>Semesterledighet får inte utan arbetstagarens medgivande förläggas till uppsägningstid.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_14__para_2">
+     <content>
+      <p>Skulle vid uppsägning från arbetsgivarens sida uppsägningstiden helt eller delvis infalla under redan utlagd semesterledighet och beror uppsägningen på förhållanden som inte hänför sig till arbetstagaren personligen, ska semesterledighetens förläggning i samma mån upphävas, om arbetstagaren begär det.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_14__para_3">
+     <content>
+      <p>Första och <ref href="#sec_14__para_2">andra styckena</ref> gäller inte om uppsägningstiden överstiger sex månader. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_15">
+    <num>15 §</num>
+    <paragraph eId="sec_15__para_1">
+     <content>
+      <p>Om det under semesterledigheten infaller en eller flera dagar då arbetstagaren inte hade kunnat arbeta på grund av sjukdom eller arbetsskada, eller en eller flera dagar som är semesterlönegrundande enligt <mref><ref href="#sec_17a" class="uncertain-scope">17 a</ref> och <ref href="#sec_17b" class="uncertain-scope">17 b</ref> §§</mref> ska, om arbetstagaren utan dröjsmål begär det, sådana dagar inte räknas som semesterdagar. I sådant fall ska de semesterdagar som återstår förläggas i ett sammanhang, om arbetstagaren inte medger annat. Lag (2011:129).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_16">
+    <num>16 §</num>
+    <paragraph eId="sec_16__para_1">
+     <content>
+      <p>Semesterlön för en arbetstagare som har lön bestämd per vecka eller månad beräknas enligt <ref href="#sec_16a" class="uncertain-scope">16 a §</ref>, om inte annat framgår av andra stycket eller arbetsgivaren väljer att beräkna semesterlönen enligt <ref href="#sec_16b" class="uncertain-scope">16 b §</ref>.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_16__para_2">
+     <intro>
+      <p>Semesterlön beräknas enligt <ref href="#sec_16b" class="uncertain-scope">16 b §</ref> för en arbetstagare som har</p>
+     </intro>
+     <point eId="sec_16__para_2__point_1">
+      <num>1.</num>
+      <content>
+       <p>lön som inte är bestämd per vecka eller månad,</p>
+      </content>
+     </point>
+     <point eId="sec_16__para_2__point_2">
+      <num>2.</num>
+      <content>
+       <p>lön som regelbundet består av en fast och en rörlig del om den rörliga lönedelen kan uppskattas till minst tio procent av den sammanlagda lönen under semesteråret, eller</p>
+      </content>
+     </point>
+     <point eId="sec_16__para_2__point_3">
+      <num>3.</num>
+      <content>
+       <p>en sysselsättningsgrad som har varierat under intjänandeåret, eller som har</p>
+      </content>
+     </point>
+     <point eId="sec_16__para_2__point_4">
+      <num>4.</num>
+      <content>
+       <p>ändrat sysselsättningsgrad mellan intjänandeåret och semestertillfället, eller</p>
+      </content>
+     </point>
+     <point eId="sec_16__para_2__point_5">
+      <num>5.</num>
+      <content>
+       <p>varit frånvarande under intjänandeåret av skäl som inte är semesterlönegrundande enligt <mref><ref href="#sec_17" class="uncertain-scope">17</ref>-<ref href="#sec_17b" class="uncertain-scope">17 b</ref> §§</mref>, dock inte om frånvaron pågått i samma omfattning under hela intjänandeåret och pågår i den omfattningen vid semestertillfället.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_16__para_3">
+     <content>
+      <p>Särskilda bestämmelser om vissa förmåner vid beräkning av semesterlön finns i <mref><ref href="#sec_24" class="uncertain-scope">24</ref> och <ref href="#sec_25" class="uncertain-scope">25</ref> §§</mref>. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_16a">
+    <num>16 a §</num>
+    <paragraph eId="sec_16a__para_1">
+     <content>
+      <p>Semesterlön enligt sammalöneregeln är den vid semestertillfället aktuella vecko- eller månadslönen, eventuella fasta lönetillägg samt ett semestertillägg.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_16a__para_2">
+     <content>
+      <p>Semestertillägget för varje betald semesterdag är för veckoavlönade arbetstagare 1,82 procent av veckolönen och för månadsavlönade arbetstagare 0,43 procent av månadslönen. Har arbetstagaren fasta lönetillägg ska vecko- respektive månadslönen ökas med dessa tillägg före beräkningen av semestertillägget.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_16a__para_3">
+     <content>
+      <p>Har arbetstagaren även rörliga lönedelar är semesterlönen för dessa lönedelar tolv procent av arbetstagarens sammanlagda förfallna rörliga lön under semesteråret. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_16b">
+    <num>16 b §</num>
+    <paragraph eId="sec_16b__para_1">
+     <content>
+      <p>Semesterlön enligt procentregeln utgör tolv procent av arbetstagarens förfallna lön i en anställning under intjänandeåret.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_16b__para_2">
+     <intro>
+      <p>I lönesumman ska inte följande inräknas:</p>
+     </intro>
+     <point eId="sec_16b__para_2__point_1">
+      <num>1.</num>
+      <content>
+       <p>semesterlön,</p>
+      </content>
+     </point>
+     <point eId="sec_16b__para_2__point_2">
+      <num>2.</num>
+      <content>
+       <p>ersättning för dag då arbetstagaren helt eller delvis har haft semesterlönegrundande frånvaro enligt <mref><ref href="#sec_17">17</ref>-<ref href="#sec_17b">17 b</ref> §§</mref>, eller</p>
+      </content>
+     </point>
+     <point eId="sec_16b__para_2__point_3">
+      <num>3.</num>
+      <content>
+       <p>permitteringslön som lämnas i anledning av driftsuppehåll med samtidig semester när rätt till semesterlön inte föreligger för samma tid.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_16b__para_3">
+     <content>
+      <p>För varje sådan frånvarodag som anges i <ref href="#sec_16b__para_2__point_2">andra stycket 2</ref> ökas i stället lönesumman med ett belopp motsvarande den inkomst arbetstagaren skulle ha haft om arbete i stället utförts i normal omfattning för arbetsgivarens räkning. Med normal omfattning avses arbetstagarens ordinarie arbetstidsmått. Går beloppet inte att fastställa ska det uppskattas till den inkomst som kan antas skulle ha betalats om arbetstagaren under frånvarotiden hade arbetat för arbetsgivarens räkning.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_17">
+    <num>17 §</num>
+    <paragraph eId="sec_17__para_1">
+     <content>
+      <p>Frånvaro från arbetet är semesterlönegrundande när det gäller ledighet på grund av sjukdom, om frånvaron under intjänandeåret inte överstiger 180 dagar, eller om frånvaron beror på arbetsskada. I sådan frånvaroperiod inräknas även dagar när arbetstagaren inte skulle ha utfört arbete.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_17__para_2">
+     <content>
+      <p>Frånvaron upphör att vara semesterlönegrundande då arbetstagaren varit helt eller delvis frånvarande från arbetet under ett helt intjänandeår, utan längre avbrott i frånvaron än fjorton dagar i en följd. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_17a">
+    <num>17 a §</num>
+    <paragraph eId="sec_17a__para_1">
+     <intro>
+      <p>Frånvaro från arbetet är semesterlönegrundande när det gäller ledighet enligt <ref href="/akn/se/act/1995-05-24/1995-584">föräldraledighetslagen (1995:584)</ref> i fråga om</p>
+     </intro>
+     <point eId="sec_17a__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>ledighet enligt 8 § första stycket nämnda lag, om frånvaron under intjänandeåret inte överstiger 120 dagar, eller för ensamstående förälder 180 dagar,</p>
+      </content>
+     </point>
+     <point eId="sec_17a__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>tid för vilken graviditetspenning utges enligt 10 kap.</p>
+       <p>socialförsäkringsbalken, eller</p>
+      </content>
+     </point>
+     <point eId="sec_17a__para_1__point_3">
+      <num>3.</num>
+      <content>
+       <p>tid för vilken föräldrapenning lämnas med anledning av barns födelse eller adoption enligt 12 kap.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_17a__para_2">
+     <content>
+      <p>socialförsäkringsbalken, om frånvaron för varje barn eller vid flerbarnsbörd sammanlagt inte överstiger 120 dagar eller för ensamstående förälder 180 dagar.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_17a__para_3">
+     <content>
+      <p>I en frånvaroperiod enligt <ref href="#sec_17a__para_1">första stycket</ref> räknas in även dagar när arbetstagaren inte skulle ha utfört arbete.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_17b">
+    <num>17 b §</num>
+    <paragraph eId="sec_17b__para_1">
+     <intro>
+      <p>Frånvaro från arbetet är semesterlönegrundande när det gäller</p>
+     </intro>
+     <point eId="sec_17b__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>ledighet med anledning av risk för överförande av smitta,</p>
+       <p>a) om arbetstagaren är berättigad till smittbärarersättning enligt 46 kap. socialförsäkringsbalken, och</p>
+       <p>b) om frånvaron under intjänandeåret inte överstiger 180 dagar,</p>
+      </content>
+     </point>
+     <point eId="sec_17b__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>ledighet enligt <ref href="/akn/se/act/1988-12-15/1988-1465">lagen (1988:1465)</ref> om ledighet för närståendevård, om frånvaron under intjänandeåret inte överstiger 45 dagar,</p>
+      </content>
+     </point>
+     <point eId="sec_17b__para_1__point_3">
+      <num>3.</num>
+      <content>
+       <p>ledighet för utbildning som till väsentlig del avser fackliga eller med facklig verksamhet sammanhängande frågor eller för ersättningsberättigande teckenspråksutbildning för vissa föräldrar (TUFF), om frånvaron under intjänandeåret inte överstiger 180 dagar och ledigheten inte ger rätt till semesterlön enligt någon annan lag,</p>
+      </content>
+     </point>
+     <point eId="sec_17b__para_1__point_4">
+      <num>4.</num>
+      <content>
+       <p>ledighet på grund av grundutbildning om högst 60 dagar eller repetitionsutbildning enligt <ref href="/akn/se/act/1994-12-15/1994-1809">lagen (1994:1809)</ref> om totalförsvarsplikt, om frånvaron under intjänandeåret inte överstiger 60 dagar, eller</p>
+      </content>
+     </point>
+     <point eId="sec_17b__para_1__point_5">
+      <num>5.</num>
+      <content>
+       <p>ledighet enligt <ref href="/akn/se/act/1986-04-03/1986-163">lagen (1986:163)</ref> om rätt till ledighet för utbildning i svenska för invandrare.</p>
+      </content>
+     </point>
+    </paragraph>
+    <paragraph eId="sec_17b__para_2">
+     <content>
+      <p>I en frånvaroperiod enligt <ref href="#sec_17b__para_1">första stycket</ref> räknas in även dagar när arbetstagaren inte skulle ha utfört arbete.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_18">
+    <num>18 §</num>
+    <paragraph eId="sec_18__para_1">
+     <content>
+      <p>En arbetstagare, som under ett semesterår har rätt till mer än tjugo semesterdagar med lön, får spara en eller flera sådana överskjutande dagar till ett senare semesterår.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_18__para_2">
+     <content>
+      <p>En sparad semesterdag ska läggas ut inom fem år från utgången av det semesterår då den sparades, om inte annat följer av <ref href="#sec_20__para_2" class="uncertain-scope">20 § andra stycket</ref>.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_18__para_3">
+     <content>
+      <p>Semesterdagar får inte sparas under ett semesterår då arbetstagaren får ut semesterdagar, som har sparats från tidigare år. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_19">
+    <num>19 §</num>
+    <paragraph eId="sec_19__para_1">
+     <content>
+      <p>Vill en arbetstagare spara semesterdagar eller ta ut sparade semesterdagar i anslutning till semesterledigheten i övrigt, ska arbetsgivaren underrättas i samband med att förläggningen av årets semesterledighet bestäms.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_19__para_2">
+     <content>
+      <p>Underrättelse behöver dock inte lämnas förrän arbetsgivaren har meddelat hur många semesterdagar med lön arbetstagaren har eller kan beräknas få rätt till. En arbetstagare som vill ta ut sparade semesterdagar utan sammanhang med semesterledigheten i övrigt, ska meddela arbetsgivaren detta senast två månader i förväg.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_19__para_3">
+     <content>
+      <p>Första stycket gäller endast om inte annat har avtalats.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_20">
+    <num>20 §</num>
+    <paragraph eId="sec_20__para_1">
+     <content>
+      <p>Sparade semesterdagar ska förläggas till det semesterår som arbetstagaren väljer. Detta gäller dock inte om något annat har avtalats eller om det finns särskilda skäl mot att semesterdagarna förläggs till det året.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_20__para_2">
+     <content>
+      <p>Om arbetstagaren har avsett att sparade semesterdagar ska förläggas till det femte året efter det semesterår då de sparades och om sådan förläggning skulle medföra betydande olägenhet, får överenskommelse träffas om att semesterdagarna ska läggas ut under det sjätte året. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_21">
+    <num>21 §</num>
+    <paragraph eId="sec_21__para_1">
+     <content>
+      <p>Önskar en arbetstagare samtidigt få ut minst fem sparade semesterdagar, ska dessa och hela semesterledigheten för semesteråret läggas ut i en följd, om inte annat har avtalats. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_22">
+    <num>22 §</num>
+    <paragraph eId="sec_22__para_1">
+     <content>
+      <p>Semesterlön för sparade semesterdagar beräknas enligt <mref><ref href="#sec_16" class="uncertain-scope">16</ref>-<ref href="#sec_16b" class="uncertain-scope">16 b</ref> §§</mref>. Samtliga sparade semesterdagar som läggs ut ska betraktas som intjänade under det närmast föregående intjänandeåret. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_23" status="removed">
+    <num>23 §</num>
+    <content>
+     <p>Har upphävts genom lag (2009:1439).</p>
+    </content>
+   </section>
+   <section eId="sec_24">
+    <num>24 §</num>
+    <paragraph eId="sec_24__para_1">
+     <content>
+      <p>Vid beräkning av semesterlön ska hänsyn inte tas till förmån av fri bostad eller till en löneförmån, som är avsedd att utgöra ersättning för särskilda kostnader.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_25">
+    <num>25 §</num>
+    <paragraph eId="sec_25__para_1">
+     <content>
+      <p>En arbetstagare, som får fri kost i arbetsgivarens hushåll, har rätt till skälig kostersättning för de semesterdagar då förmånen inte har utnyttjats till någon del.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_26">
+    <num>26 §</num>
+    <paragraph eId="sec_26__para_1">
+     <content>
+      <p>Arbetsgivaren ska betala ut semesterlön till arbetstagaren i samband med semesterledigheten.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_26__para_2">
+     <content>
+      <p>Semesterlön för rörliga lönedelar som avses i <ref href="#sec_16a__para_3" class="uncertain-scope">16 a § tredje stycket</ref> ska betalas senast en månad efter semesterårets utgång. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_26a">
+    <num>26 a §</num>
+    <paragraph eId="sec_26a__para_1">
+     <content>
+      <p>Semesterdagar med semesterlön som inte har sparats enligt <ref href="#sec_18">18 §</ref> och som inte har kunnat läggas ut under semesteråret ersätts med semesterlön. Sådan semesterlön bestäms enligt grunderna för beräkning av semesterlön i <mref><ref href="#sec_16">16</ref>-<ref href="#sec_16b">16 b</ref> §§</mref>, och ska betalas ut senast en månad efter semesterårets utgång. Semesterlön betalas dock ut endast för det antal dagar som tillsammans med det antal dagar som intjänats under intjänandeåret överstiger tjugofem.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_27" status="removed">
+    <num>27 §</num>
+    <content>
+     <p>Har upphävts genom lag (2009:1439).</p>
+    </content>
+   </section>
+   <section eId="sec_28">
+    <num>28 §</num>
+    <paragraph eId="sec_28__para_1">
+     <content>
+      <p>Om anställningen upphör innan arbetstagaren har fått den semesterlön som tjänats in, ska arbetstagaren i stället få semesterersättning. Detta gäller inte om annat följer av <mref><ref href="#sec_30b">30 b</ref> eller <ref href="#sec_31">31</ref> §</mref>.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_28__para_2">
+     <content>
+      <p>Motsvarande ska gälla om arbetstagarens anställningsvillkor ändras så att semesterledighet med semesterlön ska förläggas redan under intjänandeåret. I sådant fall ska bestämmelserna om semesterersättning tillämpas som om anställningen hade upphört vid den tidpunkt från vilken de nya anställningsvillkoren ska gälla.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_28__para_3">
+     <intro>
+      <p>Särskilda bestämmelser om semesterersättning finns i <ref href="#sec_5">5 §</ref> för</p>
+     </intro>
+     <point eId="sec_28__para_3__point_1">
+      <num>1.</num>
+      <content>
+       <p>arbetstagare som anställs för arbete som avses pågå i högst tre månader, och</p>
+      </content>
+     </point>
+     <point eId="sec_28__para_3__point_2">
+      <num>2.</num>
+      <content>
+       <p>arbetstagare i gymnasial lärlingsanställning.</p>
+      </content>
+     </point>
+    </paragraph>
+   </section>
+   <section eId="sec_29">
+    <num>29 §</num>
+    <paragraph eId="sec_29__para_1">
+     <content>
+      <p>Semesterersättning bestäms enligt grunderna för beräkning av semesterlön.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_29__para_2">
+     <content>
+      <p>För sparade semesterdagar ska semesterersättning beräknas som om de tagits ut under det semesterår då anställningen upphörde. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_29a">
+    <num>29 a §</num>
+    <paragraph eId="sec_29a__para_1">
+     <intro>
+      <p>Har en arbetstagare mottagit semesterlön i förskott, minskas semesterersättningen med sådan semesterlön. Detta gäller dock inte, om den semesterlön som togs emot i förskott utbetalades mer än fem år före anställningens upphörande eller om anställningen har upphört på grund av</p>
+     </intro>
+     <point eId="sec_29a__para_1__point_1">
+      <num>1.</num>
+      <content>
+       <p>arbetstagarens sjukdom,</p>
+      </content>
+     </point>
+     <point eId="sec_29a__para_1__point_2">
+      <num>2.</num>
+      <content>
+       <p>förhållanden som avses i <ref href="/akn/se/act/1982-02-24/1982-80#sec_4__para_3">4 § tredje stycket lagen (1982:80)</ref> om anställningsskydd, eller</p>
+      </content>
+     </point>
+     <point eId="sec_29a__para_1__point_3">
+      <num>3.</num>
+      <content>
+       <p>uppsägning från arbetsgivarens sida som beror på förhållanden som inte hänför sig till arbetstagaren personligen, utom när uppsägning sker i samband med en konkurs. Lag (2009:1439).</p>
+      </content>
+     </point>
+    </paragraph>
+   </section>
+   <section eId="sec_30">
+    <num>30 §</num>
+    <paragraph eId="sec_30__para_1">
+     <content>
+      <p>Semesterersättning ska betalas ut till arbetstagaren utan oskäligt dröjsmål och senast en månad efter anställningens upphörande.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_30__para_2">
+     <content>
+      <p>Om det inte går att beräkna semesterersättning inom en månad efter anställningens upphörande, ska den betalas ut inom en vecka efter det att hindret mot att beräkna ersättningen upphörde. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_30a">
+    <num>30 a §</num>
+    <paragraph eId="sec_30a__para_1">
+     <content>
+      <p>Om en arbetstagare utför arbete under sådana förhållanden att det inte kan anses vara arbetsgivarens uppgift att vaka över hur arbetet är ordnat, får avtal träffas om avvikelse från bestämmelserna om förläggning av semesterledighet i <mref><ref href="#sec_9">9</ref>-<ref href="#sec_15">15</ref> §§</mref>. Sådan avvikelse får inte innebära en inskränkning i arbetstagarens rätt att ta ut tjugofem semesterdagar, eller det mindre antal semesterdagar som arbetstagaren har rätt till varje semesterår.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_30b">
+    <num>30 b §</num>
+    <paragraph eId="sec_30b__para_1">
+     <content>
+      <p>Om det innan en anställning har upphört står klart att en ny anställning mellan parterna kommer att påbörjas i nära anslutning till den tidigare, ska anställningarna i semesterhänseende räknas som en enda anställning.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_30b__para_2">
+     <intro>
+      <p>Första stycket tillämpas endast om</p>
+     </intro>
+     <point eId="sec_30b__para_2__point_1">
+      <num>1.</num>
+      <content>
+       <p>den intjänade semesterledigheten inte redan har lagts ut,</p>
+      </content>
+     </point>
+     <point eId="sec_30b__para_2__point_2">
+      <num>2.</num>
+      <content>
+       <p>semesterersättning inte redan har betalats ut, och</p>
+      </content>
+     </point>
+     <point eId="sec_30b__para_2__point_3">
+      <num>3.</num>
+      <content>
+       <p>arbetstagaren har förklarat att intjänade semesterförmåner ska överföras till den nya anställningen. Lag (2009:1439).</p>
+      </content>
+     </point>
+    </paragraph>
+   </section>
+   <section eId="sec_31">
+    <num>31 §</num>
+    <paragraph eId="sec_31__para_1">
+     <content>
+      <p>En arbetstagares rätt enligt denna lag påverkas inte av att ett företag, en verksamhet eller en del av en verksamhet, övergår till en ny arbetsgivare genom en sådan övergång som omfattas av <ref href="/akn/se/act/1982-02-24/1982-80#sec_6b">6 b § lagen (1982:80)</ref> om anställningsskydd.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_31__para_2">
+     <content>
+      <p>Arbetstagarens rätt påverkas inte heller av att ett företag eller en del av ett företag övergår till en ny arbetsgivare i samband med konkurs.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_31__para_3">
+     <content>
+      <p>Övergår en arbetstagare till en ny arbetsgivare inom samma koncern, ska arbetstagaren i semesterhänseende ha samma rätt i den nya anställningen som i den tidigare. Detta förutsätter dock, att arbetstagaren inte får semesterersättning av den tidigare arbetsgivaren och att arbetstagaren senast en månad efter anställningens upphörande förklarar för både den tidigare och den nye arbetsgivaren, att han eller hon vill överföra intjänade semesterförmåner till den nya anställningen.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_31__para_4">
+     <content>
+      <p>I fall som avses i <ref href="#sec_31__para_2">andra stycket</ref> är den nye arbetsgivaren berättigad att av den tidigare arbetsgivaren få ett belopp motsvarande den semesterersättning som den tidigare arbetsgivaren annars skulle ha betalat till arbetstagaren.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_32">
+    <num>32 §</num>
+    <paragraph eId="sec_32__para_1">
+     <content>
+      <p>Arbetsgivare som bryter mot denna lag skall till arbetstagaren utge, förutom den semesterlön eller semesterersättning vartill arbetstagaren kan vara berättigad, ersättning för uppkommen skada.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_32__para_2">
+     <content>
+      <p>Vid bedömande om och i vad mån skada har uppstått skall hänsyn tagas även till arbetstagarens intresse av att erhålla semesterledighet och till övriga omständigheter av annan än rent ekonomisk betydelse.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_32__para_3">
+     <content>
+      <p>Om det med hänsyn till skadans storlek eller andra omständigheter är skäligt, kan skadeståndet nedsättas eller helt bortfalla.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_33">
+    <num>33 §</num>
+    <paragraph eId="sec_33__para_1">
+     <content>
+      <p>En arbetstagare som vill begära semesterlön, semesterersättning eller skadestånd enligt denna lag ska väcka talan inom två år från utgången av det semesterår då arbetstagaren enligt lagen skulle ha fått den förmån som begäran gäller. Försummar arbetstagaren det, är rätten till talan förlorad. Lag (2009:1439).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_34">
+    <num>34 §</num>
+    <paragraph eId="sec_34__para_1">
+     <content>
+      <p>Mål om tillämpning av denna lag handlägges enligt <ref href="/akn/se/act/1974-05-31/1974-371">lagen (1974:371)</ref> om rättegången i arbetstvister.</p>
+     </content>
+    </paragraph>
+   </section>
+  </body>
+ </act>
+</akomaNtoso>
