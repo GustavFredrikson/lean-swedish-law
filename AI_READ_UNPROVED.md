@@ -1,6 +1,6 @@
-# AI verification of all 921 reference faults
+# AI reading of all 921 reference faults (unproved)
 
-10 December 2026. **This is an AI-checked layer, not a Lean-proved result.** The Lean 4 kernel proves that each of the
+10 December 2026. **This is an AI-read layer. Nothing in it is proved.** Every row carries `status = ai-read, not proved`. The Lean 4 kernel proves that each of the
 921 references in `results/faults.csv` points at an act, chapter or paragraph that is no longer in force. It does not
 say whether that matters. This layer asks that second question for every fault, using Claude Haiku agents that read the
 source text, followed by a spot check by a stronger model (Claude Opus). The pipeline itself stays free of language
@@ -8,11 +8,11 @@ models; nothing here feeds back into it. These are **reference anomalies, not le
 reviewed them.
 
 Files:
-- [`results/ai_verification/verdicts.csv`](results/ai_verification/verdicts.csv): one row per fault, with the Haiku
+- [`results/ai_read/verdicts_ai_read_unproved.csv`](results/ai_read/verdicts_ai_read_unproved.csv): one row per fault, with the Haiku
   verdict, a quoted Swedish evidence snippet, what the register says about the cited target, the reviewer's verdict
   where reviewed, and `final_verdict`.
-- [`results/ai_verification/summary.json`](results/ai_verification/summary.json): the counts below.
-- [`tools/ai_verification/`](tools/ai_verification/): the exact instructions each agent got and the scripts that built
+- [`results/ai_read/summary.json`](results/ai_read/summary.json): the counts below.
+- [`tools/ai_read/`](tools/ai_read/): the exact instructions each agent got and the scripts that built
   its evidence batches.
 
 ## Result

@@ -1,4 +1,4 @@
-# AI verification layer (not part of the LLM-free pipeline). Builds the evidence batches the Haiku agents read.
+# AI-read layer, unproved (not part of the LLM-free pipeline). Builds the evidence batches the Haiku agents read.
 # Paths are the ones used in the 10 Dec 2026 run: the repo at /home/user/lean-swedish-law, the source at /home/user/lexifina/sweden-law.
 import csv, json, re, urllib.request, concurrent.futures as cf
 B="https://raw.githubusercontent.com/lexifina/sweden-law/773972bb09/"

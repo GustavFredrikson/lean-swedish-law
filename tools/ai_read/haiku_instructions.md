@@ -1,4 +1,4 @@
-<!-- The exact instructions given to each Claude Haiku agent in the 10 Dec 2026 run (AI verification layer, not part of the LLM-free pipeline). -->
+<!-- The exact instructions given to each Claude Haiku agent in the 10 Dec 2026 run (AI-read layer, unproved, not part of the LLM-free pipeline). -->
 
 # Verify reference anomalies in Swedish law (SFS)
 
