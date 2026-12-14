@@ -10,7 +10,7 @@ time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 Dec
 - **921 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
   kernel proves from the structure of the statute book that the cited act is repealed or has expired, or the cited
   paragraph "har upphävts", or the cited chapter was repealed as a whole.
-- **303 of them are in provisions that still read as live law**, spread over 212 acts in force. The other 619 are in
+- **303 of them are in provisions that still read as live law**, spread over 212 acts in force. The other 618 are in
   provisions that are spent or historical by nature, or covered by a general redirect rule. Those are kept, but
   counted apart.
 - **85,149 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
