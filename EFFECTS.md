@@ -5,7 +5,7 @@ come from fixed rules (no language model). The three findings below were checked
 text on riksdagen.se and the amendment register on rkrattsbaser.gov.se (SFSR) on 9 December 2026. No lawyer has
 reviewed them.
 
-## Why these are different from the 922 reference faults
+## Why these are different from the 921 reference faults
 
 Most reference faults in [REPORT.md](REPORT.md) are cosmetic: an "om ... finns bestämmelser i ..." sentence points
 at a repealed act, and the rule still works. A reference matters when the rule's scope *is* the reference: a
