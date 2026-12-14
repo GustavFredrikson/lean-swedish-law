@@ -5,6 +5,7 @@ import SweLaw.S.d1950
 import SweLaw.S.d1960
 import SweLaw.S.y1970
 import SweLaw.S.y1971
+import SweLaw.S.y1972
 import SweLaw.S.y1973
 import SweLaw.S.y1974
 import SweLaw.S.y1975
@@ -41,6 +42,7 @@ import SweLaw.S.y2017
 import SweLaw.S.y2018
 import SweLaw.S.y2019
 import SweLaw.S.y2020
+import SweLaw.S.y2022
 import SweLaw.S.y2024
 import SweLaw.S.y2025
 import SweLaw.S.y2026
@@ -49,6 +51,35 @@ namespace SweLaw.R.R24
 open SweLaw
 
 noncomputable def refs : List Ref := [
+  ⟨⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", some 4, "5", "st-2", some 1⟩, ⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", some 4, "5", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", some 4, "5", "st-3", some 2⟩, ⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", some 4, "5", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-23", some 22⟩, ⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-2", some 1⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-23", some 22⟩, ⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-3", some 2⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", some 5, "5", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", some 18, "13", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", some 48, "29", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1982.cat, 106, "sfs-1982-709", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1970.cat, 56, "sfs-1970-624", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1971.cat, 3, "sfs-1971-49", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 156, "sfs-1982-985", some 1, "2", "st-60", some 74⟩, ⟨SweLaw.S.y1971.cat, 17, "sfs-1971-291", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 0, "1", "st-1", some 0⟩, ⟨SweLaw.S.y1976.cat, 70, "sfs-1976-580", some 5, "6", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 1, "2", "st-2", some 1⟩, ⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 1, "2", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 4, "5", "st-1", some 0⟩, ⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 1, "2", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 5, "6", "st-1", some 0⟩, ⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 1, "2", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", some 6, "7", "st-2", some 1⟩, ⟨SweLaw.S.y2009.cat, 60, "sfs-2009-400", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 163, "sfs-1982-1005", some 0, "1", "st-1", some 0⟩, ⟨SweLaw.S.y1982.cat, 162, "sfs-1982-1004", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 173, "sfs-1982-1069", some 0, "1", "st-1", some 0⟩, ⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 173, "sfs-1982-1069", some 2, "3", "st-1", some 0⟩, ⟨SweLaw.S.y1982.cat, 153, "sfs-1982-963", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 175, "sfs-1982-1077", some 2, "3", "st-2", some 1⟩, ⟨SweLaw.S.y1972.cat, 19, "sfs-1972-207", some 31, "6:1", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 175, "sfs-1982-1077", some 3, "4", "st-1", some 0⟩, ⟨SweLaw.S.y1972.cat, 19, "sfs-1972-207", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 175, "sfs-1982-1077", some 4, "5", "st-2", some 1⟩, ⟨SweLaw.S.y1982.cat, 175, "sfs-1982-1077", some 4, "5", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 179, "sfs-1982-1161", some 0, "1", "st-3", some 7⟩, ⟨SweLaw.S.y2022.cat, 156, "sfs-2022-1568", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 6, "7", "st-2", some 1⟩, ⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 6, "7", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 6, "7", "st-3", some 2⟩, ⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 6, "7", "st-2", some 1⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 10, "11", "st-2", some 1⟩, ⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 10, "11", "st-1", some 0⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 10, "11", "st-3", some 2⟩, ⟨SweLaw.S.y1982.cat, 191, "sfs-1982-1255", some 10, "11", "st-2", some 1⟩⟩,
+  ⟨⟨SweLaw.S.y1982.cat, 194, "sfs-1982-1281", some 0, "ingress", "st-1", some 0⟩, ⟨SweLaw.S.d1960.cat, 339, "sfs-1966-680", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1982.cat, 197, "sfs-1982-1284", some 0, "ingress", "st-9", some 8⟩, ⟨SweLaw.S.y1973.cat, 16, "sfs-1973-213", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1982.cat, 197, "sfs-1982-1284", some 0, "ingress", "st-10", some 9⟩, ⟨SweLaw.S.y1975.cat, 125, "sfs-1975-1410", some 11, "9", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1983.cat, 3, "sfs-1983-22", some 0, "ingress", "st-175", some 174⟩, ⟨SweLaw.S.y1983.cat, 3, "sfs-1983-22", some 0, "ingress", "st-2", some 1⟩⟩,
@@ -280,7 +311,8 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 49, "23d", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 0, "sfs-1984-3", some 53, "15c", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 50, "24", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 0, "sfs-1984-3", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 51, "24a", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 0, "sfs-1984-3", some 46, "13", "st-1/p-1", some 1⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 51, "24a", "st-1", some 0⟩, ⟨SweLaw.S.y2010.cat, 85, "sfs-2010-950", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 51, "24a", "st-1", some 0⟩, ⟨SweLaw.S.y2010.cat, 85, "sfs-2010-950", some 29, "30", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 51, "24a", "st-1", some 0⟩, ⟨SweLaw.S.y2010.cat, 85, "sfs-2010-950", some 30, "31", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 52, "24b", "st-2", some 1⟩, ⟨SweLaw.S.y1984.cat, 0, "sfs-1984-3", some 7, "5a", "st-1", some 0⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 54, "24d", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 0, "sfs-1984-3", some 7, "5a", "st-1/p-2", some 2⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 1, "sfs-1984-14", some 55, "24e", "st-2", some 1⟩, ⟨SweLaw.S.y2026.cat, 59, "sfs-2026-585", none, "", "", none⟩⟩,
@@ -364,10 +396,9 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 54, "29", "st-4", some 3⟩, ⟨SweLaw.S.y2024.cat, 67, "sfs-2024-710", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-1", some 0⟩, ⟨SweLaw.S.y2010.cat, 61, "sfs-2010-611", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1988.cat, 244, "sfs-1988-870", some 58, "45b", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1990.cat, 11, "sfs-1990-52", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1991.cat, 134, "sfs-1991-1128", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1991.cat, 135, "sfs-1991-1129", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y2005.cat, 83, "sfs-2005-716", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1990.cat, 11, "sfs-1990-52", some 90, "43b", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1991.cat, 134, "sfs-1991-1128", some 69, "47b", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 65, "sfs-1984-387", some 55, "29a", "st-5", some 4⟩, ⟨SweLaw.S.y1991.cat, 135, "sfs-1991-1129", some 53, "27", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 1, "2", "st-1", some 0⟩, ⟨SweLaw.S.y2000.cat, 24, "sfs-2000-192", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 3, "4", "st-5", some 4⟩, ⟨SweLaw.S.y2005.cat, 62, "sfs-2005-551", some 778, "24:1", "st-3", some 2⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 3, "4", "st-6", some 5⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 3, "4", "st-1", some 0⟩⟩,
@@ -376,7 +407,7 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 4, "5", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 13, "14", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-4", some 3⟩, ⟨SweLaw.S.y1973.cat, 102, "sfs-1973-1150", some 4, "5", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-5", some 4⟩, ⟨SweLaw.S.y2010.cat, 189, "sfs-2010-2043", some 455, "14:1", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-5", some 4⟩, ⟨SweLaw.S.y2019.cat, 95, "sfs-2019-742", none, "", "", none⟩⟩,
+  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-5", some 4⟩, ⟨SweLaw.S.y2019.cat, 95, "sfs-2019-742", some 199, "11:1", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-7", some 6⟩, ⟨SweLaw.S.y1979.cat, 156, "sfs-1979-1152", some 13, "2:2", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 5, "6", "st-11", some 10⟩, ⟨SweLaw.S.y1979.cat, 156, "sfs-1979-1152", some 13, "2:2", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 6, "7", "st-3", some 2⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 39, "36", "", none⟩⟩,
@@ -419,36 +450,7 @@ noncomputable def refs : List Ref := [
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 44, "38a", "st-2", some 1⟩, ⟨SweLaw.S.y1996.cat, 47, "sfs-1996-242", none, "", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 46, "38c", "st-1", some 0⟩, ⟨SweLaw.S.d1950.cat, 109, "sfs-1955-227", some 2, "1b", "", none⟩⟩,
   ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 46, "38c", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 47, "sfs-1996-242", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 47, "39", "st-1", some 0⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 410, "19:3", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 47, "39", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 47, "sfs-1996-242", some 14, "15", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 47, "39", "st-2", some 1⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 47, "39", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 48, "39a", "st-1", some 0⟩, ⟨SweLaw.S.y2008.cat, 121, "sfs-2008-990", some 19, "4:2", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 48, "39a", "st-2", some 1⟩, ⟨SweLaw.S.y1996.cat, 47, "sfs-1996-242", some 14, "15", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 48, "39a", "st-4", some 3⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 48, "39a", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 50, "39c", "st-1", some 0⟩, ⟨SweLaw.S.d1950.cat, 109, "sfs-1955-227", some 2, "1b", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 50, "39c", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 47, "sfs-1996-242", some 14, "15", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 50, "39c", "st-3", some 2⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 50, "39c", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 52, "40a", "st-1", some 0⟩, ⟨SweLaw.S.y2011.cat, 147, "sfs-2011-1244", some 1059, "68:2", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 52, "40a", "st-1", some 0⟩, ⟨SweLaw.S.y2011.cat, 147, "sfs-2011-1244", some 1089, "71:4", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 54, "42", "st-2", some 1⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 54, "42", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 55, "43", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 35, "33", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 0, "1", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 1, "2", "st-1", some 0⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 410, "19:3", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 7, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 48, "sfs-1996-271", some 7, "8", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 7, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 48, "sfs-1996-271", some 11, "11", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 7, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 48, "sfs-1996-271", some 37, "37", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 7, "7", "st-1", some 0⟩, ⟨SweLaw.S.y1996.cat, 48, "sfs-1996-271", some 38, "38", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 9, "9", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 8, "8", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 12, "11a", "st-1", some 0⟩, ⟨SweLaw.S.y1993.cat, 220, "sfs-1993-1229", some 4, "4", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 12, "11a", "st-1", some 0⟩, ⟨SweLaw.S.y1993.cat, 220, "sfs-1993-1229", some 9, "9", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 13, "12", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 53, "41", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 14, "13", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 5, "6", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 15, "14", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 14, "13", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 17, "16", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 44, "38a", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 17, "16", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 46, "38c", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 18, "17", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", none, "", "", none⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 18, "17", "st-3", some 2⟩, ⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 18, "17", "st-1", some 0⟩⟩,
-  ⟨⟨SweLaw.S.y1984.cat, 68, "sfs-1984-406", some 19, "18", "st-1", some 0⟩, ⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 31, "31", "st-2", some 1⟩⟩]
+  ⟨⟨SweLaw.S.y1984.cat, 66, "sfs-1984-404", some 47, "39", "st-1", some 0⟩, ⟨SweLaw.S.y1970.cat, 91, "sfs-1970-994", some 410, "19:3", "", none⟩⟩]
 
 /-- Every reference here starts at a stycke that exists and lands on a paragraph, stycke or act in force. -/
 theorem ok : refs.all Ref.ok = true := by decide +kernel

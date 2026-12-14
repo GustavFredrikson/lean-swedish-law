@@ -21,7 +21,7 @@ f66a4926712d,1962:661,2,förordningen (1959:420),1959:420,Förordning (1959:420)
 91f313a2735b,1971:965,2,kungörelsen (1972:605),1972:605,Kungörelse (1972:605) om införande av ny vägtrafiklagstiftning,actInactive,2009-01-01,2008:1104,17,https://github.com/lexifina/sweden-law/tree/773972bb09/1971/965/
 5a8ce3db3c43,1972:463,4,vägkungörelsen (1971:954),1971:954,Vägkungörelse (1971:954),actInactive,2013-01-01,2012:707,13,https://github.com/lexifina/sweden-law/tree/773972bb09/1972/463/
 7c05a07d07b0,1972:727,20,7-19 §§,1972:727,Expropriationskungörelse (1972:727),inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/1972/727/
-dbdee721ccf7,1973:188,15,lagen (2012:978),2012:978,Lag (2012:978) om uthyrning av egen bostad,actInactive,2026-07-01,2026:772,0,https://github.com/lexifina/sweden-law/tree/773972bb09/1973/188/
+dbdee721ccf7,1973:188,15,4 § lagen (2012:978),2012:978,Lag (2012:978) om uthyrning av egen bostad,actInactive,2026-07-01,2026:772,0,https://github.com/lexifina/sweden-law/tree/773972bb09/1973/188/
 34d55730f914,1973:720,3,lagen (1972:762),1972:762,CECA-lag (1972:762),actInactive,1995-01-01,1994:1500,31,https://github.com/lexifina/sweden-law/tree/773972bb09/1973/720/
 76636b0fd85b,1973:720,1,lagen (1972:762),1972:762,CECA-lag (1972:762),actInactive,1995-01-01,1994:1500,31,https://github.com/lexifina/sweden-law/tree/773972bb09/1973/720/
 92a02f73f088,1973:720,2,lagen (1972:762),1972:762,CECA-lag (1972:762),actInactive,1995-01-01,1994:1500,31,https://github.com/lexifina/sweden-law/tree/773972bb09/1973/720/
@@ -43,6 +43,7 @@ f0cc2b27348a,1977:937,7a,lagen (1990:676),1990:676,Lag (1990:676) om skatt på r
 427e6cf688bf,1977:945,8,20 § förordningen (2006:817),2006:817,Förordning (2006:817) om växtskydd m.m.,actInactive,2022-07-01,2022:795,4,https://github.com/lexifina/sweden-law/tree/773972bb09/1977/945/
 2f228e41accf,1978:250,46,förordningen (1988:764),1988:764,Förordning (1988:764) om statligt stöd till näringslivet,actInactive,2016-07-01,2016:606,10,https://github.com/lexifina/sweden-law/tree/773972bb09/1978/250/
 3543865e2249,1978:963,3,förordningen (1959:420),1959:420,Förordning (1959:420) med tilläggsbestämmelser till statens allmänna tjänstepensionsreglemente,actInactive,1988-01-01,1987:1060,38,https://github.com/lexifina/sweden-law/tree/773972bb09/1978/963/
+2aaea621a35c,1979:38,8,3 och 3 a §§ förordningen (1984:831),1984:831,Mönstringsförordning (1984:831),inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/1979/38/
 4bf701008d99,1979:38,8,2 kap. 1 § andra stycket förordningen (2007:237),2007:237,Förordning (2007:237) om behörigheter för sjöpersonal,actInactive,2012-01-01,2011:1533,14,https://github.com/lexifina/sweden-law/tree/773972bb09/1979/38/
 65a777482e80,1979:550,ingress,lagen (1973:1199),1973:1199,Lag (1973:1199) om ersättning från den internationella oljeskadefonden,actInactive,2005-08-05,2005:253,21,https://github.com/lexifina/sweden-law/tree/773972bb09/1979/550/
 c52dc43b72c1,1979:58,8,taxeringslagen (1956:623),1956:623,Taxeringslag (1956:623),actInactive,1990-06-30,1990:324,36,https://github.com/lexifina/sweden-law/tree/773972bb09/1979/58/
@@ -192,7 +193,7 @@ ed2c865a3d3a,2007:624,5,förordningen (2004:105),2004:105,Förordning (2004:105)
 64ad0531ff03,2007:789,2,förordningen (1980:400),1980:400,"Förordning (1980:400) om ersättning vid vissa viltskador, m.m.",actInactive,1995-01-01,1994:1454,31,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/789/
 b76201b02a2f,2007:845,29,förordningen (2018:1939),2018:1939,Förordning (2018:1939) om invasiva främmande arter,actInactive,2026-05-15,2026:311,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/845/
 743024ab6aec,2007:979,1c,9 kap. 1 a § första eller andra stycket vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/979/
-e7ca8fcce4ce,2007:979,1g,vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/979/
+e7ca8fcce4ce,2007:979,1g,9 kap. 1 a § andra stycket vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/979/
 f99bee2ba9f6,2007:979,1e,9 kap. 1 a § vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2007/979/
 0d8d68a981e9,2008:756,1,förordningen (2007:1349),2007:1349,Förordning (2007:1349) om försöksverksamhet med gymnasial lärlingsutbildning,actInactive,2016-10-01,2016:843,10,https://github.com/lexifina/sweden-law/tree/773972bb09/2008/756/
 c0504e5e34df,2008:756,3,3 § förordningen (2007:1349),2007:1349,Förordning (2007:1349) om försöksverksamhet med gymnasial lärlingsutbildning,actInactive,2016-10-01,2016:843,10,https://github.com/lexifina/sweden-law/tree/773972bb09/2008/756/
@@ -214,7 +215,7 @@ f4efabf5a8f1,2009:956,8,förordningen (2004:989),2004:989,Förordning (2004:989)
 0d5a7d1bbd4a,2010:1122,5,1-4 §§ lagen (2017:353),2017:353,Lag (2017:353) om uppehållstillstånd för studerande på gymnasial nivå,actInactive,2025-01-20,,1,https://github.com/lexifina/sweden-law/tree/773972bb09/2010/1122/
 bd3bee042b29,2010:2039,13:3,17 kap. 32 § skollagen (2010:800),2010:800,Skollag (2010:800),inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2010/2039/
 a256b29f2e4b,2010:770,8:3,14 kap. 18 § andra stycket miljöbalken,1998:808,Miljöbalk (1998:808),inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2010/770/
-4b14726a328b,2010:800,6a:8,vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2010/800/
+4b14726a328b,2010:800,6a:8,9 kap. 5 § vapenlagen (1996:67),1996:67,Vapenlag (1996:67),actInactive,2026-06-01,2026:408,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2010/800/
 e1be99940058,2011:1029,2:25,1 kap. 4-10 §§ lagen (2007:1092),2007:1092,"Lag (2007:1092) om upphandling inom områdena vatten, energi, transporter och posttjänster",actInactive,2017-01-01,2016:1146,9,https://github.com/lexifina/sweden-law/tree/773972bb09/2011/1029/
 9842da12736f,2011:1244,22c:11,6 kap. 5 § lagen (2022:1681),2022:1681,Lag (2022:1681) om plattformsoperatörers inhämtande av vissa uppgifter på skatteområdet,inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2011/1244/
 438f12a3df02,2011:13,3:5,3 § förordningen (2018:1939),2018:1939,Förordning (2018:1939) om invasiva främmande arter,actInactive,2026-05-15,2026:311,0,https://github.com/lexifina/sweden-law/tree/773972bb09/2011/13/
@@ -256,9 +257,10 @@ d45856fa0015,2018:1486,1,3-5 §§,2018:1486,Förordning (2018:1486) med instrukt
 c0eea185fbc7,2018:154,2,7 § första stycket 2 förordningen (2007:1030),2007:1030,Förordning (2007:1030) med instruktion för Arbetsförmedlingen,actInactive,2022-12-01,2022:811,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2018/154/
 3d808fd7b53c,2018:43,9,4-7 §§,2018:43,Förordning (2018:43) om stöd för nystartsjobb,inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2018/43/
 bf5fdca1fdb3,2018:672,23:5,1 och 4 §§,2018:672,Lag (2018:672) om ekonomiska föreningar,inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2018/672/
+3c651745437f,2018:759,2:5,5 § lagen (1975:417),1975:417,Lag (1975:417) om sambruksföreningar,inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2018/759/
 929eeb731e10,2019:168,5,lagen (1997:238),1997:238,Lag (1997:238) om arbetslöshetsförsäkring,actInactive,2025-10-01,2024:506,1,https://github.com/lexifina/sweden-law/tree/773972bb09/2019/168/
 2a1b6286ae1c,2019:382,5:12,4 kap. 2 eller 3 § yrkestrafiklagen (2012:210),2012:210,Yrkestrafiklag (2012:210),inactive,,,,https://github.com/lexifina/sweden-law/tree/773972bb09/2019/382/
-48e12f36e0e9,2020:208,4,lagen (2021:937),2021:937,Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete,actInactive,2023-01-01,,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2020/208/
+48e12f36e0e9,2020:208,4,3 § lagen (2021:937),2021:937,Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete,actInactive,2023-01-01,,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2020/208/
 648af2b2081f,2020:208,8c,lagen (2021:937),2021:937,Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete,actInactive,2023-01-01,,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2020/208/
 68d09f9e76df,2020:208,6,9 § första stycket lagen (2021:937),2021:937,Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete,actInactive,2023-01-01,,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2020/208/
 73007033d6d5,2020:208,8a,lagen (2021:937),2021:937,Lag (2021:937) om ny anmälan om avstämning av stöd vid korttidsarbete,actInactive,2023-01-01,,3,https://github.com/lexifina/sweden-law/tree/773972bb09/2020/208/

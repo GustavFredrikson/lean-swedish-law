@@ -71,6 +71,17 @@ OTHER = re.compile(r"\b[A-ZÅÄÖ]{2,}(?:-[A-ZÅÄÖ]+)?\b|\bKungl\.|\b[a-zåä�
                    r"\(\d{4}:\d+\)|\b(?:lagen|förordningen)\s+(?:om|med)\b|\b(?:direktiv|förordning)\s+\(?(?:EU|EG|EEG)")
 
 
+def tail_names_act(tail):
+    """The words right after a § reference name its act outright: "vapenlagen (1996:67)", "brottsbalken".
+    Then an act named earlier in the stycke ("narkotikastrafflagen (1968:64), c) ... 9 kap. 1 a § andra stycket
+    vapenlagen (1996:67)") does not own the reference."""
+    tn = TAIL_NAMED.match(tail)
+    if not tn:
+        return False
+    name = tn.group("name").lower()
+    return bool(tn.group("sfs") and LAW_WORD.search(name)) or name in NAMED
+
+
 def des(s):
     return re.sub(r"\s+", "", s).lower()
 
@@ -223,7 +234,7 @@ def main():
                             kap = des(ms[k].group("kap"))
                     before = text[max(0, m.start() - 70):m.start()]
                     if re.search(r"[a-zåäö](?:lagens|balkens|förordningens|formens|ordningens)\b|\(\d{4}:\d+\)[^.]{0,65}$", before, re.I) \
-                            and not TAIL_INTERNAL.match(tail):
+                            and not TAIL_INTERNAL.match(tail) and not tail_names_act(tail):
                         stats["skip_act_named_before"] += 1
                         continue
                     if re.match(r"^\s*(?:\d+\s)?mom\.|^\s*[A-ZÅÄÖ]{2,}|^\s*Kungl", tail):

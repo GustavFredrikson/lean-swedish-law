@@ -32,6 +32,7 @@ namespace SweLaw.F.F3
 open SweLaw
 
 noncomputable def faults : List Fault := [
+  ⟨"cc988baf5a4f", .refToInactive, ⟨SweLaw.S.y1990.cat, 74, "sfs-1990-575", some 0, "ingress", "st-1", some 0⟩, "lagen (1968:430)", .actInactive SweLaw.S.d1960.cat 446 "sfs-1968-430", "SFS 1990:575 stycke 1 cites Lag (1968:430) om mervärdeskatt, which is repealed."⟩,
   ⟨"3d2677b6bd99", .refToInactive, ⟨SweLaw.S.y1990.cat, 78, "sfs-1990-608", some 0, "1", "st-1", some 0⟩, "lagen (1988:491)", .actInactive SweLaw.S.y1988.cat 118 "sfs-1988-491", "1 § SFS 1990:608 stycke 1 cites Lag (1988:491) om skatteutjämningsbidrag, which is repealed."⟩,
   ⟨"e96788ace05a", .refToInactive, ⟨SweLaw.S.y1990.cat, 78, "sfs-1990-608", some 0, "1", "st-1", some 0⟩, "uppbördslagen (1953:272)", .actInactive SweLaw.S.d1950.cat 63 "sfs-1953-272", "1 § SFS 1990:608 stycke 1 cites Uppbördslag (1953:272), which is repealed."⟩,
   ⟨"f3e0139eb046", .refToInactive, ⟨SweLaw.S.y1991.cat, 147, "sfs-1991-1200", some 2, "3", "st-1", some 0⟩, "förordningen (1981:673)", .actInactive SweLaw.S.y1981.cat 92 "sfs-1981-673", "3 § SFS 1991:1200 stycke 1 cites Förordning (1981:673) med vissa bestämmelser för statlig myndighets affärsdrivande verksamhet i utlandet, which is repealed."⟩,
@@ -130,8 +131,7 @@ noncomputable def faults : List Fault := [
   ⟨"7217829a487a", .refToInactive, ⟨SweLaw.S.y1995.cat, 86, "sfs-1995-831", some 24, "15", "st-1", some 0⟩, "8 kap. 6 och 7 §§ lagen (2006:351)", .inactive ⟨SweLaw.S.y2006.cat, 41, "sfs-2006-351", some 48, "8:7", "", none⟩, "15 § SFS 1995:831 stycke 1 cites 8 kap. 7 § SFS 2006:351, a paragraph that har upphävts."⟩,
   ⟨"99668440d0f4", .refToInactive, ⟨SweLaw.S.y1995.cat, 94, "sfs-1995-911", some 0, "ingress", "st-9", some 8⟩, "förköpslagen (1967:868)", .actInactive SweLaw.S.d1960.cat 414 "sfs-1967-868", "SFS 1995:911 stycke 9 cites Förköpslag (1967:868), which is repealed."⟩,
   ⟨"2dd838e3500a", .refToInactive, ⟨SweLaw.S.y1996.cat, 1, "sfs-1996-10", some 0, "ingress", "st-10", some 9⟩, "lagen (1962:381)", .actInactive SweLaw.S.d1960.cat 107 "sfs-1962-381", "SFS 1996:10 stycke 10 cites Lag (1962:381) om allmän försäkring, which is repealed."⟩,
-  ⟨"402ba1f07b98", .refToInactive, ⟨SweLaw.S.y1996.cat, 181, "sfs-1996-1061", some 0, "ingress", "st-2", some 1⟩, "lagen (1995:1515)", .actInactive SweLaw.S.y1995.cat 187 "sfs-1995-1515", "SFS 1996:1061 stycke 2 cites Lag (1995:1515) om utjämningsbidrag till kommuner och landsting, which is repealed."⟩,
-  ⟨"48625cbaf917", .refToInactive, ⟨SweLaw.S.y1996.cat, 181, "sfs-1996-1061", some 0, "ingress", "st-2", some 1⟩, "10 § lagen (1995:1517)", .actInactive SweLaw.S.y1995.cat 189 "sfs-1995-1517", "SFS 1996:1061 stycke 2 cites Lag (1995:1517) om införande av lagen (1995:1514) om generellt statsbidrag till kommuner och landsting, lagen (1995:1515) om utjämningsbidrag till kommuner och landsting och lagen (1995:1516) om utjämningsavgift för kommuner och landsting, which is repealed."⟩]
+  ⟨"402ba1f07b98", .refToInactive, ⟨SweLaw.S.y1996.cat, 181, "sfs-1996-1061", some 0, "ingress", "st-2", some 1⟩, "lagen (1995:1515)", .actInactive SweLaw.S.y1995.cat 187 "sfs-1995-1515", "SFS 1996:1061 stycke 2 cites Lag (1995:1515) om utjämningsbidrag till kommuner och landsting, which is repealed."⟩]
 
 /-- Every fault here sits on a stycke that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel
