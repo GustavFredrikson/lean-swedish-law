@@ -5,7 +5,7 @@ come from fixed rules (no language model). The three findings below were checked
 text on riksdagen.se and the amendment register on rkrattsbaser.gov.se (SFSR) on 9 December 2026. No lawyer has
 reviewed them.
 
-## Why these are different from the 922 reference faults
+## Why these are different from the 921 reference faults
 
 Most reference faults in [REPORT.md](REPORT.md) are cosmetic: an "om ... finns bestämmelser i ..." sentence points
 at a repealed act, and the rule still works. A reference matters when the rule's scope *is* the reference: a
@@ -72,7 +72,7 @@ to still matter, and least likely to have been fixed.
   All three paragraphs are time-limited and lapse on 1 October 2028.
 - **Found because of a parser bug.** The dated-version marker "/Upphör att gälla U:2028-10-01 genom lag (2024:562)./"
   was not stripped, so the words "upphör att gälla" made the stycke look historical and its references were never
-  counted. Fixed in `tools/sfs_parse.py` (159 paragraphs carried that form). This adds 3 live faults (922 / 303).
+  counted. Fixed in `tools/sfs_parse.py` (159 paragraphs carried that form). This adds 3 live faults (922 / 303 at the time; 921 / 303 now).
 
 ### 3. Skollagen (2010:800) 6 a kap. 8 § andra stycket: the school's power to hold a weapon cites the repealed weapons act
 

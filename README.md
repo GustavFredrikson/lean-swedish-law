@@ -3,7 +3,7 @@
 The Swedish statute book (Svensk författningssamling, SFS) as Lean 4 code, so that a proof checker can verify what
 the statutes say about each other.
 
-The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **922
+The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **921
 references to repealed or expired law in acts that are in force**, and proves each one. **303** of them are in
 provisions that still read as live law. These are reference anomalies, not proven legal contradictions. One example: lagen (2015:1016) om resolution cites aktiebolagslagen 8 kap. 6 §, which was
 repealed a year before the resolution act was written.
@@ -47,8 +47,8 @@ These are kept strictly apart:
 |---|---|---|
 | Kernel | `SweLaw/Kernel` (handwritten) | Definitions of act, paragraph (§), stycke, punkt, reference and fault, with soundness lemmas |
 | Structure | `SweLaw/S` (generated) | All 11,437 SFS acts in the source, in force and repealed. For the 4,732 acts in force, every paragraph with its stycken and punkter and its status. Each catalogue bucket lists exactly the acts declared in it |
-| References | `SweLaw/R` (generated) | 85,040 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
-| Faults | `SweLaw/F` (generated) | 922 references to law that is no longer in force, each proved from the structure |
+| References | `SweLaw/R` (generated) | 85,149 cross-references ("3 kap. 5 § andra stycket", "lagen (2011:1244)", "brottsbalken", "inkomstskattelagen"), each proved to point at something that exists and is in force |
+| Faults | `SweLaw/F` (generated) | 921 references to law that is no longer in force, each proved from the structure |
 | Definitions | `SweLaw/D` (generated) | 2,296 statutory definitions ("Med X avses i denna lag ...", "I denna lag avses med: ..."), covering 1,809 unique terms (244 defined across multiple acts), each proved to sit on an in-force stycke |
 | Rules | `SweLaw/Rules` (handwritten) | Handwritten formalizations linked to kernel-verified `Loc` coordinates: [Inkomstskattelagen (1999:1229)](SweLaw/Rules/Inkomstskattelagen.lean) (`63:3`, `65:5`, `67:6–8`, proving two negative *jobbskatteavdrag* kinks at `8.08 × PBB` and `5.24 × PBB` — confirmed by *Finansdepartementet* on 9 Dec 2026) and [Semesterlagen (1977:480)](SweLaw/Rules/Semesterlagen.lean) (`4 §`, `7 §`, `12 §`, `18 §`, `21 §`). The theorems prove properties of the hand-written encoding; whether it matches the statute is checked by reading, not by Lean |
 | Time | `SweLaw/Time` (generated) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 11,437 SFS acts (`Date`, `inForceAt`, `TransitionalRule`), proved date-ordered via `decide +kernel` with historical handover theorems |
@@ -61,7 +61,7 @@ Lean's standard ones.
 | File | Holds |
 |---|---|
 | [`results/faults_live.csv`](results/faults_live.csv) | the 303 proved faults in provisions that still read as live law |
-| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 922 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, redirected, past period, temporary act, earlier law, treaty) and a `checks` column |
+| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 921 proved faults, with the quoted words, the cited act, a link to the source, and a `context` column (live, redirected, past period, temporary act, earlier law, treaty) and a `checks` column |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed acts still cited, by number of faults |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | acts in force that cite repealed law, by number of faults |
 | [`results/definitions.csv`](results/definitions.csv) | 2,296 statutory definitions extracted by fixed rules, with quoted text, scope, and Lean module |
