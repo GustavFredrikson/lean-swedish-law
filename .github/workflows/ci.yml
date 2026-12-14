@@ -21,10 +21,31 @@ jobs:
             exit 1
           fi
 
+      # Toolchain download is ~1 GB; cache it per lean-toolchain.
+      - name: Cache elan and Lean toolchain
+        id: elan-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.elan
+          key: elan-${{ runner.os }}-${{ hashFiles('lean-toolchain') }}
+
       - name: Install elan and Lean toolchain
         run: |
-          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          if [ ! -x "$HOME/.elan/bin/elan" ]; then
+            curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          fi
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      # Lake build output. Keyed on toolchain + manifest, plus the sources so a
+      # changed tree saves a fresh entry; restore-keys fall back to the newest
+      # entry for the same toolchain + manifest and Lake rebuilds only what changed.
+      - name: Cache Lake build output (.lake)
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ hashFiles('lakefile.toml', 'SweLaw.lean', 'SweLaw/**/*.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
 
       - name: Build and verify all Lean modules
         run: lake build
