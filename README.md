@@ -36,8 +36,10 @@ These are kept strictly apart:
   read the words right. In a fresh random sample of 50 live faults, they read it right in all 50.
 - **Unproved candidates** ([`results/candidates.jsonl`](results/candidates.jsonl)). References to a paragraph, stycke
   or punkt that is not in the text. Most are misreadings. They are not faults until a person checks them.
-- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model. Any
-  future AI-read finding will go in its own file and will never be marked proved.
+- **AI-read, unproved** ([`results/ai_read/verdicts_ai_read_unproved.csv`](results/ai_read/verdicts_ai_read_unproved.csv)).
+  Language models read each proved fault and guessed whether it matters. This is a separate file. No row in it is
+  proved, and every row says `ai-read, not proved`. The Lean pipeline makes no calls to a language model. See
+  [AI_READ_UNPROVED.md](AI_READ_UNPROVED.md).
 
 ## What is in it
 
@@ -69,6 +71,7 @@ Lean's standard ones.
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
 | [`results/bemyndigande.csv`](results/bemyndigande.csv) | förordningar whose stated legal basis ("meddelad med stöd av ...") points at a repealed act, a paragraph that gives no power to issue rules, or one changed since; hand-checked verdicts in [`results/bemyndigande_verified.csv`](results/bemyndigande_verified.csv), write-up in [BEMYNDIGANDE.md](BEMYNDIGANDE.md) |
+| [`results/ai_read/verdicts_ai_read_unproved.csv`](results/ai_read/verdicts_ai_read_unproved.csv) | AI-read, unproved verdict for each of the 921 faults: real defect, redirected, legacy but harmless, parser false positive or unverifiable, with a quoted evidence snippet; method and spot check in [AI_READ_UNPROVED.md](AI_READ_UNPROVED.md) |
 | [`results/constitutional_audit.csv`](results/constitutional_audit.csv) | complementary constitutional checks across all 2,611 förordningar/kungörelser in force: `RF 8:7` leakage of criminal penalties (`2019:383 12:1-4`), direct prison sentences (`1956:413`, `1958:272`), orphaned förordningar without a stated basis (21 acts), and `RF 8:10` sub-delegation; write-up in [CONSTITUTIONAL_AUDIT.md](CONSTITUTIONAL_AUDIT.md) |
 
 Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
