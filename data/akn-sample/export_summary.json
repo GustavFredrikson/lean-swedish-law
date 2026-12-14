@@ -1,6 +1,7 @@
 {
  "source_commit": "773972bb09",
  "source_date": "2026-10-28",
+ "naming": "lsl-local-1",
  "acts_in_force": 5,
  "acts_exported": 5,
  "refs_read": 970,

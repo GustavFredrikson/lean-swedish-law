@@ -269,8 +269,34 @@ Limits:
 - **Left out:** source headings (chapter and section titles), transitional provisions (`övergångsbestämmelser`), annexes, the
   amendment history, and versions other than the text as on 28 October 2026. A section or chapter that har upphävts
   is kept with `status="removed"`; a removed chapter with no sections left gets `<heading>har upphävts</heading>`.
-- **Local identifiers.** Sweden has no official Akoma Ntoso naming. The FRBR URIs (`/akn/se/act/<issued>/<number>`)
-  are made here. `FRBRauthor` names the series (SFS) and the database, not the body that enacted the act.
+- **Local identifiers.** Sweden has no official Akoma Ntoso naming, so the identifiers cannot be official. They are
+  declared instead (see "Identifiers" below).
+
+### Identifiers
+
+The naming scheme is `lsl-local-1`. It is built in one block of `tools/export_akn.py` (`NAMING`, `work_uri_of`,
+`expression_uri_of`, `manifestation_uri_of`, `AUTHORS`), and each file says so in
+`<proprietary><lsl:naming scheme="lsl-local-1" official="false"/>`.
+
+| Level | URI | `FRBRauthor` |
+|---|---|---|
+| Work | `/akn/se/act/<issue date>/<number>`; the number is the SFS number with `-` for `:` and spaces (`1977:480` -> `/akn/se/act/1977-06-09/1977-480`); the year alone if there is no issue date | `#sfs`: the series, Svensk författningssamling |
+| Expression | `<work>/swe@2026-10-28` (the consolidated text as the source runs to it) | `#rkrattsbaser`: the database the consolidated text comes from |
+| Manifestation | `<expression>.akn` | `#lean-swedish-law`: this exporter |
+
+`FRBRauthor` names the series and the database, not the body that enacted the act (riksdagen or the government);
+that is a local choice too. The identifiers that are official are kept beside the local ones, on the Work:
+`FRBRnumber` and `FRBRalias name="SFS"` hold the SFS number, and `FRBRalias name="officialSource"` the source URL
+from `laws.csv` (data.riksdagen.se for 4,727 of the acts exported, rkrattsbaser.gov.se for the rest).
+
+`work_uris.csv` (written with the export, and in `data/akn-sample/`) lists every work URI the files name: each act
+exported (`exported=true`, with its expression URI) and each act a file only links to (`exported=false`). Columns:
+`sfs, work_uri, expression_uri, official_url, exported, naming`. If an official scheme comes, build a map
+`old_work_uri,new_work_uri` from it and run `tools/remap_akn.py <export> <map.csv> <out>`: it rewrites every `href`
+and FRBR `value` that is an old work URI or starts with one (expression and manifestation URIs, `<work>#eId` links),
+keeps the eIds, marks the files `scheme="remapped-from-lsl-local-1"`, and does not touch the text.
+`tools/validate_akn.py` checks that every file has the SFS alias and the naming marker, and that `work_uris.csv`
+matches the files and covers every cross-act link.
 - **Where a `<ref>` sits.** `tools/sfs_refs.py` records where it read each reference (`"at"`: character offsets in
   the stycke), and the exporter puts the `<ref>` there; it does not search for the words. It stops if the words at
   those offsets are not the reference's words. For a reference whose words the rules joined from parts of a longer

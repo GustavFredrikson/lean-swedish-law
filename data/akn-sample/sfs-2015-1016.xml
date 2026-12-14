@@ -7,6 +7,8 @@
      <FRBRthis value="/akn/se/act/2015-12-18/2015-1016/!main" />
      <FRBRuri value="/akn/se/act/2015-12-18/2015-1016" />
      <FRBRalias value="Lag (2015:1016) om resolution" name="title" />
+     <FRBRalias value="2015:1016" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-2015-1016.html" name="officialSource" />
      <FRBRdate date="2015-12-18" name="issued" />
      <FRBRdate date="2016-02-01" name="entryIntoForce" />
      <FRBRauthor href="#sfs" />
@@ -44,6 +46,7 @@
    <proprietary source="#lean-swedish-law">
     <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="2015/1016/" official="https://data.riksdagen.se/dokument/sfs-2015-1016.html" />
     <lsl:status amendedThrough="2026:1073" department="Finansdepartementet FMA B" completeInSource="false" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
    </proprietary>
   </meta>
   <body>

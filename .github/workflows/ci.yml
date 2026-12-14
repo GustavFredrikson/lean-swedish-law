@@ -96,6 +96,13 @@ jobs:
           diff -r -x README.md data/akn-sample build/akn-sample
           python -I tools/validate_akn.py data/akn-sample
 
+      - name: Check that the sample re-maps to another naming scheme
+        run: |
+          python -I -c 'import csv, sys; w = csv.writer(sys.stdout); w.writerow(["old_work_uri", "new_work_uri"]); [w.writerow([r["work_uri"], "/akn/se/act/remap-test/" + r["sfs"].replace(":", "-").replace(" ", "-")]) for r in csv.DictReader(open("data/akn-sample/work_uris.csv"))]' > build/remap.csv
+          python -I tools/remap_akn.py data/akn-sample build/remap.csv build/akn-remapped
+          python -I tools/validate_akn.py build/akn-remapped
+          ! grep -E '/akn/se/act/[0-9]{4}' build/akn-remapped/*.xml build/akn-remapped/work_uris.csv
+
       - name: Summary
         run: |
           {
