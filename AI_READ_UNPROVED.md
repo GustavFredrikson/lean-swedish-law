@@ -1,11 +1,16 @@
-# AI reading of all 921 reference faults (unproved)
+# AI reading of 921 of the 924 reference faults (unproved)
 
 10 December 2026. **This is an AI-read layer. Nothing in it is proved.** Every row carries `status = ai-read, not proved`. The Lean 4 kernel proves that each of the
-921 references in `results/faults.csv` points at an act, chapter or paragraph that is no longer in force. It does not
-say whether that matters. This layer asks that second question for every fault, using Claude Haiku agents that read the
-source text, followed by a spot check by a stronger model (Claude Opus). The pipeline itself stays free of language
-models; nothing here feeds back into it. These are **reference anomalies, not legal contradictions**, and no lawyer has
-reviewed them.
+924 references in `results/faults.csv` points at an act, chapter or paragraph that is no longer in force. It does not
+say whether that matters. This layer asks that second question for 921 of them (see Coverage below), using Claude
+Haiku agents that read the source text, followed by a spot check by a stronger model (Claude Opus). The pipeline
+itself stays free of language models; nothing here feeds back into it. These are **reference anomalies, not legal
+contradictions**, and no lawyer has reviewed them.
+
+**Coverage.** The AI read covered the 921 faults of the earlier run; the 3 faults found since are not yet read and
+have no verdict: 2 live (`2aaea621a35c` in 1979:38 8 §, `3c651745437f` in 2018:759 2 kap. 5 §) and 1 temporary
+(`29c970a328b9` in 1998:68 ingress). All counts below are over the 921 rows read (303 of today's 305 live faults),
+not over all 924. Every one of the 921 is still a fault in `results/faults.csv`.
 
 Files:
 - [`results/ai_read/verdicts_ai_read_unproved.csv`](results/ai_read/verdicts_ai_read_unproved.csv): one row per fault, with the Haiku
@@ -17,7 +22,7 @@ Files:
 
 ## Result
 
-| Final verdict | All faults | In live provisions |
+| Final verdict | Faults read (921 of 924) | In live provisions (303 of 305) |
 |---|---:|---:|
 | **Real defect**: the citing provision reads as law in force, the target is gone, and no redirect rule or saving clause makes the reference workable | **202** | **177** |
 | Redirected: a general redirect rule sends the reference to the successor provision | 186 | 6 |

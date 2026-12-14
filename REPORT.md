@@ -142,9 +142,10 @@ ended, and the reference was carried along.
 up 61% of the acts in force.
 
 **The faults are spread thin.** 168 of the 213 citing acts have exactly one live fault, and the 20 worst acts hold
-85 (28%). The repealed acts cited most often are skattebetalningslagen (1997:483, 11), vattenlagen (1983:291, 9),
-taxeringslagen (1956:623, 8), personuppgiftslagen (1998:204, 6) and mervärdesskattelagen (1994:200, 5). Other acts make 9 live
-references to repealed paragraphs of skollagen (2010:800).
+85 (28%). The repealed or expired acts cited most often are skattebetalningslagen (1997:483, 11), vattenlagen
+(1983:291, 9), taxeringslagen (1956:623, 8), personuppgiftslagen (1998:204, 6), lagen om ny anmälan om avstämning av
+stöd vid korttidsarbete (2021:937, 6; time-limited, expired 1 January 2023) and mervärdesskattelagen (1994:200,
+5). Other acts make 9 live references to repealed paragraphs of skollagen (2010:800).
 
 **Acts from the 1970s and 1980s are the worst.** Per 1,000 resolved references, acts from the 1980s have 8.3 live
 faults and acts from the 1970s 6.3. Acts from the 2010s have 1.7, and acts from the 2020s 2.8. The 2020s figure is
