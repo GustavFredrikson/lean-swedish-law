@@ -2,11 +2,12 @@ name: Full Lean build (no cache)
 
 # Re-checks every proof from scratch: no actions/cache for .lake, so Lake
 # rebuilds all modules. Only the elan toolchain download is cached.
-# Runs weekly (Sunday night Stockholm time), on release tag pushes, on demand,
-# and as a required gate inside the Release workflow (workflow_call).
+# Runs weekly, on demand, on manually pushed v* tags, and as a required gate
+# inside the Release workflow (workflow_call). Tags created by Release itself use
+# GITHUB_TOKEN and do not trigger the tag-push event; the workflow_call gate covers them.
 on:
   schedule:
-    - cron: "0 1 * * 1"   # Monday 01:00 UTC = Sunday night in Stockholm
+    - cron: "0 1 * * 1"   # Mon 01:00 UTC = 02:00 CET / 03:00 CEST, the night after Sunday in Stockholm
   push:
     tags: ["v*"]
   workflow_dispatch:
@@ -19,6 +20,7 @@ jobs:
   full-build:
     name: Full Lean build (no .lake cache)
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
