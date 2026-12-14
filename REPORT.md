@@ -7,13 +7,13 @@ time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 Dec
 
 ## Summary
 
-- **921 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
+- **924 references in Swedish acts in force point at law that is no longer in force.** For each one, the Lean 4
   kernel proves from the structure of the statute book that the cited act is repealed or has expired, or the cited
   paragraph "har upphävts", or the cited chapter was repealed as a whole.
-- **303 of them are in provisions that still read as live law**, spread over 212 acts in force. The other 618 are in
+- **305 of them are in provisions that still read as live law**, spread over 213 acts in force. The other 619 are in
   provisions that are spent or historical by nature, or covered by a general redirect rule. Those are kept, but
   counted apart.
-- **85,149 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
+- **85,415 other references are proved correct**: the cited act, paragraph, stycke or punkt exists and is in force.
 - **These are reference anomalies, not proven legal contradictions.** The rules read the reference right in all 50
   of a fresh random sample of live faults (95% CI 92.9–100%). But only about half of them (25 of 50, CI 37–63%) are
   defects that a drafter should fix. The rest are legacy references: they name old law on purpose, for old cases, old
@@ -22,13 +22,13 @@ time-limited acts come from Riksdagen's dokumentstatus records, fetched on 8 Dec
 
 | Where the citing provision sits | Faults | Cited act repealed or expired | Cited § or chapter repealed |
 |---|---:|---:|---:|
-| **Live law** (none of the rules below apply) | **303** | 239 | 64 |
+| **Live law** (none of the rules below apply) | **305** | 239 | 66 |
 | Redirected: a general rule makes references to the old act read as references to its successor | 20 | 20 | 0 |
 | Past period: names a year or period that is over ("för år 1999", "vid 1990 års taxering", "till utgången av 2020") | 285 | 274 | 11 |
-| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 78 | 74 | 4 |
-| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 119 | 112 | 7 |
+| Temporary or transitional act (ikraftträdande, införande, försöksverksamhet, provisoriska, tillfälliga) | 78 | 73 | 5 |
+| Earlier law named on purpose ("tillstånd som har meddelats enligt ...", "med stöd av ...") | 120 | 113 | 7 |
 | Treaty (dubbelbeskattningsavtal and other agreements, which cite the laws of their day) | 116 | 116 | 0 |
-| **All** | **921** | 835 | 86 |
+| **All** | **924** | 835 | 89 |
 
 The split is made by fixed rules on the citing act's title and text and on the redirect rules found in the statute
 book (`tools/classify.py`, `tools/redirects.py`). Lean does not prove it. The live list is
@@ -40,8 +40,9 @@ cite was renumbered or repealed in 2023–2026. Three are verified, among them a
 covers the conditions it was written to cover (lagen (1966:314) om kontinentalsockeln 11 §), and preventive secret
 coercive measures that cite the repealed vapenlagen (1996:67).
 
-A parser fix (dated-version markers of the form "/Upphör att gälla U:... genom lag (...)./") adds 3 live faults since
-the first numbers of this release (919 / 300). Sample D below was drawn from the 300.
+Two parser fixes add 5 live faults since the first numbers of this release (919 / 300): dated-version markers of the
+form "/Upphör att gälla U:... genom lag (...)./" (3), and a § reference followed straight by the name of its act, as
+in "5 § lagen (1975:417)" (2). Sample D below was drawn from the 300.
 
 ### What changed since v0.1.0
 
@@ -110,7 +111,7 @@ Each fault carries tags in the `checks` column. They come from fixed rules and a
 | Check | Rule | Live | All |
 |---|---|---:|---:|
 | `invalid_at_enactment` | the citing paragraph got its present wording after the cited act, § or chapter ended | 70 | 131 |
-| `inconsistent_update` | the citing act cites the repealed act here, and its successor elsewhere | 18 | 81 |
+| `inconsistent_update` | the citing act cites the repealed act here, and its successor elsewhere | 21 | 84 |
 | `name_id_mismatch` | the name before the SFS number is the successor's name, not the cited act's | 0 | 1 |
 
 These tags point at likely defects, but they don't prove them. A förordning from 2026 that lists the covid support
@@ -127,20 +128,20 @@ The other categories in the outside check's list are handled like this:
 
 **These are anomalies to check, not errors to count.** Half of the live faults in the sample are real defects. The
 other half name old law on purpose, so the same mechanical result covers both. A reader has to look at each one.
-Treat the 300 as a worklist, with roughly 150 (CI 110–190) defects in it.
+Treat the 305 as a worklist, with roughly 150 (CI 110–190) defects in it.
 
-**Most stale references come from a replaced act.** 236 of the 300 live faults (79%) cite a whole act that has been
-repealed or has expired. In 216 of them the act has a named successor. Only 64 cite a repealed paragraph or chapter
+**Most stale references come from a replaced act.** 239 of the 305 live faults (78%) cite a whole act that has been
+repealed or has expired. In 219 of them the act has a named successor. Only 66 cite a repealed paragraph or chapter
 of an act that is still in force, and 27 of those are inside the citing act itself.
 
-**References stay stale for a long time.** The median cited act ended 14 years ago. 107 of the 236 ended 15 or more
-years ago, and 64 within the last 5 years. In 70 live cases the citing paragraph was reworded after the cited law
+**References stay stale for a long time.** The median cited act ended 14 years ago. 107 of the 239 ended 15 or more
+years ago, and 67 within the last 5 years. In 70 live cases the citing paragraph was reworded after the cited law
 ended, and the reference was carried along.
 
-**Förordningar carry most of them.** 209 of the 300 live faults (70%) are in förordningar or kungörelser, which make
+**Förordningar carry most of them.** 211 of the 305 live faults (69%) are in förordningar or kungörelser, which make
 up 61% of the acts in force.
 
-**The faults are spread thin.** 168 of the 211 citing acts have exactly one live fault, and the 20 worst acts hold
+**The faults are spread thin.** 168 of the 213 citing acts have exactly one live fault, and the 20 worst acts hold
 85 (28%). The repealed acts cited most often are skattebetalningslagen (1997:483, 11), vattenlagen (1983:291, 9),
 taxeringslagen (1956:623, 8), personuppgiftslagen (1998:204, 6) and mervärdesskattelagen (1994:200, 5). Other acts make 9 live
 references to repealed paragraphs of skollagen (2010:800).
@@ -156,15 +157,15 @@ analysis of Swedish law built on consolidated texts alone will count those acts 
 ## How the faults are found and what is proved
 
 1. **Structure.** Every act in force is read into acts, chapters, paragraphs, stycken and punkter, each with its
-   status. That gives 4,732 acts, 102,278 paragraphs, and 282,141 stycken and punkter. Lean checks that each catalogue
+   status. That gives 4,732 acts, 102,279 paragraphs, and 282,147 stycken and punkter. Lean checks that each catalogue
    bucket lists exactly the acts declared in it.
-2. **References.** Fixed rules (regular expressions, no language model) read 139,116 references out of the words. For
+2. **References.** Fixed rules (regular expressions, no language model) read 139,084 references out of the words. For
    example: "3 kap. 5 § andra stycket", "1–5 §§", "lagen (2011:1244)", "brottsbalken". A reference is used only when the
    rules can tell for certain which act it means. That leaves out "i den lagen", "lagen om ..." with no number, EU acts,
    lists of another act's paragraphs, repealing clauses, and any reference in a stycke that speaks of an earlier
    wording ("i dess lydelse före"). "5 § lagen (2011:1244)" counts once, as a reference to the paragraph.
-3. **Proof.** For the 85,149 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
-   punkt exists and is in force. For the 921 faults, `decide +kernel` proves from the structure that the cited thing
+3. **Proof.** For the 85,415 references that resolve, `decide +kernel` proves that the cited act, paragraph, stycke or
+   punkt exists and is in force. For the 924 faults, `decide +kernel` proves from the structure that the cited thing
    is not in force.
 
 A theorem proves the fault **given the reading and the source's statuses**. It does not prove that the rules read
@@ -176,7 +177,7 @@ Random samples of live faults were checked by an AI assistant reading the source
 
 - **Samples A, B and C (v0.1.0)** were used to find and fix mistakes in the rules. They did not catch the expired
   acts, because the text of an expired act looks like the text of an act in force.
-- **Sample D (50, drawn from the 300 live faults of v0.2.1; later parser fixes moved the count to 303)**:
+- **Sample D (50, drawn from the 300 live faults of v0.2.1; later parser fixes moved the count to 305)**:
   - **Reading right:** 50 of 50 (Wilson 95% CI 92.9–100%).
   - **Defect:** 25 of 50 (CI 36.6–63.4%). The reference points at ended law in a provision that is still meant to
     apply, for example jäv under förvaltningslagen (1986:223) in a rule last changed in 2015, or rules on läkarintyg
@@ -241,17 +242,17 @@ every eId is unique and every link to an eId lands on one. Counts for source com
 |---|---|
 | Acts exported (all acts in force) | 4,732 |
 | Files that pass the XSD and the link checks | 4,732 of 4,732 |
-| References read by the rules (`build/refs.jsonl`) | 138,794 |
-| ... written as `<ref>` in the text, where the rules read them | 138,574 |
+| References read by the rules (`build/refs.jsonl`) | 139,084 |
+| ... written as `<ref>` in the text, where the rules read them | 138,855 |
 | ... of which cut at a block boundary (words printed across lines of a table) | 12 |
-| ... merged with a reading of the same words and target | 217 |
+| ... merged with a reading of the same words and target | 226 |
 | ... not placed (their words cross those of another reading) | 3 |
-| `<ref>` that resolve to something in force | 133,439 |
-| ... of which the act is certain | 86,432 |
+| `<ref>` that resolve to something in force | 133,711 |
+| ... of which the act is certain | 86,704 |
 | ... of which the rules were not sure which act is meant (`class="uncertain-scope"`, not in `SweLaw/R`) | 47,007 |
-| Proved faults marked (`<noteRef>` to a note) | 921 of 921 in `results/faults.jsonl`: all 921 after a `<ref class="repealed-target">` (951 such `<ref>`), 0 at the end of the stycke |
+| Proved faults marked (`<noteRef>` to a note) | 924 of 924 in `results/faults.jsonl`: all 924 after a `<ref class="repealed-target">` (954 such `<ref>`), 0 at the end of the stycke |
 | Other references to law not in force (`repealed-target-unproved`: earlier wording, or not certain) | 966 |
-| References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,211 |
+| References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,217 |
 | References to acts not yet in force (`future-target`) | 7 |
 | Links to an eId in another act, checked | 28,161 |
 
@@ -306,7 +307,7 @@ matches the files and covers every cross-act link.
   words cross those of another reading of the same text ("första stycket 1 och 9-11 §§"), and XML elements cannot
   cross. References read from one list ("1 och 2 §§") become an `<mref>`, with each `<ref>` on its own number, its
   stycke ordinal ("första eller andra stycket") or its punkt number ("första stycket 2, 3 och 6") where it can be
-  found. A `<ref>` can sit inside another (1,080 do): mostly a reference to an act inside one to a paragraph of it
+  found. A `<ref>` can sit inside another (1,117 do): mostly a reference to an act inside one to a paragraph of it
   ("5 § lagen (2011:1244)"), and some readings of the same words that have no number of their own.
 - **Fallback dates.** If the source has no issue date, the FRBR date is 1 January of the SFS year, and entry into
   force falls back to the record date and then the issue date (as in the Time layer). Every act in force in this
