@@ -17,7 +17,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Full no-cache Lean build of the CI-tested commit; the release is only cut if every proof re-checks.
+  full-build:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/full-build.yml
+
   release:
+    needs: full-build
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
     runs-on: ubuntu-latest
     steps:
