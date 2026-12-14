@@ -242,17 +242,18 @@ every eId is unique and every link to an eId lands on one. Counts for source com
 | Acts exported (all acts in force) | 4,732 |
 | Files that pass the XSD and the link checks | 4,732 of 4,732 |
 | References read by the rules (`build/refs.jsonl`) | 138,794 |
-| ... written as `<ref>` in the text | 138,469 |
-| ... merged with a reading of the same words and target | 220 |
-| ... not placed (their words were not found in the stycke) | 105 |
-| `<ref>` that resolve to something in force | 133,335 |
-| ... of which the act is certain | 86,335 |
-| ... of which the rules were not sure which act is meant (`class="uncertain-scope"`, not in `SweLaw/R`) | 47,000 |
+| ... written as `<ref>` in the text, where the rules read them | 138,574 |
+| ... of which cut at a block boundary (words printed across lines of a table) | 12 |
+| ... merged with a reading of the same words and target | 217 |
+| ... not placed (their words cross those of another reading) | 3 |
+| `<ref>` that resolve to something in force | 133,439 |
+| ... of which the act is certain | 86,432 |
+| ... of which the rules were not sure which act is meant (`class="uncertain-scope"`, not in `SweLaw/R`) | 47,007 |
 | Proved faults marked (`<noteRef>` to a note) | 921 of 921 in `results/faults.jsonl`: all 921 after a `<ref class="repealed-target">` (951 such `<ref>`), 0 at the end of the stycke |
 | Other references to law not in force (`repealed-target-unproved`: earlier wording, or not certain) | 966 |
-| References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,210 |
+| References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,211 |
 | References to acts not yet in force (`future-target`) | 7 |
-| Links to an eId in another act, checked | 28,066 |
+| Links to an eId in another act, checked | 28,161 |
 
 The fault count is computed from the references with the rule of `tools/gen_lean.py`, and the exporter stops if it
 differs from `results/faults.jsonl`. A fault whose words are not placed as a `<ref>` (not found, or merged with another
@@ -270,12 +271,17 @@ Limits:
   is kept with `status="removed"`; a removed chapter with no sections left gets `<heading>har upphävts</heading>`.
 - **Local identifiers.** Sweden has no official Akoma Ntoso naming. The FRBR URIs (`/akn/se/act/<issued>/<number>`)
   are made here. `FRBRauthor` names the series (SFS) and the database, not the body that enacted the act.
-- **Where a `<ref>` sits.** The rules give the words of each reference, not their position. The exporter finds the
-  words in the stycke. For a reference whose words the rules joined from parts of a longer phrase, the `<ref>` covers
-  the whole phrase. References read from one list ("1 och 2 §§") become an `<mref>`, with each `<ref>` on its own
-  number (or on its stycke ordinal, "första eller andra stycket") where it can be found. A `<ref>` can sit inside
-  another (3,222 do): mostly a reference to an act inside one to a paragraph of it ("5 § lagen (2011:1244)"), and
-  some readings of the same words that have no number of their own.
+- **Where a `<ref>` sits.** `tools/sfs_refs.py` records where it read each reference (`"at"`: character offsets in
+  the stycke), and the exporter puts the `<ref>` there; it does not search for the words. It stops if the words at
+  those offsets are not the reference's words. For a reference whose words the rules joined from parts of a longer
+  phrase ("2 kap. 4 § första meningen offentlighets- och sekretesslagen (2009:400)"), the `<ref>` covers the whole
+  phrase. Words printed across a block boundary (12, all in tables flattened into lines) are cut at the boundary:
+  the `<ref>` holds the cited designation, not the act name in the next line. 3 references are not placed: their
+  words cross those of another reading of the same text ("första stycket 1 och 9-11 §§"), and XML elements cannot
+  cross. References read from one list ("1 och 2 §§") become an `<mref>`, with each `<ref>` on its own number, its
+  stycke ordinal ("första eller andra stycket") or its punkt number ("första stycket 2, 3 och 6") where it can be
+  found. A `<ref>` can sit inside another (1,080 do): mostly a reference to an act inside one to a paragraph of it
+  ("5 § lagen (2011:1244)"), and some readings of the same words that have no number of their own.
 - **Fallback dates.** If the source has no issue date, the FRBR date is 1 January of the SFS year, and entry into
   force falls back to the record date and then the issue date (as in the Time layer). Every act in force in this
   source has an issue date.

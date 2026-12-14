@@ -19,9 +19,10 @@ FRBR: the Work is /akn/se/act/<issued>/<number>, the number being the SFS number
 (<work>/swe@2026-10-28). Dates come from the same fields as the Time layer (tools/sfs_time.py): issued, and
 in_force / record_from / issued for entry into force.
 
-Cross-references: each reference that tools/sfs_refs.py read is wrapped as <ref href> where its words are found in the
-stycke. A reference in the same act points at "#<eId>"; one in another act at "<work URI>#<eId>", or at the work URI
-for a reference to the act as a whole. The class says what the target is:
+Cross-references: each reference that tools/sfs_refs.py read is wrapped as <ref href> at the place the rules read it
+(its "at" offsets in refs.jsonl; the words are not searched for). A reference in the same act points at "#<eId>"; one
+in another act at "<work URI>#<eId>", or at the work URI for a reference to the act as a whole. The class says what
+the target is:
   (none)                       resolves to something in force
   repealed-target              a proved fault (results/faults.jsonl): the target is not in force; a <noteRef> follows
                                and the <note> in <meta> gives the fault id, the context and the Lean module. A
@@ -61,6 +62,7 @@ PROVED_RESULTS = {"inactive", "actInactive"}
 PUNKT = re.compile(r"^(\d+)\s?([a-z])?\.\s")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BAD_XML = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f￾￿]")
+TRAILING = re.compile(r"(?:[\s,;]|\b(?:och|eller|samt)\b)*$")
 NORM = re.compile(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b")   # as tools/sfs_refs.py
 
 
@@ -133,19 +135,15 @@ def normalized(text):
     return "".join(out), pos
 
 
-def find_words(ntext, w, start):
-    """-> (i, j) of the reference's words in the normalized text from `start`, or None. The words are first looked
-    for as they are; if they are not there (the rules join parts of a longer phrase, "2 kap. 4 § offentlighets- och
-    sekretesslagen (2009:400)" for "2 kap. 4 § första meningen offentlighets- och ..."), as their tokens in order with
-    at most 120 characters and no ";" between two of them."""
-    i = ntext.find(w, start)
-    if i >= 0:
-        return i, i + len(w)
+def words_at(ntext, i, j, w):
+    """Do the reference's words stand at [i, j) of the normalized text? Either exactly, or (the rules join parts of a
+    longer phrase, "2 kap. 4 § offentlighets- och sekretesslagen (2009:400)" for "2 kap. 4 § första meningen
+    offentlighets- och ...") as the first and last parts of it. A check that refs.jsonl and the text agree."""
+    seg = ntext[i:j]
+    if seg == w:
+        return True
     toks = w.split()
-    if len(toks) < 2:
-        return None
-    m = re.compile(r"[\s,](?:[^;]{0,120}?\s)?".join(re.escape(t) for t in toks)).search(ntext, start)
-    return (m.start(), m.end()) if m else None
+    return len(toks) > 1 and seg.startswith(toks[0]) and seg.endswith(toks[-1])
 
 
 def dst_key(r):
@@ -156,12 +154,23 @@ ORD = ["första", "andra", "tredje", "fjärde", "femte", "sjätte", "sjunde", "�
        "tolfte", "trettonde", "fjortonde", "femtonde", "sextonde", "sjuttonde", "artonde", "nittonde", "tjugonde"]
 
 
-def token(text, s, e, r, taken, by_stycke=False):
+def token(text, s, e, r, taken, by_stycke=False, by_punkt=False):
     """The words inside [s, e) that are this reference's own, not yet taken, or None: the number of the cited
     paragraph ("1 och 2 §§" -> "2" for the reference to 2 §), or, when other references in the same words cite the
-    same paragraph (`by_stycke`), the ordinal of the cited stycke ("första eller andra stycket" -> "andra")."""
+    same paragraph (`by_stycke`), the ordinal of the cited stycke ("första eller andra stycket" -> "andra"), or, when
+    they cite the same stycke (`by_punkt`), the number of the cited punkt after "stycket" ("första stycket 2, 3 och
+    6" -> "3")."""
     art = r["dst"][1] or ""
     sm = re.match(r"st-(\d+)", r["dst"][2] or "")
+    pm = re.search(r"/p-(\d+)([a-z]?)$", r["dst"][2] or "")
+    if by_punkt and pm:
+        st = list(re.finditer(r"\bstycke(?:t|na)\b", text[s:e]))
+        if st:
+            pat = re.compile(rf"(?<![\d:]){pm.group(1)}{(r'\s?' + pm.group(2)) if pm.group(2) else ''}"
+                             r"(?![\da-zåäö])(?!\s?(?:kap|§))")
+            for t in pat.finditer(text, s + st[0].end(), e):
+                if (t.start(), t.end()) not in taken:
+                    return t.start(), t.end()
     if by_stycke and sm and 1 <= int(sm.group(1)) <= len(ORD):
         for t in re.finditer(rf"(?<![a-zåäö]){ORD[int(sm.group(1)) - 1]}(?![a-zåäö])", text[:e]):
             if t.start() >= s and (t.start(), t.end()) not in taken:
@@ -180,15 +189,16 @@ def token(text, s, e, r, taken, by_stycke=False):
 
 
 def place(text, refs):
-    """Find each reference's words in the stycke. -> (nodes, unplaced refs, merged count). A node is
+    """Place each reference at its offsets ("at") in the stycke. A node is
     (start, end, rank, "ref" | "mref", ref or None). Nodes nest but never cross, and none crosses a block (punkt)
     boundary. References read from the same words ("1 och 2 §§": one to 1 §, one to 2 §) become an <mref> whose
     <ref>s each sit on their own number; one that has no number of its own wraps the whole words. A second reading
-    with the same words and the same target is merged into the first (counted)."""
+    with the same words and the same target is merged into the first (counted). Words printed across a block boundary
+    are cut at it (counted). -> (nodes, unplaced refs, merged count, cut count)"""
     ntext, pos = normalized(text)
     bounds = [m.start() for m in re.finditer(r"\n\s*\n", text)]
     groups = {}   # (s, e) -> [refs]
-    unplaced, merged = [], 0
+    unplaced, merged, cut_at_block = [], 0, 0
 
     def free(s, e):
         for (s2, e2) in groups:
@@ -198,28 +208,29 @@ def place(text, refs):
                 return False
         return True
 
-    # longer words first, so "3 kap. 5 § lagen (2011:1244)" is placed before the "lagen (2011:1244)" inside it
-    for r in sorted(refs, key=lambda r: -len(r["words"])):
-        occ, start = [], 0
-        while r["words"]:
-            f = find_words(ntext, r["words"], start)
-            if not f:
-                break
-            start = f[0] + 1
-            sp = (pos[f[0]], pos[f[1] - 1] + 1)
-            if not any(sp[0] < b < sp[1] for b in bounds) and free(*sp):
-                occ.append(sp)
-        # join words already read for another target; else the first free place; else a reading of the same target
-        join = [sp for sp in occ if sp in groups and all(dst_key(x) != dst_key(r) for x in groups[sp])]
-        new = [sp for sp in occ if sp not in groups]
-        if join:
-            groups[join[0]].append(r)
-        elif new:
-            groups[new[0]] = [r]
-        elif occ:
-            merged += 1
+    # longer spans first, so "3 kap. 5 § lagen (2011:1244)" is placed before the "lagen (2011:1244)" inside it
+    for r in sorted(refs, key=lambda r: (-(r["at"][1] - r["at"][0]), r["at"][0])):
+        i, j = r["at"]
+        if not (0 <= i < j <= len(ntext)) or not words_at(ntext, i, j, r["words"]):
+            sys.exit(f"refs.jsonl does not match the stycke text at {r['src']}: {r['words']!r} at {i}:{j}. "
+                     "Rebuild with tools/sfs_refs.py first.")
+        sp = (pos[i], pos[j - 1] + 1)
+        cut = [b for b in bounds if sp[0] < b < sp[1]]
+        if cut:
+            # words printed across blocks (a table flattened into lines: "10 kap. 14 §\n\ntrafikförordningen"):
+            # the <ref> takes the part before the first block boundary, which holds the cited designation
+            head = TRAILING.sub("", text[sp[0]:cut[0]])
+            sp = (sp[0], sp[0] + len(head)) if head else None
+        if sp is None or not free(*sp):
+            unplaced.append(r)   # would cross another reference: XML elements cannot
+            continue
+        cut_at_block += bool(cut)
+        if sp not in groups:
+            groups[sp] = [r]
+        elif all(dst_key(x) != dst_key(r) for x in groups[sp]):
+            groups[sp].append(r)   # the same words read for another target ("1 och 2 §§"): an <mref>
         else:
-            unplaced.append(r)
+            merged += 1   # the same words read twice for the same target
     nodes = []
     for (s, e), rs in groups.items():
         if len(rs) == 1:
@@ -228,14 +239,16 @@ def place(text, refs):
         nodes.append((s, e, 0, "mref", None))
         taken, inner = set(), [(s2, e2) for (s2, e2) in groups if s <= s2 and e2 <= e and (s2, e2) != (s, e)]
         arts = Counter(x["dst"][1] for x in rs)
+        stys = Counter((x["dst"][1], (x["dst"][2] or "").split("/")[0]) for x in rs)
         for k, r in enumerate(rs):
-            t = token(text, s, e, r, taken, by_stycke=arts[r["dst"][1]] > 1)
+            t = token(text, s, e, r, taken, by_stycke=arts[r["dst"][1]] > 1,
+                      by_punkt=stys[(r["dst"][1], (r["dst"][2] or "").split("/")[0])] > 1)
             if t and all(t[1] <= s2 or t[0] >= e2 for s2, e2 in inner):
                 taken.add(t)
                 nodes.append((t[0], t[1], 2 + k, "ref", r))
             else:
                 nodes.append((s, e, 2 + k, "ref", r))
-    return nodes, unplaced, merged
+    return nodes, unplaced, merged, cut_at_block
 
 
 def main():
@@ -431,9 +444,10 @@ def main():
         def stycke(parent, eid_, text, punkter, site):
             """A stycke: <content><p>, or <intro> + <point>s when it holds punkter. Further blocks that are not a
             punkt go in the element before them as another <p>."""
-            spans, unplaced, merged = place(text, by_site.get(site, []))
+            spans, unplaced, merged, cut = place(text, by_site.get(site, []))
             stats["refs_unplaced"] += len(unplaced)
             stats["refs_merged"] += merged
+            stats["refs_cut_at_block"] += cut
             blocks, o = [], 0
             for m_ in re.finditer(r"\n\s*\n", text):
                 blocks.append((o, m_.start())); o = m_.end()
@@ -538,6 +552,7 @@ def main():
         "refs_placed_inline": stats["refs_placed"],
         "refs_merged_same_words_same_target": stats["refs_merged"],
         "refs_not_placed": stats["refs_unplaced"],
+        "refs_cut_at_block_boundary": stats["refs_cut_at_block"],
         "mref_groups": stats["mrefs"],
         "refs_nested_in_ref": stats["refs_nested"],
         "punkter_renumbered": stats["punkter_renumbered"],

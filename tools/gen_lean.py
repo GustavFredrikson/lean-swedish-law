@@ -193,7 +193,7 @@ def main():
         if dart and dart.startswith("*:"):
             continue
         if r["result"] not in PROVED_RESULTS:
-            candidates.append({**r, "src_act": byid[r["src"][0]]["sfs"], "dst_act": byid[da]["sfs"]})
+            candidates.append({**{k: v for k, v in r.items() if k != "at"}, "src_act": byid[r["src"][0]]["sfs"], "dst_act": byid[da]["sfs"]})
             continue
         src_c = cite(r["src"][0], r["src"][1]) + path_words(r["src"][2])
         extra = {"src_act": byid[r["src"][0]]["sfs"], "src_title": byid[r["src"][0]]["title"],

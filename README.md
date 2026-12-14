@@ -81,8 +81,8 @@ Each row in `faults.csv` names the Lean module that proves it (`lean_module`) an
 `tools/export_akn.py` writes each of the 4,732 acts in force as an [Akoma Ntoso 3.0](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/)
 XML file: act > chapter > section (§) > paragraph (stycke) > point (punkt), with eIds such as
 `chp_3__sec_5a__para_2__point_4` and FRBR metadata (SFS number, issue date, entry into force, text as on
-28 October 2026). The cross-references that the rules read become `<ref href>` to the target's eId (138,469 of
-138,794; the rest are merged or not placed, see the report); one to another act uses that act's FRBR work URI and
+28 October 2026). The cross-references that the rules read become `<ref href>` to the target's eId, at the place
+where the rules read them (138,574 of 138,794; the rest are merged or not placed, see the report); one to another act uses that act's FRBR work URI and
 `#eId`. All 921 proved faults are marked: each has a `<noteRef>` to a `<note>` that gives the fault id, its context
 and the Lean module that proves it, after its `<ref class="repealed-target">` (or at the end of its stycke if its
 words were not placed; none in this run). The exporter exits with an error if a published fault is not marked or an

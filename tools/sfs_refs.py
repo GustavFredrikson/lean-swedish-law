@@ -2,8 +2,13 @@
 """Read every cross-reference out of the words of the acts in force, by fixed rules (no language model).
 
 Input: build/structure.jsonl (tools/sfs_parse.py). Output: build/refs.jsonl, one reference per line:
-  {"src": [act, art, path], "dst": [act, art, path], "words": "...", "scope": "internal"|"named"|"sfs"|"act",
-   "range": bool, "historical": bool, "result": "ok"|"noArt"|"noSub"|"inactive"|"actInactive"|"unknownAct"}
+  {"src": [act, art, path], "dst": [act, art, path], "words": "...", "at": [start, end],
+   "scope": "internal"|"named"|"sfs"|"act", "range": bool, "historical": bool,
+   "result": "ok"|"noArt"|"noSub"|"inactive"|"actInactive"|"unknownAct"}
+
+"at" is where the words stand in the stycke: character offsets into the stycke text as read here, that is with a
+broken word such as "socialförsäkrings- balken" joined (tools/export_akn.py maps the offsets back). When the words join two parts of a
+longer phrase ("2 kap. 4 § ... offentlighets- och sekretesslagen (2009:400)"), "at" runs from the first word to the last.
 
 What is read:
 * "3 kap. 1 §", "1 §", "1 och 2 §§", "1–5 §§" (end points only), each with an optional
@@ -164,7 +169,7 @@ def main():
                 return [aid, art, path], "noSub"
         return [aid, art, path], "ok"
 
-    def emit(src, dst_sfs, kap, par, st, pk, words, scope, rng, hist):
+    def emit(src, dst_sfs, kap, par, st, pk, words, scope, rng, hist, at):
         dst, res = resolve(dst_sfs, kap, par, st, pk)
         if res == "unknownAct" and dst[0] is None:
             stats["skip_unknown_act"] += 1
@@ -172,8 +177,8 @@ def main():
         t = acts.get(dst_sfs)
         if res in ("noArt", "noSub") and t is not None and not t["complete"]:
             res = "notInSource"   # the act has dated or undated versions the source leaves out: not a fault
-        rec = {"src": src, "dst": dst, "words": words, "scope": scope, "range": rng, "historical": hist,
-               "result": res}
+        rec = {"src": src, "dst": dst, "words": words, "at": list(at), "scope": scope, "range": rng,
+               "historical": hist, "result": res}
         out.write(json.dumps(rec, ensure_ascii=False) + "\n")
         stats[res] += 1
 
@@ -225,6 +230,7 @@ def main():
                     tail_offset = chain_end[mi] + skip_len
                     tail = raw_tail[skip_len:]
                     words = m.group(0)
+                    at_end = m.end()
                     kap = des(m.group("kap")) if m.group("kap") else None
                     if kap is None and mi > 0 and chain_end[mi - 1] == chain_end[mi]:
                         k = mi - 1
@@ -253,13 +259,16 @@ def main():
                         if tn and tn.group("sfs") and LAW_WORD.search(name):
                             dst_sfs, scope = tn.group("sfs"), "sfs"
                             words += " " + tail[:tn.end()].lstrip()
+                            at_end = tail_offset + tn.end()
                             taken_acts.append((tail_offset, tail_offset + tn.end()))
                         elif tn and name in NAMED:
                             dst_sfs, scope = NAMED[name], "named"
                             words += " " + tail[:tn.end()].lstrip()
+                            at_end = tail_offset + tn.end()
                         elif tn and LAW_WORD.search(name) and name not in GENERIC_LAW and len(act_bindings.get(name, ())) == 1:
                             dst_sfs, scope = next(iter(act_bindings[name])), "named"
                             words += " " + tail[:tn.end()].lstrip()
+                            at_end = tail_offset + tn.end()
                         elif TAIL_AMBIG.match(tail) or (tn and LAW_WORD.search(name)):
                             stats["skip_ambiguous"] += 1
                             continue
@@ -286,7 +295,8 @@ def main():
                     for p, prng in pars:
                         for s, srng in sts:
                             for k, krng in (pks if s is not None and len(sts) == 1 else [(None, False)]):
-                                emit(src, dst_sfs, kap, p, s, k, words, scope, prng or srng or krng, hist)
+                                emit(src, dst_sfs, kap, p, s, k, words, scope, prng or srng or krng, hist,
+                                     (m.start(), at_end))
                 # a stycke of the same paragraph
                 for m in STY_ONLY.finditer(text):
                     if any(s <= m.start() < e for s, e in taken):
@@ -305,7 +315,8 @@ def main():
                     pks = split_list(m.group("pk0"), r"\d+") if m.group("pk0") else [(None, False)]
                     for s, srng in sts:
                         for k, krng in (pks if len(sts) == 1 else [(None, False)]):
-                            emit(src, a["sfs"], x["kap"], x["par"], s, k, m.group(0), "same", srng or krng, hist)
+                            emit(src, a["sfs"], x["kap"], x["par"], s, k, m.group(0), "same", srng or krng, hist,
+                                 m.span())
                 # whole acts
                 for m in ACT_REF.finditer(text):
                     if not LAW_WORD.search(m.group("w")):
@@ -315,7 +326,7 @@ def main():
                         continue
                     if any(s <= m.start() and m.end() <= e for s, e in taken_acts):
                         continue   # already read as the act of a § reference ("5 § lagen (2011:1244)")
-                    emit(src, m.group("sfs"), None, None, None, None, m.group(0), "act", False, hist or repeals)
+                    emit(src, m.group("sfs"), None, None, None, None, m.group(0), "act", False, hist or repeals, m.span())
     out.close()
     print(dict(stats))
 
