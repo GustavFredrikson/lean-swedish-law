@@ -76,6 +76,33 @@ Lean's standard ones.
 
 Each row in `faults.csv` names the Lean module that proves it (`lean_module`) and links to the source paragraph.
 
+## Akoma Ntoso export
+
+`tools/export_akn.py` writes each of the 4,732 acts in force as an [Akoma Ntoso 3.0](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/)
+XML file: act > chapter > section (§) > paragraph (stycke) > point (punkt), with eIds such as
+`chp_3__sec_5a__para_2__point_4` and FRBR metadata (SFS number, issue date, entry into force, text as on
+28 October 2026). The cross-references that the rules read become `<ref href>` to the target's eId (138,469 of
+138,794; the rest are merged or not placed, see the report); one to another act uses that act's FRBR work URI and
+`#eId`. All 921 proved faults are marked: each has a `<noteRef>` to a `<note>` that gives the fault id, its context
+and the Lean module that proves it, after its `<ref class="repealed-target">` (or at the end of its stycke if its
+words were not placed; none in this run). The exporter exits with an error if a published fault is not marked or an
+act in force is not exported.
+
+Five sample acts are in [`data/akn-sample/`](data/akn-sample/). CI exports every act, checks each file against the
+official OASIS XSD (vendored in [`schemas/akn30/`](schemas/akn30/), with its source and licence), and keeps the full
+set as the workflow artifact `akn-sfs-<source commit>`. To run it yourself:
+
+```sh
+tools/run_all.sh ../sweden-law                        # or only tools/sfs_parse.py and tools/sfs_refs.py
+python3 -I tools/export_akn.py ../sweden-law build/akn
+pip install --require-hashes -r tools/requirements-akn.txt   # lxml, for the validator
+python3 -I tools/validate_akn.py build/akn
+```
+
+The export is a format conversion of what the parser reads. It is not an official text, the Lean kernel does not
+check it, and it leaves out source headings, transitional provisions and annexes. See [REPORT.md](REPORT.md#akoma-ntoso-export)
+for the counts and limits.
+
 ## Build
 
 You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`) and Python 3.10 or later.
@@ -108,3 +135,6 @@ SFS. Corrections are welcome as issues or pull requests.
 
 CC0 1.0 Universal (see `LICENSE`), the same as the upstream kernel. Swedish statutes are not protected by copyright
 (upphovsrättslagen (1960:729) 1 kap. 9 §). Source: Sveriges riksdag, via lexifina/sweden-law.
+
+Exception: the Akoma Ntoso schema files in `schemas/akn30/` are OASIS (and W3C, `xml.xsd`) licensed, not CC0. See
+[`schemas/akn30/README.md`](schemas/akn30/README.md).
