@@ -230,6 +230,58 @@ does it read narrower rules inside a definition ("1. i 8 a, 8 b och 25 b kap., .
   Rules layer (`SweLaw/Rules`) encodes some rules of two statutes (inkomstskattelagen, semesterlagen), but Lean only checks the encoding, not that it matches
   the statute. There is no general encoding of obligations, permissions, or logical contradictions.
 
+## Akoma Ntoso export
+
+`tools/export_akn.py` converts the structure and references above into Akoma Ntoso 3.0 XML, one file per act in
+force. `tools/validate_akn.py` checks the files against the official OASIS schema (`schemas/akn30/`) and checks that
+every eId is unique and every link to an eId lands on one. Counts for source commit `773972bb09` (CI writes them to
+`export_summary.json` in the artifact):
+
+| | Count |
+|---|---|
+| Acts exported (all acts in force) | 4,732 |
+| Files that pass the XSD and the link checks | 4,732 of 4,732 |
+| References read by the rules (`build/refs.jsonl`) | 138,794 |
+| ... written as `<ref>` in the text | 138,469 |
+| ... merged with a reading of the same words and target | 220 |
+| ... not placed (their words were not found in the stycke) | 105 |
+| `<ref>` that resolve to something in force | 133,335 |
+| ... of which the act is certain | 86,335 |
+| ... of which the rules were not sure which act is meant (`class="uncertain-scope"`, not in `SweLaw/R`) | 47,000 |
+| Proved faults marked (`<noteRef>` to a note) | 921 of 921 in `results/faults.jsonl`: all 921 after a `<ref class="repealed-target">` (951 such `<ref>`), 0 at the end of the stycke |
+| Other references to law not in force (`repealed-target-unproved`: earlier wording, or not certain) | 966 |
+| References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,210 |
+| References to acts not yet in force (`future-target`) | 7 |
+| Links to an eId in another act, checked | 28,066 |
+
+The fault count is computed from the references with the rule of `tools/gen_lean.py`, and the exporter stops if it
+differs from `results/faults.jsonl`. A fault whose words are not placed as a `<ref>` (not found, or merged with another
+reading) gets its `<noteRef>` at the end of its stycke, with `class="repealed-target-not-inline"`. After the run the
+exporter exits with an error if the faults marked differ from the faults published, or the acts exported from the acts
+in force. CI runs the full export, so both checks run on every push.
+
+Limits:
+
+- **A conversion, not a proof.** The Lean kernel checks the faults, not the XML. The XSD checks the form of each
+  file, not whether the parser read the act right. The structure is that of `tools/sfs_parse.py`, with its limits
+  (see above).
+- **Left out:** source headings (chapter and section titles), transitional provisions (`övergångsbestämmelser`), annexes, the
+  amendment history, and versions other than the text as on 28 October 2026. A section or chapter that har upphävts
+  is kept with `status="removed"`; a removed chapter with no sections left gets `<heading>har upphävts</heading>`.
+- **Local identifiers.** Sweden has no official Akoma Ntoso naming. The FRBR URIs (`/akn/se/act/<issued>/<number>`)
+  are made here. `FRBRauthor` names the series (SFS) and the database, not the body that enacted the act.
+- **Where a `<ref>` sits.** The rules give the words of each reference, not their position. The exporter finds the
+  words in the stycke. For a reference whose words the rules joined from parts of a longer phrase, the `<ref>` covers
+  the whole phrase. References read from one list ("1 och 2 §§") become an `<mref>`, with each `<ref>` on its own
+  number (or on its stycke ordinal, "första eller andra stycket") where it can be found. A `<ref>` can sit inside
+  another (3,222 do): mostly a reference to an act inside one to a paragraph of it ("5 § lagen (2011:1244)"), and
+  some readings of the same words that have no number of their own.
+- **Fallback dates.** If the source has no issue date, the FRBR date is 1 January of the SFS year, and entry into
+  force falls back to the record date and then the issue date (as in the Time layer). Every act in force in this
+  source has an issue date.
+- **Punkt numbers.** 71 punkter repeat a number inside one stycke (a list inside a list). The later ones get eIds
+  ending in `-2`, `-3`.
+
 ## Credit
 
 The kernel (`SweLaw/Kernel`), the layer design and the method are adapted from Lexifina's

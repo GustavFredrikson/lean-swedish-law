@@ -28,3 +28,62 @@ jobs:
 
       - name: Build and verify all Lean modules
         run: lake build
+
+  akn:
+    name: Akoma Ntoso export and XSD validation
+    runs-on: ubuntu-latest
+    env:
+      SAMPLE: "1977:480,1974:152,2015:1016,2020:208,1936:88"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install the validator (lxml, pinned by hash)
+        run: python -m pip install --only-binary ":all:" --require-hashes -r tools/requirements-akn.txt
+
+      - name: Check the vendored XSD files
+        run: |
+          echo "6f61fe84cbb6f8cb0e8418cd67b74a63da9990e6573b5a3491f623184f45c4fd  schemas/akn30/akomantoso30.xsd" | sha256sum -c
+          echo "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c  schemas/akn30/xml.xsd" | sha256sum -c
+
+      - name: Clone lexifina/sweden-law at SOURCE_COMMIT
+        run: |
+          git clone --quiet --filter=blob:none --no-checkout https://github.com/lexifina/sweden-law ../sweden-law
+          git -C ../sweden-law checkout --quiet "$(tr -d '[:space:]' < SOURCE_COMMIT)"
+          echo "SRC_SHA=$(tr -d '[:space:]' < SOURCE_COMMIT)" >> "$GITHUB_ENV"
+
+      - name: Read structure and references
+        run: |
+          python -I tools/sfs_parse.py ../sweden-law build/structure.jsonl
+          python -I tools/sfs_refs.py build/structure.jsonl build/refs.jsonl
+
+      - name: Export every act in force
+        run: python -I tools/export_akn.py ../sweden-law build/akn
+
+      - name: Validate every act against the Akoma Ntoso 3.0 XSD
+        run: python -I tools/validate_akn.py build/akn
+
+      - name: Check that the committed sample is what the exporter writes
+        run: |
+          python -I tools/export_akn.py ../sweden-law build/akn-sample --only "$SAMPLE"
+          diff -r -x README.md data/akn-sample build/akn-sample
+          python -I tools/validate_akn.py data/akn-sample
+
+      - name: Summary
+        run: |
+          {
+            echo '### Akoma Ntoso export'
+            echo '```json'
+            cat build/akn/export_summary.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: akn-sfs-${{ env.SRC_SHA }}
+          path: build/akn
+          retention-days: 30
+          if-no-files-found: error

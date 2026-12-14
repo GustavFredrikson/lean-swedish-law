@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:lsl="https://github.com/GustavFredrikson/lean-swedish-law/ns/akn-export">
+ <act name="act" contains="singleVersion">
+  <meta>
+   <identification source="#lean-swedish-law">
+    <FRBRWork>
+     <FRBRthis value="/akn/se/act/1936-03-27/1936-88/!main" />
+     <FRBRuri value="/akn/se/act/1936-03-27/1936-88" />
+     <FRBRalias value="Lag (1936:88) om pantsättning av lös egendom som innehaves av tredje man" name="title" />
+     <FRBRdate date="1936-03-27" name="issued" />
+     <FRBRdate date="1985-07-01" name="entryIntoForce" />
+     <FRBRauthor href="#sfs" />
+     <FRBRcountry value="se" />
+     <FRBRnumber value="1936:88" />
+     <FRBRname value="SFS 1936:88" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/se/act/1936-03-27/1936-88/swe@2026-10-28/!main" />
+     <FRBRuri value="/akn/se/act/1936-03-27/1936-88/swe@2026-10-28" />
+     <FRBRdate date="2026-10-28" name="consolidatedTextAsOf" />
+     <FRBRauthor href="#rkrattsbaser" />
+     <FRBRlanguage language="swe" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/se/act/1936-03-27/1936-88/swe@2026-10-28/!main.xml" />
+     <FRBRuri value="/akn/se/act/1936-03-27/1936-88/swe@2026-10-28.akn" />
+     <FRBRdate date="2026-10-28" name="generation" />
+     <FRBRauthor href="#lean-swedish-law" />
+    </FRBRManifestation>
+   </identification>
+   <references source="#lean-swedish-law">
+    <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
+    <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
+    <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
+   </references>
+   <proprietary source="#lean-swedish-law">
+    <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="1936/88/" official="https://data.riksdagen.se/dokument/sfs-1936-88.html" />
+    <lsl:status amendedThrough="1985:173" department="Justitiedepartementet L2" completeInSource="true" />
+   </proprietary>
+  </meta>
+  <body>
+   <paragraph eId="para_1">
+    <content>
+     <p>Vad i lag är stadgat om rätt för den som har lös pant i händer att därur njuta betalning skall gälla även där lös egendom, vari panträtt är utfäst, innehaves av tredje man, och denne om utfästelsen underrättats av pantsättaren, eller ock panthavaren hos tredje mannen företett skriftlig handling som visar att panträtt blivit utfäst.</p>
+    </content>
+   </paragraph>
+   <paragraph eId="para_2">
+    <content>
+     <p>Avser pantutfästelsen ett pantbrev och har panthavaren underrättat tredje mannen om utfästelsen skriftligen eller på annat från bevissynpunkt likvärdigt sätt är dock panthavarens rätt skyddad, även om han inte har företett handling som visar att panträtt utfästs.</p>
+    </content>
+   </paragraph>
+  </body>
+ </act>
+</akomaNtoso>
