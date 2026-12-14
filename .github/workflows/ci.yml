@@ -70,6 +70,9 @@ jobs:
           echo "6f61fe84cbb6f8cb0e8418cd67b74a63da9990e6573b5a3491f623184f45c4fd  schemas/akn30/akomantoso30.xsd" | sha256sum -c
           echo "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c  schemas/akn30/xml.xsd" | sha256sum -c
 
+      - name: Unit tests for the reference reader
+        run: python -m unittest discover -s tools/tests -v
+
       - name: Clone lexifina/sweden-law at SOURCE_COMMIT
         run: |
           git clone --quiet --filter=blob:none --no-checkout https://github.com/lexifina/sweden-law ../sweden-law
