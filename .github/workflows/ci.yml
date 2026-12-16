@@ -57,7 +57,7 @@ jobs:
     name: Akoma Ntoso export and XSD validation
     runs-on: ubuntu-latest
     env:
-      SAMPLE: "1977:480,1974:152,2015:1016,2020:208,1936:88"
+      SAMPLE: "1977:480,1974:152,2015:1016,2020:208,1936:88,2010:1745"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 

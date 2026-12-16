@@ -20,8 +20,8 @@ the "Naming" block below, named NAMING ("lsl-local-1"), and every file says so i
 The Expression is the consolidated Swedish text as the source runs to it (<work>/swe@2026-10-28). Each Work also
 carries the identifiers that are official: FRBRalias name="SFS" (the SFS number) and name="officialSource" (the
 official source URL from laws.csv). <out-dir>/work_uris.csv lists every work URI the files name (the acts exported,
-and the acts they only link to) with its SFS number, expression URI (exported acts) and official URL, so a consumer
-can re-map every href to another scheme (tools/remap_akn.py). Dates come from the same
+cited acts, and amending acts in <lifecycle>) with its SFS number, expression URI (exported acts) and official URL,
+so a consumer can re-map every href to another scheme (tools/remap_akn.py). Dates come from the same
 fields as the Time layer (tools/sfs_time.py): issued, and in_force / record_from / issued for entry into force.
 
 Cross-references: each reference that tools/sfs_refs.py read is wrapped as <ref href> at the place the rules read it
@@ -40,8 +40,36 @@ the target is:
                                that exists (the paragraph, or the act)
   future-target                the cited act is adopted but not yet in force
   uncertain-scope              resolves, but the rules could not be sure which act it belongs to (not in SweLaw/R)
+
+Read from the source files beside the parsed structure (not used by the Lean layers):
+  headings      "## 3 kap. Title" is the chapter's <heading>. Any other heading ("# ANDRA AVDELNINGEN", "### Semesterlön",
+                a treaty's "### Artikel 1") is an <hcontainer name="crossheading"> with a <heading>, placed before the
+                chapter, section or stycke it is printed above (eId hcontainer_N, chp_3__hcontainer_N,
+                chp_3__sec_5__hcontainer_N). A heading not followed by the start of a paragraph or stycke is counted
+                (headings_not_exported), not written.
+  transitional  <act>/overgang.md: <hcontainer name="transitionalProvisions" eId="transitional"> at the end of the
+                body, one <transitional eId="transitional__1985-86"> per amending act, each block a <paragraph>. The
+                words are plain text: tools/sfs_refs.py does not read them, so they carry no <ref>.
+  annexes       <act>/bilaga*.md: <attachments>, each an <attachment><doc name="annex"> with its own FRBR
+                identification (<work>/!annex_N) and the blocks as <p>. Text the source prints as an annex inside a
+                paragraph file ("## Bilaga 1" after the last §) stays where the parser reads it, in that §.
+  history       <lifecycle>: the act's issue (eventRef type "generation", source the <original>) and each amendment
+                in <sweden-law>/data/amendments.csv (the SFSR register) that took effect by the source date
+                (type "amendment", source a <passiveRef> to the amending act). An amendment the register gives no
+                date for is listed as a <passiveRef> only.
+
+Text check: each stycke's words, read back from the XML written (<num> of each punkt + the words of each <p>), must
+equal the parsed stycke, whitespace left out. The run fails otherwise.
+
+Not done here (they need a better parser or better rules, not a better export):
+  * A punkt number printed twice in one stycke (a list inside a list, or two lists) gets eId suffix -2, -3. The parser
+    keeps punkter flat; nesting them needs it to tell a sub-list from a second list.
+  * uncertain-scope references are written as resolved within the act, with that class; the rules do not know whose
+    paragraph is meant; they are not in SweLaw/R.
+  * The XSD checks the form. tools/validate_akn.py adds eId and link checks, and the text check above ties the words
+    to the source; the Lean kernel checks the faults, not the XML.
 """
-import csv, json, os, re, sys
+import csv, glob, json, os, re, sys
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 
@@ -69,6 +97,12 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 BAD_XML = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f￾￿]")
 TRAILING = re.compile(r"(?:[\s,;]|\b(?:och|eller|samt)\b)*$")
 NORM = re.compile(r"(\w)- (balken|lagen|förordningen|formen|ordningen|grundlagen)\b")   # as tools/sfs_refs.py
+# as tools/sfs_parse.py: the "/Upphör att gälla .../" markers, and the line that starts the next paragraph in a file
+DATED = re.compile(r"/{1,2}(Upphör att gälla|Träder i kraft) [UI]:[0-9-]+(?: (?:genom (?:lag|förordning) \(\d{4}:\d+\)\.?|eller den tidigare dag som regeringen bestämmer))?/\s*")
+PAR_START = re.compile(r"^(\d+\s?[a-z]?)\s§\s+[A-ZÅÄÖ]")
+CHAP_HEAD = re.compile(r"^#+\s*(\d+\s?[a-z]?)\s*kap\.?(?:\s+(.*))?$", re.I | re.S)
+SFS_LINE = re.compile(r"^\d{4}:[0-9a-z .]+$")
+ISO_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 
 # Naming: every identifier the export makes up is built here, and nowhere else. A later official scheme changes this
@@ -155,6 +189,84 @@ def eid(art, path=""):
 
 def num_words(des):
     return re.sub(r"(\d)([a-z])", r"\1 \2", des)
+
+
+def sfs_key(sfs):
+    """'1978:411' -> (1978, 411, ''), to sort SFS numbers"""
+    m = re.match(r"(\d{4}):(\d+)(.*)", sfs.strip())
+    return (int(m.group(1)), int(m.group(2)), m.group(3)) if m else (10 ** 9, 0, sfs)
+
+
+def norm_des(s):
+    """'3 a' -> '3a' (as tools/sfs_parse.py)"""
+    return re.sub(r"\s+", "", s).lower()
+
+
+def blocks_of(path):
+    """The blank-line separated blocks of a source file, stripped; [] if there is no such file."""
+    try:
+        txt = open(path, encoding="utf-8").read()
+    except OSError:
+        return []
+    return [b.strip() for b in re.split(r"\n\s*\n", txt) if b.strip()]
+
+
+def head_text(b):
+    """'### Semesterförmåner' -> 'Semesterförmåner'"""
+    return clean(" ".join(b.lstrip("#").split()))
+
+
+def squash(s):
+    """Text with all whitespace left out: what the text check compares."""
+    return "".join(clean(s).split())
+
+
+def headings(src, a):
+    """-> ({art id: [heading blocks printed just before it]}, {(art id, stycke no.): [heading blocks before that
+    stycke]}, number of headings not exported).
+    Each paragraph file starts with the headings over its paragraph ("## 3 kap. Title", "### Semesterlön"). A file
+    may print more paragraphs after the first (tools/sfs_parse.py keeps them); a heading before one of those belongs
+    to it. A heading inside a paragraph's text (a treaty's "### Artikel 1", or "## Bilaga 1" and the annex the source
+    prints in the file of the last paragraph: the parser reads those blocks as stycken of the paragraph) goes before
+    the stycke whose words follow it. One that is not followed by the start of a stycke (the block after it is a
+    punkt the parser joined to the stycke before, or there is none) is counted, not exported."""
+    by_file = defaultdict(list)
+    for x in a["arts"]:
+        if x["id"] != "ingress":
+            by_file[x["file"]].append(x)
+    out, mid, lost = {}, {}, 0
+    for f, xs in by_file.items():
+        pars = {x["par"]: x for x in xs}
+        stem = norm_des(os.path.basename(f)[:-3])
+        own = pars.get(stem, xs[0])
+        pending, started, cur, last_i = [], False, None, 0
+        for b in blocks_of(os.path.join(src, f)):
+            if b.startswith("#"):
+                pending.append(b)
+                continue
+            if not started:
+                target, started = own, True
+            else:
+                m = PAR_START.match(DATED.sub("", b))
+                target = pars.get(norm_des(m.group(1))) if m else None
+            if target is not None:
+                cur, last_i = target, 0
+            if pending:
+                if target is not None:
+                    out.setdefault(target["id"], []).extend(pending)
+                else:
+                    b2 = DATED.sub("", b).strip()
+                    i = next((i for i in range(last_i + 1, len(cur["stycken"]) + 1)
+                              if cur and cur["status"] == "inForce" and b2
+                              and cur["stycken"][i - 1].startswith(b2[:80])), None) if cur else None
+                    if i is None:
+                        lost += len(pending)
+                    else:
+                        mid.setdefault((cur["id"], i), []).extend(pending)
+                        last_i = i
+                pending = []
+        lost += len(pending)
+    return out, mid, lost
 
 
 def normalized(text):
@@ -293,13 +405,32 @@ def main():
     byid = {a["id"]: a for a in acts}
     faults_pub = [json.loads(l) for l in open(os.path.join(ROOT, "results", "faults.jsonl"), encoding="utf-8")]
 
-    used = set()   # every act whose work URI a file names (exported, or only linked to)
+    used = {}   # work_uri -> (sfs, aid or None): every work URI a file names (exported, cited, or amending)
 
     def work_uri(aid):
-        used.add(aid)
         a = byid[aid]
         issued = date_of(laws.get(a["sfs"], {}).get("issued")) or f"{a['year']:04d}"
-        return work_uri_of(issued, aid)
+        wu = work_uri_of(issued, aid)
+        used[wu] = (a["sfs"], aid)
+        return wu
+
+    def sfs_uri(sfs):
+        """The work URI of SFS number `sfs`, also for an act not in the catalogue (an amending act)."""
+        aid = act_id(sfs)
+        if aid in byid:
+            return work_uri(aid)
+        ym = re.match(r"(\d{4})", sfs)
+        issued = date_of(laws.get(sfs, {}).get("issued")) or (ym.group(1) if ym else "0000")
+        wu = work_uri_of(issued, aid)
+        used.setdefault(wu, (sfs, None))
+        return wu
+
+    # the register of amendments (SFSR): the history of each act, for <lifecycle>
+    amendments = defaultdict(list)
+    amend_path = os.path.join(SRC, "data", "amendments.csv")
+    if os.path.exists(amend_path):
+        for row in csv.DictReader(open(amend_path, encoding="utf-8")):
+            amendments[row["law"]].append(row)
 
     # eIds of every exported act, to check each target
     eids = {}
@@ -346,6 +477,7 @@ def main():
     by_class = Counter()
     faults_marked = set()
     exported = []
+    text_diffs = []
 
     def link(da, e, src_aid):
         """href to eId `e` of act `da`: "#e" in the same act, "<work URI>#e" in another, the work URI for the act."""
@@ -412,7 +544,38 @@ def main():
         ET.SubElement(m, q("FRBRuri"), {"value": manifestation_uri_of(euri)})
         ET.SubElement(m, q("FRBRdate"), {"date": SOURCE_DATE, "name": "generation"})
         ET.SubElement(m, q("FRBRauthor"), {"href": "#" + AUTHORS["manifestation"][0]})
-        refs_el = ET.SubElement(meta, q("references"), {"source": "#lean-swedish-law"})
+        # history: the act's issue, then each amendment in the register (SFSR) that took effect by the source date
+        life = ET.SubElement(meta, q("lifecycle"), {"source": "#" + AUTHORS["manifestation"][0]})
+        ET.SubElement(life, q("eventRef"), {"eId": "evt_issued", "date": issued, "source": "#original",
+                                            "type": "generation"})
+        passive, events = {}, []
+        for row in sorted(amendments.get(a["sfs"], []), key=lambda r: sfs_key(r["amending_sfs"])):
+            s_ = row["amending_sfs"].strip()
+            if not s_ or s_ == a["sfs"]:
+                continue
+            dm = ISO_DATE.search(row["in_force"] or "")
+            d = dm.group(0) if dm else None
+            if d and d > SOURCE_DATE:
+                stats["amendments_after_source_date"] += 1   # not yet in the text exported
+                continue
+            pid = "amendment_" + act_id(s_)[4:]
+            passive.setdefault(pid, (sfs_uri(s_), clean(row["title"].strip()) or f"SFS {s_}"))
+            if d is None:
+                stats["amendments_without_date"] += 1
+            elif (d, pid) not in events:
+                events.append((d, pid))
+        n_ev = Counter()
+        for d, pid in sorted(events, key=lambda t: (t[0], sfs_key(t[1][10:].replace("-", ":", 1)))):
+            n_ev[pid] += 1
+            ET.SubElement(life, q("eventRef"), {"eId": "evt_" + pid[10:] + (f"_{n_ev[pid]}" if n_ev[pid] > 1 else ""),
+                                                "date": d, "source": "#" + pid, "type": "amendment"})
+        stats["amendments_listed"] += len(passive)
+        stats["amendment_events"] += len(events)
+        refs_el = ET.SubElement(meta, q("references"), {"source": "#" + AUTHORS["manifestation"][0]})
+        ET.SubElement(refs_el, q("original"), {"eId": "original", "href": f"{wuri}/swe@{issued}",
+                                               "showAs": clean(a["title"])})
+        for pid, (href, show) in passive.items():
+            ET.SubElement(refs_el, q("passiveRef"), {"eId": pid, "href": href, "showAs": show})
         for k in ("work", "expression", "manifestation"):
             tid, thref, tshow = AUTHORS[k]
             ET.SubElement(refs_el, q("TLCOrganization"), {"eId": tid, "href": thref, "showAs": tshow})
@@ -504,7 +667,7 @@ def main():
                 else:
                     groups.append(["content" if not punkter else "intro", None, [(s, e_)]])
             stats["punkter_not_found"] += len(want)
-            used, seen_pt, last_p = 0, Counter(), None
+            used_refs, seen_pt, last_p, written = 0, Counter(), None, []
             for kind, pid, segs in groups:
                 if kind == "point":
                     # a punkt number printed twice in one stycke (a list inside a list): the later ones get "-2", "-3"
@@ -513,15 +676,22 @@ def main():
                     stats["punkter_renumbered"] += bool(suffix)
                     pt = ET.SubElement(parent, q("point"), {"eId": f"{eid_}__point_{pid}{suffix}"})
                     ET.SubElement(pt, q("num")).text = f"{num_words(pid)}."
+                    written.append(f"{pid}.")
                     el = ET.SubElement(pt, q("content"))
                 else:
                     el = ET.SubElement(parent, q(kind))
                 for s, e_ in segs:
                     inside = [(a_ - s, b_ - s, k, t, r) for a_, b_, k, t, r in spans if a_ >= s and b_ <= e_]
-                    used += sum(1 for x in inside if x[3] == "ref")
+                    used_refs += sum(1 for x in inside if x[3] == "ref")
                     last_p = ET.SubElement(el, q("p"))
                     render(last_p, text[s:e_], inside)
-            stats["refs_unplaced"] += sum(1 for x in spans if x[3] == "ref") - used
+                    written.append("".join(last_p.itertext()))
+            # the text check: the words written are the stycke's words, in order (whitespace left out)
+            stats["stycken_checked"] += 1
+            if squash("".join(written)) != squash(text):
+                stats["stycken_text_differs"] += 1
+                text_diffs.append(f"{site[0]} {site[1]} {site[2]}")
+            stats["refs_unplaced"] += sum(1 for x in spans if x[3] == "ref") - used_refs
             # a proved fault whose words were not placed inline (not found, merged, or across a punkt boundary):
             # mark it at the end of the stycke instead, so every published fault has a <noteRef>
             for r in by_site.get(site, []):
@@ -542,13 +712,33 @@ def main():
                 return
             subs = [s for s, _ in x["subs"]]
             for i, text in enumerate(x["stycken"], 1):
+                for b in mid_heads.get((x["id"], i), []):
+                    crossheading(sec, sec.get("eId"), b)
                 pe = eid(x["id"], f"st-{i}")
                 para = ET.SubElement(sec, q("paragraph"), {"eId": pe})
                 punkter = [s.split("/p-")[1] for s in subs if s.startswith(f"st-{i}/p-")]
                 stycke(para, pe, text, punkter, (aid, x["id"], f"st-{i}"))
 
+        heads, mid_heads, lost = headings(SRC, a)
+        stats["headings_not_exported"] += lost
+        n_cross = Counter()
+
+        def crossheading(parent, parent_eid, b):
+            """A heading printed between paragraphs (or chapters): <hcontainer name="crossheading">."""
+            t = head_text(b)
+            if not t:
+                return
+            n_cross[parent_eid] += 1
+            hc = ET.SubElement(parent, q("hcontainer"), {
+                "eId": (parent_eid + "__" if parent_eid else "") + f"hcontainer_{n_cross[parent_eid]}",
+                "name": "crossheading"})
+            ET.SubElement(hc, q("heading")).text = t
+            stats["headings_crossheading"] += 1
+
         if not a["chaptered"]:
             for x in a["arts"]:
+                for b in heads.get(x["id"], []):
+                    crossheading(body, "", b)
                 if x["id"] == "ingress":
                     for i, text in enumerate(x["stycken"], 1):
                         pe = eid("ingress", f"st-{i}")
@@ -561,15 +751,101 @@ def main():
                 mm = re.match(r"(\d+)([a-z]?)", c)
                 return (int(mm.group(1)), mm.group(2)) if mm else (10 ** 9, c)
             kaps = sorted(set(a["chapters"]) | {x["kap"] for x in a["arts"]}, key=ck)
+            chap_el = {}
             for k in kaps:
-                ch = ET.SubElement(body, q("chapter"), {"eId": eid("kap-" + k)})
-                ET.SubElement(ch, q("num")).text = f"{num_words(k)} kap."
                 arts = [x for x in a["arts"] if x["kap"] == k]
+                # the headings over the chapter's first paragraph: those before "## k kap. Title" sit above the
+                # chapter (an "AVDELNINGEN"), the title is the chapter's heading, those after it are in the chapter
+                first = heads.get(arts[0]["id"], []) if arts else []
+                ci = next((i for i, b in enumerate(first)
+                           if CHAP_HEAD.match(b) and norm_des(CHAP_HEAD.match(b).group(1)) == k), None)
+                if ci is None:
+                    lead = next((i for i, b in enumerate(first) if not b.startswith("# ")), len(first))
+                    pre, inner, title = first[:lead], first[lead:], None
+                else:
+                    pre, inner = first[:ci], first[ci + 1:]
+                    title = " ".join((CHAP_HEAD.match(first[ci]).group(2) or "").split())
+                for b in pre:
+                    crossheading(body, "", b)
+                ce = eid("kap-" + k)
+                ch = chap_el[k] = ET.SubElement(body, q("chapter"), {"eId": ce})
+                ET.SubElement(ch, q("num")).text = f"{num_words(k)} kap."
                 if not arts and a["chapters"].get(k) == "repealed":
                     ch.set("status", "removed")
                     ET.SubElement(ch, q("heading")).text = "har upphävts"
-                for x in arts:
+                elif title:
+                    ET.SubElement(ch, q("heading")).text = clean(title)
+                    stats["headings_chapter"] += 1
+                for n_, x in enumerate(arts):
+                    for b in (inner if n_ == 0 else heads.get(x["id"], [])):
+                        cm = CHAP_HEAD.match(b)
+                        if cm and norm_des(cm.group(1)) != k and norm_des(cm.group(1)) in chap_el:
+                            stats["headings_other_chapter"] += 1   # "## 5 kap. har upphävts" in 6 kap.: said above
+                            continue
+                        crossheading(ch, ce, b)
                     section(ch, x)
+
+        # transitional provisions (overgang.md): one <transitional> per amending act, plain text
+        ob = blocks_of(os.path.join(SRC, a["path"], "overgang.md"))
+        if ob:
+            title = "Övergångsbestämmelser"
+            if ob[0].startswith("#"):
+                title = head_text(ob.pop(0)) or title
+            tp = ET.SubElement(body, q("hcontainer"), {"eId": "transitional", "name": "transitionalProvisions"})
+            ET.SubElement(tp, q("heading")).text = title
+            stats["acts_with_transitional"] += 1
+            cur, seen_t, n_para = None, Counter(), Counter()
+            for b in ob:
+                if SFS_LINE.match(b) or cur is None:
+                    key = act_id(b)[4:] if SFS_LINE.match(b) else "0"
+                    seen_t[key] += 1
+                    te = f"transitional__{key}" + (f"-{seen_t[key]}" if seen_t[key] > 1 else "")
+                    cur = ET.SubElement(tp, q("transitional"), {"eId": te})
+                    stats["transitional_groups"] += 1
+                    if SFS_LINE.match(b):
+                        ET.SubElement(cur, q("num")).text = clean(b)
+                        continue
+                if b.startswith("#"):
+                    crossheading(cur, cur.get("eId"), b)
+                    continue
+                n_para[cur.get("eId")] += 1
+                para = ET.SubElement(cur, q("paragraph"), {"eId": f"{cur.get('eId')}__para_{n_para[cur.get('eId')]}"})
+                ET.SubElement(ET.SubElement(para, q("content")), q("p")).text = clean(b)
+                stats["transitional_paragraphs"] += 1
+
+        # annexes (bilaga-N.md): <attachments>, each a <doc name="annex"> with its own FRBR identification
+        annexes = sorted(glob.glob(os.path.join(glob.escape(os.path.join(SRC, a["path"])), "bilaga*.md")),
+                         key=lambda f: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", os.path.basename(f))])
+        if annexes:
+            atts = ET.SubElement(act, q("attachments"))
+            for n_, f in enumerate(annexes, 1):
+                bl = blocks_of(f)
+                if not bl:
+                    continue
+                att = ET.SubElement(atts, q("attachment"), {"eId": f"att_{n_}"})
+                doc = ET.SubElement(att, q("doc"), {"name": "annex"})
+                dm_ = ET.SubElement(doc, q("meta"))
+                di = ET.SubElement(dm_, q("identification"), {"source": "#" + AUTHORS["manifestation"][0]})
+                for lvl, uri, extra in (("FRBRWork", wuri, None), ("FRBRExpression", euri, "swe"),
+                                        ("FRBRManifestation", euri, "xml")):
+                    fe = ET.SubElement(di, q(lvl))
+                    ET.SubElement(fe, q("FRBRthis"), {"value": f"{uri}/!annex_{n_}" + (".xml" if extra == "xml" else "")})
+                    ET.SubElement(fe, q("FRBRuri"), {"value": manifestation_uri_of(uri) if extra == "xml" else uri})
+                    if lvl == "FRBRWork":
+                        ET.SubElement(fe, q("FRBRdate"), {"date": issued, "name": "issued"})
+                        ET.SubElement(fe, q("FRBRauthor"), {"href": "#" + AUTHORS["work"][0]})
+                        ET.SubElement(fe, q("FRBRcountry"), {"value": "se"})
+                    else:
+                        ET.SubElement(fe, q("FRBRdate"), {"date": SOURCE_DATE, "name": "consolidatedTextAsOf"
+                                                          if lvl == "FRBRExpression" else "generation"})
+                        ET.SubElement(fe, q("FRBRauthor"), {"href": "#" + (AUTHORS["expression"][0]
+                                                            if lvl == "FRBRExpression" else AUTHORS["manifestation"][0])})
+                        if lvl == "FRBRExpression":
+                            ET.SubElement(fe, q("FRBRlanguage"), {"language": "swe"})
+                mb = ET.SubElement(doc, q("mainBody"))
+                for b in bl:
+                    ET.SubElement(mb, q("p")).text = head_text(b) if b.startswith("#") else clean(b)
+                stats["annexes"] += 1
 
         if len(notes_el):
             meta.insert(list(meta).index(prop), notes_el)
@@ -598,6 +874,19 @@ def main():
         "punkter_not_found": stats["punkter_not_found"],
         "refs_resolved": stats["refs_resolved"],
         "refs_by_class": dict(sorted(by_class.items())),
+        "headings_chapter": stats["headings_chapter"],
+        "headings_crossheading": stats["headings_crossheading"],
+        "headings_not_exported": stats["headings_not_exported"],
+        "acts_with_transitional_provisions": stats["acts_with_transitional"],
+        "transitional_groups": stats["transitional_groups"],
+        "transitional_paragraphs": stats["transitional_paragraphs"],
+        "annexes": stats["annexes"],
+        "amending_acts_listed": stats["amendments_listed"],
+        "amendment_events": stats["amendment_events"],
+        "amendments_without_date": stats["amendments_without_date"],
+        "amendments_after_source_date": stats["amendments_after_source_date"],
+        "stycken_text_checked": stats["stycken_checked"],
+        "stycken_text_differs": stats["stycken_text_differs"],
         "faults_published": n_faults,
         "faults_marked": len(faults_marked),
         "faults_marked_inline": len(faults_marked) - stats["faults_marked_at_stycke"],
@@ -607,10 +896,11 @@ def main():
         cw = csv.writer(f, lineterminator="\n")
         cw.writerow(["sfs", "work_uri", "expression_uri", "official_url", "exported", "naming"])
         done = set(exported)
-        for aid in sorted(used, key=work_uri):
-            wu = work_uri(aid)
-            cw.writerow([byid[aid]["sfs"], wu, expression_uri_of(wu) if aid in done else "",
-                         laws.get(byid[aid]["sfs"], {}).get("source", ""), "true" if aid in done else "false", NAMING])
+        for wu in sorted(used):
+            sfs, aid = used[wu]
+            is_done = aid in done
+            cw.writerow([sfs, wu, expression_uri_of(wu) if is_done else "",
+                         laws.get(sfs, {}).get("source", ""), "true" if is_done else "false", NAMING])
     with open(os.path.join(OUT, "export_summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
         f.write("\n")
@@ -620,6 +910,9 @@ def main():
         bad.append(f"{stats['acts_exported']} acts exported, {n_in_force} in force")
     if len(faults_marked) != n_faults:
         bad.append(f"{len(faults_marked)} of {n_faults} published faults marked")
+    if text_diffs:
+        bad.append(f"{len(text_diffs)} stycken whose written words differ from the source (first: "
+                   + "; ".join(text_diffs[:5]) + ")")
     if bad:
         sys.exit("export incomplete: " + "; ".join(bad))
 
