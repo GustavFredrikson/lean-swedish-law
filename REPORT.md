@@ -255,7 +255,14 @@ every eId is unique and every link to an eId lands on one. Counts for source com
 | Other references to law not in force (`repealed-target-unproved`: earlier wording, or not certain) | 966 |
 | References whose target was not found (`unresolved-target`; href to the nearest place that exists) | 3,217 |
 | References to acts not yet in force (`future-target`) | 7 |
-| Links to an eId in another act, checked | 28,161 |
+| Links to an eId in another act, checked | 29,019 |
+| Stycken read back from the XML and compared with the source (whitespace left out) | 205,464, 0 differ |
+| Chapter titles (`<heading>`) / other headings (`<hcontainer name="crossheading">`) | 3,942 / 59,606 |
+| Headings not exported (not followed by the start of a § or stycke) | 917 |
+| Acts with transitional provisions / `<transitional>` groups / their blocks | 2,028 / 7,737 / 78,432 |
+| Annexes (`bilaga*.md`, as `<attachments>`) | 6 |
+| Amending acts in `<lifecycle>` (`<passiveRef>`) / dated amendment events | 29,934 / 26,639 |
+| ... register rows without an entry-into-force date (listed, no event) / taking effect after 28 October 2026 (left out) | 3,295 / 437 |
 
 The fault count is computed from the references with the rule of `tools/gen_lean.py`, and the exporter stops if it
 differs from `results/faults.jsonl`. A fault whose words are not placed as a `<ref>` (not found, or merged with another
@@ -268,9 +275,22 @@ Limits:
 - **A conversion, not a proof.** The Lean kernel checks the faults, not the XML. The XSD checks the form of each
   file, not whether the parser read the act right. The structure is that of `tools/sfs_parse.py`, with its limits
   (see above).
-- **Left out:** source headings (chapter and section titles), transitional provisions (`övergångsbestämmelser`), annexes, the
-  amendment history, and versions other than the text as on 28 October 2026. A section or chapter that har upphävts
-  is kept with `status="removed"`; a removed chapter with no sections left gets `<heading>har upphävts</heading>`.
+- **Read from the source files, not the parser:** headings, transitional provisions (`overgang.md`), annexes
+  (`bilaga*.md`) and the history (`data/amendments.csv`). A chapter title ("## 3 kap. Title") is the chapter's
+  `<heading>`; every other heading is an `<hcontainer name="crossheading">` before the chapter, § or stycke it is
+  printed above (eIds `hcontainer_N`, `chp_3__hcontainer_N`, `chp_3__sec_5__hcontainer_N`; no earlier eId changed).
+  917 headings are not exported: the block after them is not the start of a § or stycke (mostly a punkt the parser
+  joined to the stycke before). Transitional provisions are one `<transitional>` per amending act ("1985:86"), each
+  block a `<paragraph>` of plain text: the rules do not read references there, so they have no `<ref>`. Annex text
+  that the source prints inside a paragraph file ("## Bilaga 1" after the last §) stays in that § as the parser reads
+  it; only the 6 `bilaga*.md` files are `<attachments>`. `<lifecycle>` has the act's issue and each amendment in the
+  register that took effect by 28 October 2026, with a `<passiveRef>` to the amending act; it says which act changed
+  the text and when, not what each change was.
+- **Left out:** versions other than the text as on 28 October 2026. A section or chapter that har upphävts is kept with
+  `status="removed"`; a removed chapter with no sections left gets `<heading>har upphävts</heading>`.
+- **Text check.** The exporter reads each stycke back from the XML it wrote (the `<num>` of each punkt and the words of
+  each `<p>`) and stops if it differs from the parsed stycke, whitespace left out. This ties the words of the XML to
+  the source; it does not check the parser.
 - **Local identifiers.** Sweden has no official Akoma Ntoso naming, so the identifiers cannot be official. They are
   declared instead (see "Identifiers" below).
 
@@ -292,13 +312,14 @@ that is a local choice too. The identifiers that are official are kept beside th
 from `laws.csv` (data.riksdagen.se for 4,727 of the acts exported, rkrattsbaser.gov.se for the rest).
 
 `work_uris.csv` (written with the export, and in `data/akn-sample/`) lists every work URI the files name: each act
-exported (`exported=true`, with its expression URI) and each act a file only links to (`exported=false`). Columns:
+exported (`exported=true`, with its expression URI) and each cited or amending act a file only links to
+(`exported=false`). Columns:
 `sfs, work_uri, expression_uri, official_url, exported, naming`. If an official scheme comes, build a map
 `old_work_uri,new_work_uri` from it and run `tools/remap_akn.py <export> <map.csv> <out>`: it rewrites every `href`
 and FRBR `value` that is an old work URI or starts with one (expression and manifestation URIs, `<work>#eId` links),
 keeps the eIds, marks the files `scheme="remapped-from-lsl-local-1"`, and does not touch the text.
-`tools/validate_akn.py` checks that every file has the SFS alias and the naming marker, and that `work_uris.csv`
-matches the files and covers every cross-act link.
+`tools/validate_akn.py` checks that every file has the SFS alias and the naming marker, that every `<eventRef>` source
+names an eId, and that `work_uris.csv` matches the files and covers every cross-act and `<passiveRef>` link.
 - **Where a `<ref>` sits.** `tools/sfs_refs.py` records where it read each reference (`"at"`: character offsets in
   the stycke), and the exporter puts the `<ref>` there; it does not search for the words. It stops if the words at
   those offsets are not the reference's words. For a reference whose words the rules joined from parts of a longer
@@ -313,8 +334,12 @@ matches the files and covers every cross-act link.
 - **Fallback dates.** If the source has no issue date, the FRBR date is 1 January of the SFS year, and entry into
   force falls back to the record date and then the issue date (as in the Time layer). Every act in force in this
   source has an issue date.
-- **Punkt numbers.** 71 punkter repeat a number inside one stycke (a list inside a list). The later ones get eIds
-  ending in `-2`, `-3`.
+- **Punkt numbers.** 71 punkter repeat a number inside one stycke (a list inside a list, or two lists). The later
+  ones get eIds ending in `-2`, `-3`. The parser keeps punkter flat; nesting them needs it to tell a sub-list from a
+  second list, which is not done here.
+- **Uncertain scope.** The 47,007 `uncertain-scope` references are linked within the citing act, as the rules read
+  them, and marked with that class. The rules cannot tell whether a paragraph of this act or of another act named
+  nearby is meant; they are not in `SweLaw/R`. Better rules, not a better export, would settle them.
 
 ## Credit
 

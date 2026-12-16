@@ -86,9 +86,12 @@ where the rules read them (138,855 of 139,084; the rest are merged or not placed
 `#eId`. All 924 proved faults are marked: each has a `<noteRef>` to a `<note>` that gives the fault id, its context
 and the Lean module that proves it, after its `<ref class="repealed-target">` (or at the end of its stycke if its
 words were not placed; none in this run). The exporter exits with an error if a published fault is not marked or an
-act in force is not exported.
+act in force is not exported. It also reads back every stycke from the XML it wrote and exits with an error if the
+words differ from the source (all 205,464 match). Each file also has the source's headings (chapter titles as
+`<heading>`, the others as `<hcontainer name="crossheading">`), the transitional provisions (`<transitional>`, plain
+text), the annexes (`<attachments>`) and the act's history from the amendment register (`<lifecycle>`).
 
-Five sample acts are in [`data/akn-sample/`](data/akn-sample/). CI exports every act, checks each file against the
+Six sample acts are in [`data/akn-sample/`](data/akn-sample/). CI exports every act, checks each file against the
 official OASIS XSD (vendored in [`schemas/akn30/`](schemas/akn30/), with its source and licence), and keeps the full
 set as the workflow artifact `akn-sfs-<source commit>`. To run it yourself:
 
@@ -108,7 +111,7 @@ official identifiers that exist: `FRBRalias name="SFS"` (the SFS number) and `na
 eIds do not change.
 
 The export is a format conversion of what the parser reads. It is not an official text, the Lean kernel does not
-check it, and it leaves out source headings, transitional provisions and annexes. See [REPORT.md](REPORT.md#akoma-ntoso-export)
+check it, and the references in transitional provisions and annexes are not linked. See [REPORT.md](REPORT.md#akoma-ntoso-export)
 for the counts and limits.
 
 ## VLRS
