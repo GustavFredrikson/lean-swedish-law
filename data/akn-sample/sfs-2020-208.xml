@@ -30,7 +30,19 @@
      <FRBRauthor href="#lean-swedish-law" />
     </FRBRManifestation>
    </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="2020-04-03" source="#original" type="generation" />
+    <eventRef eId="evt_2020-322" date="2020-06-01" source="#amendment_2020-322" type="amendment" />
+    <eventRef eId="evt_2020-933" date="2021-01-01" source="#amendment_2020-933" type="amendment" />
+    <eventRef eId="evt_2021-940" date="2022-01-01" source="#amendment_2021-940" type="amendment" />
+    <eventRef eId="evt_2022-152" date="2022-04-01" source="#amendment_2022-152" type="amendment" />
+   </lifecycle>
    <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/2020-04-03/2020-208/swe@2020-04-03" showAs="Förordning (2020:208) om stöd vid korttidsarbete" />
+    <passiveRef eId="amendment_2020-322" href="/akn/se/act/2020/2020-322" showAs="Förordning (2020:322) om ändring i förordningen (2020:208) om stöd vid korttidsarbete" />
+    <passiveRef eId="amendment_2020-933" href="/akn/se/act/2020/2020-933" showAs="Förordning (2020:933) om ändring i förordningen (2020:208) om stöd vid korttidsarbete" />
+    <passiveRef eId="amendment_2021-940" href="/akn/se/act/2021/2021-940" showAs="Förordning (2021:940) om ändring i förordningen (2020:208) om stöd vid korttidsarbete" />
+    <passiveRef eId="amendment_2022-152" href="/akn/se/act/2022/2022-152" showAs="Förordning (2022:152) om ändring i förordningen (2020:208) om stöd vid korttidsarbete" />
     <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
     <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
     <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
@@ -62,6 +74,9 @@
    </proprietary>
   </meta>
   <body>
+   <hcontainer eId="hcontainer_1" name="crossheading">
+    <heading>Tillämpningsområde</heading>
+   </hcontainer>
    <section eId="sec_1">
     <num>1 §</num>
     <paragraph eId="sec_1__para_1">
@@ -90,6 +105,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_2" name="crossheading">
+    <heading>Ansökan om godkännande</heading>
+   </hcontainer>
    <section eId="sec_2">
     <num>2 §</num>
     <paragraph eId="sec_2__para_1">
@@ -115,6 +133,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_3" name="crossheading">
+    <heading>Ansökan om preliminärt stöd</heading>
+   </hcontainer>
    <section eId="sec_3">
     <num>3 §</num>
     <paragraph eId="sec_3__para_1">
@@ -174,6 +195,9 @@
      </point>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_4" name="crossheading">
+    <heading>Anmälan om avstämning</heading>
+   </hcontainer>
    <section eId="sec_4">
     <num>4 §</num>
     <paragraph eId="sec_4__para_1">
@@ -216,6 +240,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_5" name="crossheading">
+    <heading>Gränsbelopp</heading>
+   </hcontainer>
    <section eId="sec_5">
     <num>5 §</num>
     <paragraph eId="sec_5__para_1">
@@ -224,6 +251,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_6" name="crossheading">
+    <heading>Stöd som lämnas efter godkännande av Tillväxtverket</heading>
+   </hcontainer>
    <section eId="sec_6">
     <num>6 §</num>
     <paragraph eId="sec_6__para_1">
@@ -232,6 +262,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_7" name="crossheading">
+    <heading>Stöd som lämnas efter godkännande av Skatteverket</heading>
+   </hcontainer>
    <section eId="sec_7">
     <num>7 §</num>
     <paragraph eId="sec_7__para_1">
@@ -246,6 +279,9 @@
      <p>Har upphävts genom förordning (2022:152).</p>
     </content>
    </section>
+   <hcontainer eId="hcontainer_8" name="crossheading">
+    <heading>Underrättelser till Skatteverket och Tillväxtverket</heading>
+   </hcontainer>
    <section eId="sec_8a">
     <num>8 a §</num>
     <paragraph eId="sec_8a__para_1">
@@ -254,6 +290,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_9" name="crossheading">
+    <heading>Anmälan om brott</heading>
+   </hcontainer>
    <section eId="sec_8b">
     <num>8 b §</num>
     <paragraph eId="sec_8b__para_1">
@@ -262,6 +301,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_10" name="crossheading">
+    <heading>Skyldighet att lämna uppgifter till Skatteverket</heading>
+   </hcontainer>
    <section eId="sec_8c">
     <num>8 c §</num>
     <paragraph eId="sec_8c__para_1">
@@ -270,6 +312,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_11" name="crossheading">
+    <heading>Bemyndigande</heading>
+   </hcontainer>
    <section eId="sec_9">
     <num>9 §</num>
     <paragraph eId="sec_9__para_1">
@@ -278,6 +323,53 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__2020-208">
+     <num>2020:208</num>
+     <paragraph eId="transitional__2020-208__para_1">
+      <content>
+       <p>1. Denna förordning träder i kraft den 7 april 2020.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2020-208__para_2">
+      <content>
+       <p>2. Genom förordningen upphävs förordningen (2013:1010) om stöd vid korttidsarbete.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2020-208__para_3">
+      <content>
+       <p>3. Bestämmelsen i 5 § ska dock tillämpas för tid från och med den 16 mars 2020.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2020-933">
+     <num>2020:933</num>
+     <paragraph eId="transitional__2020-933__para_1">
+      <content>
+       <p>1. Denna förordning träder i kraft den 1 januari 2021.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2020-933__para_2">
+      <content>
+       <p>2. Bestämmelsen i 6 § i den nya lydelsen tillämpas första gången för stöd som betalas ut efter den 31 januari 2021.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2022-152">
+     <num>2022:152</num>
+     <paragraph eId="transitional__2022-152__para_1">
+      <content>
+       <p>1. Denna förordning träder i kraft den 1 april 2022.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2022-152__para_2">
+      <content>
+       <p>2. Ärenden som har inletts hos Tillväxtverket genom en ansökan om godkännande som lämnats före ikraftträdandet handläggs enligt äldre föreskrifter.</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
   </body>
  </act>
 </akomaNtoso>

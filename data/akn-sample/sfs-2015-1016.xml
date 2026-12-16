@@ -30,7 +30,54 @@
      <FRBRauthor href="#lean-swedish-law" />
     </FRBRManifestation>
    </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="2015-12-18" source="#original" type="generation" />
+    <eventRef eId="evt_2016-629" date="2016-07-01" source="#amendment_2016-629" type="amendment" />
+    <eventRef eId="evt_2017-1310" date="2018-01-01" source="#amendment_2017-1310" type="amendment" />
+    <eventRef eId="evt_2017-706" date="2018-01-03" source="#amendment_2017-706" type="amendment" />
+    <eventRef eId="evt_2018-734" date="2018-07-01" source="#amendment_2018-734" type="amendment" />
+    <eventRef eId="evt_2018-857" date="2018-07-01" source="#amendment_2018-857" type="amendment" />
+    <eventRef eId="evt_2018-1958" date="2018-12-29" source="#amendment_2018-1958" type="amendment" />
+    <eventRef eId="evt_2017-1311" date="2019-01-01" source="#amendment_2017-1311" type="amendment" />
+    <eventRef eId="evt_2018-2021" date="2019-01-01" source="#amendment_2018-2021" type="amendment" />
+    <eventRef eId="evt_2017-1312" date="2020-01-01" source="#amendment_2017-1312" type="amendment" />
+    <eventRef eId="evt_2020-184" date="2020-05-01" source="#amendment_2020-184" type="amendment" />
+    <eventRef eId="evt_2020-1214" date="2020-12-29" source="#amendment_2020-1214" type="amendment" />
+    <eventRef eId="evt_2020-675" date="2021-01-01" source="#amendment_2020-675" type="amendment" />
+    <eventRef eId="evt_2021-498" date="2021-06-26" source="#amendment_2021-498" type="amendment" />
+    <eventRef eId="evt_2021-467" date="2021-07-01" source="#amendment_2021-467" type="amendment" />
+    <eventRef eId="evt_2022-194" date="2022-04-01" source="#amendment_2022-194" type="amendment" />
+    <eventRef eId="evt_2022-745" date="2022-08-12" source="#amendment_2022-745" type="amendment" />
+    <eventRef eId="evt_2022-1656" date="2023-01-31" source="#amendment_2022-1656" type="amendment" />
+    <eventRef eId="evt_2023-614" date="2023-11-15" source="#amendment_2023-614" type="amendment" />
+    <eventRef eId="evt_2024-393" date="2024-07-01" source="#amendment_2024-393" type="amendment" />
+    <eventRef eId="evt_2025-890" date="2025-11-01" source="#amendment_2025-890" type="amendment" />
+    <eventRef eId="evt_2026-1073" date="2026-07-01" source="#amendment_2026-1073" type="amendment" />
+   </lifecycle>
    <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/2015-12-18/2015-1016/swe@2015-12-18" showAs="Lag (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2016-629" href="/akn/se/act/2016/2016-629" showAs="Lag (2016:629) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2017-706" href="/akn/se/act/2017/2017-706" showAs="Lag (2017:706) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2017-1310" href="/akn/se/act/2017/2017-1310" showAs="Lag (2017:1310) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2017-1311" href="/akn/se/act/2017/2017-1311" showAs="Lag (2017:1311) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2017-1312" href="/akn/se/act/2017/2017-1312" showAs="Lag (2017:1312) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2018-734" href="/akn/se/act/2018/2018-734" showAs="Lag (2018:734) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2018-857" href="/akn/se/act/2018/2018-857" showAs="Lag (2018:857) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2018-1958" href="/akn/se/act/2018/2018-1958" showAs="Lag (2018:1958) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2018-2021" href="/akn/se/act/2018/2018-2021" showAs="Lag (2018:2021) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2020-184" href="/akn/se/act/2020/2020-184" showAs="Lag (2020:184) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2020-675" href="/akn/se/act/2020/2020-675" showAs="Lag (2020:675) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2020-1214" href="/akn/se/act/2020/2020-1214" showAs="Lag (2020:1214) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2021-467" href="/akn/se/act/2021/2021-467" showAs="Lag (2021:467) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2021-498" href="/akn/se/act/2021/2021-498" showAs="Lag (2021:498) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2021-504" href="/akn/se/act/2021/2021-504" showAs="Lag (2021:504) om ändring i lagen (2021:467) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2022-194" href="/akn/se/act/2022/2022-194" showAs="Lag (2022:194) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2022-745" href="/akn/se/act/2022/2022-745" showAs="Lag (2022:745) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2022-1656" href="/akn/se/act/2022/2022-1656" showAs="Lag (2022:1656) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2023-614" href="/akn/se/act/2023/2023-614" showAs="Lag (2023:614) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2024-393" href="/akn/se/act/2024/2024-393" showAs="Lag (2024:393) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2025-890" href="/akn/se/act/2025/2025-890" showAs="Lag (2025:890) om ändring i lagen (2015:1016) om resolution" />
+    <passiveRef eId="amendment_2026-1073" href="/akn/se/act/2026/2026-1073" showAs="Lag (2026:1073) om ändring i lagen (2015:1016) om resolution" />
     <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
     <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
     <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
@@ -50,8 +97,15 @@
    </proprietary>
   </meta>
   <body>
+   <hcontainer eId="hcontainer_1" name="crossheading">
+    <heading>AVDELNING I. INLEDANDE BESTÄMMELSER</heading>
+   </hcontainer>
    <chapter eId="chp_1">
     <num>1 kap.</num>
+    <heading>Övergripande om lagen</heading>
+    <hcontainer eId="chp_1__hcontainer_1" name="crossheading">
+     <heading>Lagens innehåll</heading>
+    </hcontainer>
     <section eId="chp_1__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_1__sec_1__para_1">
@@ -109,6 +163,9 @@
        <p>Innehållet i denna lag är uppdelat enligt följande.</p>
       </content>
      </paragraph>
+     <hcontainer eId="chp_1__sec_2__hcontainer_1" name="crossheading">
+      <heading>AVDELNING I. INLEDANDE BESTÄMMELSER</heading>
+     </hcontainer>
      <paragraph eId="chp_1__sec_2__para_2">
       <content>
        <p>1 kap. - Övergripande om lagen</p>
@@ -119,6 +176,9 @@
        <p>2 kap. - Definitioner</p>
       </content>
      </paragraph>
+     <hcontainer eId="chp_1__sec_2__hcontainer_2" name="crossheading">
+      <heading>AVDELNING II. ÅTGÄRDER FÖR ATT FÖRBEREDA RESOLUTION OCH UNDVIKA FALLISSEMANG</heading>
+     </hcontainer>
      <paragraph eId="chp_1__sec_2__para_4">
       <content>
        <p>3 kap. - Resolutionsplaner</p>
@@ -144,6 +204,9 @@
        <p>7 kap. - Värdering</p>
       </content>
      </paragraph>
+     <hcontainer eId="chp_1__sec_2__hcontainer_3" name="crossheading">
+      <heading>AVDELNING III. RESOLUTION</heading>
+     </hcontainer>
      <paragraph eId="chp_1__sec_2__para_9">
       <content>
        <p>8 kap. - Inledande av resolution</p>
@@ -244,6 +307,9 @@
        <p>27 kap. - Finansiering av resolution</p>
       </content>
      </paragraph>
+     <hcontainer eId="chp_1__sec_2__hcontainer_4" name="crossheading">
+      <heading>AVDELNING IV. AVSLUTANDE BESTÄMMELSER</heading>
+     </hcontainer>
      <paragraph eId="chp_1__sec_2__para_29">
       <content>
        <p>28 kap. - Samarbete och informationsutbyte</p>
@@ -260,6 +326,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_2" name="crossheading">
+     <heading>Ansvariga myndigheter</heading>
+    </hcontainer>
+    <hcontainer eId="chp_1__hcontainer_3" name="crossheading">
+     <heading>Riksgäldskontoret</heading>
+    </hcontainer>
     <section eId="chp_1__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_1__sec_3__para_1">
@@ -278,6 +350,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_4" name="crossheading">
+     <heading>Finansinspektionen</heading>
+    </hcontainer>
     <section eId="chp_1__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_1__sec_4__para_1">
@@ -286,6 +361,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_5" name="crossheading">
+     <heading>Regeringen</heading>
+    </hcontainer>
     <section eId="chp_1__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_1__sec_5__para_1">
@@ -299,6 +377,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_6" name="crossheading">
+     <heading>Resolutionsändamålen</heading>
+    </hcontainer>
     <section eId="chp_1__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_1__sec_6__para_1">
@@ -337,6 +418,12 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_7" name="crossheading">
+     <heading>Allmänna tillämpningsprinciper</heading>
+    </hcontainer>
+    <hcontainer eId="chp_1__hcontainer_8" name="crossheading">
+     <heading>Prioritetsordningen ska upprätthållas</heading>
+    </hcontainer>
     <section eId="chp_1__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_1__sec_7__para_1">
@@ -362,6 +449,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_9" name="crossheading">
+     <heading>Det ekonomiska utfallet ska inte bli sämre än vid konkurs eller likvidation</heading>
+    </hcontainer>
     <section eId="chp_1__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_1__sec_8__para_1">
@@ -370,6 +460,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_1__hcontainer_10" name="crossheading">
+     <heading>Proportionalitet</heading>
+    </hcontainer>
     <section eId="chp_1__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_1__sec_9__para_1">
@@ -386,6 +479,7 @@
    </chapter>
    <chapter eId="chp_2">
     <num>2 kap.</num>
+    <heading>Definitioner</heading>
     <section eId="chp_2__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_2__sec_1__para_1">
@@ -994,8 +1088,15 @@
      </paragraph>
     </section>
    </chapter>
+   <hcontainer eId="hcontainer_2" name="crossheading">
+    <heading>AVDELNING II. ÅTGÄRDER FÖR ATT FÖRBEREDA RESOLUTION OCH UNDVIKA FALLISSEMANG</heading>
+   </hcontainer>
    <chapter eId="chp_3">
     <num>3 kap.</num>
+    <heading>Resolutionsplaner</heading>
+    <hcontainer eId="chp_3__hcontainer_1" name="crossheading">
+     <heading>Resolutionsplaner för institut som inte ingår i en finansiell koncern</heading>
+    </hcontainer>
     <section eId="chp_3__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_3__sec_1__para_1">
@@ -1026,6 +1127,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_2" name="crossheading">
+     <heading>Koncernresolutionsplaner</heading>
+    </hcontainer>
     <section eId="chp_3__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_3__sec_2__para_1">
@@ -1160,6 +1264,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_3" name="crossheading">
+     <heading>Möjligheten att rekonstruera eller avveckla institut som inte ingår i en finansiell koncern</heading>
+    </hcontainer>
     <section eId="chp_3__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_3__sec_10__para_1">
@@ -1173,6 +1280,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_4" name="crossheading">
+     <heading>Möjligheten att rekonstruera eller avveckla en koncern</heading>
+    </hcontainer>
     <section eId="chp_3__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_3__sec_11__para_1">
@@ -1203,6 +1313,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_5" name="crossheading">
+     <heading>Åtgärder för att hantera väsentliga hinder mot att rekonstruera eller avveckla ett företag som inte ingår i en finansiell koncern</heading>
+    </hcontainer>
     <section eId="chp_3__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_3__sec_12__para_1">
@@ -1254,6 +1367,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_6" name="crossheading">
+     <heading>Åtgärder för att hantera väsentliga hinder mot att rekonstruera eller avveckla en gränsöverskridande koncern</heading>
+    </hcontainer>
     <section eId="chp_3__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_3__sec_14__para_1">
@@ -1377,6 +1493,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_7" name="crossheading">
+     <heading>Åtgärder för att undanröja eller minska väsentliga hinder</heading>
+    </hcontainer>
     <section eId="chp_3__sec_24">
      <num>24 §</num>
      <paragraph eId="chp_3__sec_24__para_1">
@@ -1459,6 +1578,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_8" name="crossheading">
+     <heading>Informationsutbyte med institut och moderföretag</heading>
+    </hcontainer>
     <section eId="chp_3__sec_25">
      <num>25 §</num>
      <paragraph eId="chp_3__sec_25__para_1">
@@ -1475,6 +1597,10 @@
    </chapter>
    <chapter eId="chp_4">
     <num>4 kap.</num>
+    <heading>Kravet på kapitalbas och kvalificerade skulder</heading>
+    <hcontainer eId="chp_4__hcontainer_1" name="crossheading">
+     <heading>Kravet och hur det ska uttryckas</heading>
+    </hcontainer>
     <section eId="chp_4__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_4__sec_1__para_1">
@@ -1508,6 +1634,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_2" name="crossheading">
+     <heading>Övriga resolutionsenheter</heading>
+    </hcontainer>
     <section eId="chp_4__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_4__sec_3__para_1">
@@ -1580,6 +1709,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_3" name="crossheading">
+     <heading>Övriga företag som inte är resolutionsenheter</heading>
+    </hcontainer>
     <section eId="chp_4__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_4__sec_4__para_1">
@@ -1622,6 +1754,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_4" name="crossheading">
+     <heading>Gemensamma bestämmelser</heading>
+    </hcontainer>
     <section eId="chp_4__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_4__sec_5__para_1">
@@ -1688,6 +1823,12 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_5" name="crossheading">
+     <heading>Hur kravet ska uppfyllas</heading>
+    </hcontainer>
+    <hcontainer eId="chp_4__hcontainer_6" name="crossheading">
+     <heading>Gemensamma bestämmelser</heading>
+    </hcontainer>
     <section eId="chp_4__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_4__sec_9__para_1">
@@ -1823,6 +1964,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_7" name="crossheading">
+     <heading>Delkrav för vissa resolutionsenheter</heading>
+    </hcontainer>
     <section eId="chp_4__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_4__sec_13__para_1">
@@ -1889,6 +2033,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_8" name="crossheading">
+     <heading>Alternativt delkrav för vissa resolutionsenheter</heading>
+    </hcontainer>
     <section eId="chp_4__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_4__sec_15__para_1">
@@ -2019,6 +2166,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_9" name="crossheading">
+     <heading>Miniminivå för delkravet</heading>
+    </hcontainer>
     <section eId="chp_4__sec_18">
      <num>18 §</num>
      <paragraph eId="chp_4__sec_18__para_1">
@@ -2035,6 +2185,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_10" name="crossheading">
+     <heading>Särskilda bestämmelser för dotterföretag</heading>
+    </hcontainer>
     <section eId="chp_4__sec_20">
      <num>20 §</num>
      <paragraph eId="chp_4__sec_20__para_1">
@@ -2171,6 +2324,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_11" name="crossheading">
+     <heading>På vilken nivå kravet ska bestämmas och uppfyllas</heading>
+    </hcontainer>
     <section eId="chp_4__sec_23">
      <num>23 §</num>
      <paragraph eId="chp_4__sec_23__para_1">
@@ -2307,6 +2463,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_12" name="crossheading">
+     <heading>Frister</heading>
+    </hcontainer>
     <section eId="chp_4__sec_24">
      <num>24 §</num>
      <paragraph eId="chp_4__sec_24__para_1">
@@ -2373,6 +2532,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_13" name="crossheading">
+     <heading>Offentliggörande</heading>
+    </hcontainer>
     <section eId="chp_4__sec_28">
      <num>28 §</num>
      <paragraph eId="chp_4__sec_28__para_1">
@@ -2386,6 +2548,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_14" name="crossheading">
+     <heading>Övervakning</heading>
+    </hcontainer>
     <section eId="chp_4__sec_29">
      <num>29 §</num>
      <paragraph eId="chp_4__sec_29__para_1">
@@ -2522,6 +2687,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_15" name="crossheading">
+     <heading>Gränsöverskridande fall</heading>
+    </hcontainer>
     <section eId="chp_4__sec_34">
      <num>34 §</num>
      <paragraph eId="chp_4__sec_34__para_1">
@@ -2651,6 +2819,10 @@
    </chapter>
    <chapter eId="chp_5">
     <num>5 kap.</num>
+    <heading>Ytterligare åtgärder för att förbereda resolution och undvika fallissemang</heading>
+    <hcontainer eId="chp_5__hcontainer_1" name="crossheading">
+     <heading>Hinder mot att utöva vissa rättshandlingar</heading>
+    </hcontainer>
     <section eId="chp_5__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_5__sec_1__para_1">
@@ -2659,6 +2831,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_2" name="crossheading">
+     <heading>Avtalsvillkor om erkännande av nedskrivning eller konvertering</heading>
+    </hcontainer>
     <section eId="chp_5__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_5__sec_2__para_1">
@@ -2790,6 +2965,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_3" name="crossheading">
+     <heading>Kontakt med potentiella köpare</heading>
+    </hcontainer>
     <section eId="chp_5__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_5__sec_4__para_1">
@@ -2798,6 +2976,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_4" name="crossheading">
+     <heading>Upprättande av register</heading>
+    </hcontainer>
     <section eId="chp_5__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_5__sec_5__para_1">
@@ -2806,6 +2987,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_5" name="crossheading">
+     <heading>Aktiekapitalets storlek</heading>
+    </hcontainer>
     <section eId="chp_5__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_5__sec_6__para_1">
@@ -2814,6 +2998,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_6" name="crossheading">
+     <heading>Tillfälliga åtgärder</heading>
+    </hcontainer>
     <section eId="chp_5__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_5__sec_7__para_1">
@@ -2941,6 +3128,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_5__hcontainer_7" name="crossheading">
+     <heading>Avtalsvillkor om tillfälliga åtgärder</heading>
+    </hcontainer>
     <section eId="chp_5__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_5__sec_9__para_1">
@@ -2995,6 +3185,10 @@
    </chapter>
    <chapter eId="chp_6">
     <num>6 kap.</num>
+    <heading>Nedskrivning eller konvertering av kapitalinstrument utanför resolution</heading>
+    <hcontainer eId="chp_6__hcontainer_1" name="crossheading">
+     <heading>Nedskrivning eller konvertering av relevanta kapitalinstrument och kvalificerade skulder utanför resolution</heading>
+    </hcontainer>
     <section eId="chp_6__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_6__sec_1__para_1">
@@ -3039,6 +3233,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_2" name="crossheading">
+     <heading>Beslut om nedskrivning och konvertering</heading>
+    </hcontainer>
     <section eId="chp_6__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_6__sec_2__para_1">
@@ -3152,6 +3349,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_3" name="crossheading">
+     <heading>Beslutsprocessen för en gränsöverskridande koncern</heading>
+    </hcontainer>
     <section eId="chp_6__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_6__sec_7__para_1">
@@ -3257,6 +3457,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_4" name="crossheading">
+     <heading>Verkställande av nedskrivning och konvertering</heading>
+    </hcontainer>
+    <hcontainer eId="chp_6__hcontainer_5" name="crossheading">
+     <heading>Åtgärder mot innehavare av kärnprimärkapitalinstrument</heading>
+    </hcontainer>
     <section eId="chp_6__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_6__sec_11__para_1">
@@ -3293,6 +3499,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_6" name="crossheading">
+     <heading>Nedskrivning och konvertering av relevanta kapitalinstrument och kvalificerade skulder</heading>
+    </hcontainer>
     <section eId="chp_6__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_6__sec_14__para_1">
@@ -3382,6 +3591,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_7" name="crossheading">
+     <heading>Förberedande åtgärder</heading>
+    </hcontainer>
     <section eId="chp_6__sec_18">
      <num>18 §</num>
      <paragraph eId="chp_6__sec_18__para_1">
@@ -3393,6 +3605,10 @@
    </chapter>
    <chapter eId="chp_7">
     <num>7 kap.</num>
+    <heading>Värdering</heading>
+    <hcontainer eId="chp_7__hcontainer_1" name="crossheading">
+     <heading>Värdering inför beslut om resolution eller resolutionsåtgärd</heading>
+    </hcontainer>
     <section eId="chp_7__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_7__sec_1__para_1">
@@ -3479,6 +3695,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_7__hcontainer_2" name="crossheading">
+     <heading>Preliminär värdering</heading>
+    </hcontainer>
     <section eId="chp_7__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_7__sec_7__para_1">
@@ -3505,6 +3724,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_7__hcontainer_3" name="crossheading">
+     <heading>Slutlig värdering</heading>
+    </hcontainer>
     <section eId="chp_7__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_7__sec_9__para_1">
@@ -3525,6 +3747,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_7__hcontainer_4" name="crossheading">
+     <heading>Värdering när resolutionsåtgärder vidtagits</heading>
+    </hcontainer>
     <section eId="chp_7__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_7__sec_10__para_1">
@@ -3562,8 +3787,15 @@
      </paragraph>
     </section>
    </chapter>
+   <hcontainer eId="hcontainer_3" name="crossheading">
+    <heading>AVDELNING III. RESOLUTION</heading>
+   </hcontainer>
    <chapter eId="chp_8">
     <num>8 kap.</num>
+    <heading>Inledande av resolution</heading>
+    <hcontainer eId="chp_8__hcontainer_1" name="crossheading">
+     <heading>Fastställande av fallissemang</heading>
+    </hcontainer>
     <section eId="chp_8__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_8__sec_1__para_1">
@@ -3650,6 +3882,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_2" name="crossheading">
+     <heading>Beslut om resolution m.m.</heading>
+    </hcontainer>
     <section eId="chp_8__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_8__sec_4__para_1">
@@ -3673,6 +3908,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_3" name="crossheading">
+     <heading>Förutsättningar för resolution</heading>
+    </hcontainer>
+    <hcontainer eId="chp_8__hcontainer_4" name="crossheading">
+     <heading>Institut</heading>
+    </hcontainer>
     <section eId="chp_8__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_8__sec_5__para_1">
@@ -3732,6 +3973,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_5" name="crossheading">
+     <heading>Finansiellt institut</heading>
+    </hcontainer>
     <section eId="chp_8__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_8__sec_6__para_1">
@@ -3745,6 +3989,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_6" name="crossheading">
+     <heading>Holdingföretag</heading>
+    </hcontainer>
     <section eId="chp_8__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_8__sec_7__para_1">
@@ -3804,6 +4051,12 @@
       <p>Har upphävts genom lag (2021:467).</p>
      </content>
     </section>
+    <hcontainer eId="chp_8__hcontainer_7" name="crossheading">
+     <heading>Resolution och åtgärder i samband med ett resolutionsförfarande i tredjeland</heading>
+    </hcontainer>
+    <hcontainer eId="chp_8__hcontainer_8" name="crossheading">
+     <heading>Moderföretag</heading>
+    </hcontainer>
     <section eId="chp_8__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_8__sec_11__para_1">
@@ -3824,6 +4077,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_9" name="crossheading">
+     <heading>EES-filialer</heading>
+    </hcontainer>
     <section eId="chp_8__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_8__sec_12__para_1">
@@ -3855,6 +4111,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_10" name="crossheading">
+     <heading>Offentliggörande och registrering</heading>
+    </hcontainer>
     <section eId="chp_8__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_8__sec_13__para_1">
@@ -3874,6 +4133,13 @@
    </chapter>
    <chapter eId="chp_9">
     <num>9 kap.</num>
+    <heading>Beslutsförfarande för gränsöverskridande koncerner</heading>
+    <hcontainer eId="chp_9__hcontainer_1" name="crossheading">
+     <heading>Ett dotterföretag uppfyller förutsättningarna för resolution</heading>
+    </hcontainer>
+    <hcontainer eId="chp_9__hcontainer_2" name="crossheading">
+     <heading>Om Riksgäldskontoret ansvarar för dotterföretaget</heading>
+    </hcontainer>
     <section eId="chp_9__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_9__sec_1__para_1">
@@ -3926,6 +4192,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_3" name="crossheading">
+     <heading>Riksgäldskontoret är samordnande resolutionsmyndighet</heading>
+    </hcontainer>
     <section eId="chp_9__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_9__sec_5__para_1">
@@ -3973,6 +4242,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_4" name="crossheading">
+     <heading>Riksgäldskontoret ansvarar för ett dotterföretag men är inte underrättande myndighet</heading>
+    </hcontainer>
     <section eId="chp_9__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_9__sec_9__para_1">
@@ -3981,6 +4253,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_5" name="crossheading">
+     <heading>Moderföretaget uppfyller förutsättningarna för resolution</heading>
+    </hcontainer>
+    <hcontainer eId="chp_9__hcontainer_6" name="crossheading">
+     <heading>Riksgäldskontoret ansvarar för moderföretaget</heading>
+    </hcontainer>
     <section eId="chp_9__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_9__sec_10__para_1">
@@ -4039,6 +4317,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_7" name="crossheading">
+     <heading>Riksgäldskontoret ansvarar för ett dotterföretag men inte för det som fallerar</heading>
+    </hcontainer>
     <section eId="chp_9__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_9__sec_13__para_1">
@@ -4047,6 +4328,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_8" name="crossheading">
+     <heading>Gemensamma bestämmelser</heading>
+    </hcontainer>
     <section eId="chp_9__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_9__sec_14__para_1">
@@ -4066,6 +4350,10 @@
    </chapter>
    <chapter eId="chp_10">
     <num>10 kap.</num>
+    <heading>Följder av ett beslut om resolution för ägare och ledning</heading>
+    <hcontainer eId="chp_10__hcontainer_1" name="crossheading">
+     <heading>Riksgäldskontoret tar kontroll</heading>
+    </hcontainer>
     <section eId="chp_10__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_10__sec_1__para_1">
@@ -4091,6 +4379,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_2" name="crossheading">
+     <heading>Föreläggande att vidta resolutionsåtgärder</heading>
+    </hcontainer>
     <section eId="chp_10__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_10__sec_2__para_1">
@@ -4099,6 +4390,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_3" name="crossheading">
+     <heading>Ledningen i ett företag i resolution</heading>
+    </hcontainer>
     <section eId="chp_10__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_10__sec_3__para_1">
@@ -4110,6 +4404,10 @@
    </chapter>
    <chapter eId="chp_11">
     <num>11 kap.</num>
+    <heading>Hinder mot exekutiva åtgärder och vissa rättshandlingar knutna till resolution</heading>
+    <hcontainer eId="chp_11__hcontainer_1" name="crossheading">
+     <heading>Hinder mot exekutiva åtgärder</heading>
+    </hcontainer>
     <section eId="chp_11__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_11__sec_1__para_1">
@@ -4123,6 +4421,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_2" name="crossheading">
+     <heading>Vilandeförklaring av rättsprocesser</heading>
+    </hcontainer>
     <section eId="chp_11__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_11__sec_2__para_1">
@@ -4136,6 +4437,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_3" name="crossheading">
+     <heading>Hinder mot att utöva vissa rättshandlingar</heading>
+    </hcontainer>
     <section eId="chp_11__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_11__sec_3__para_1">
@@ -4255,6 +4559,10 @@
    </chapter>
    <chapter eId="chp_12">
     <num>12 kap.</num>
+    <heading>Resolutionsåtgärder</heading>
+    <hcontainer eId="chp_12__hcontainer_1" name="crossheading">
+     <heading>Vad som är resolutionsåtgärder</heading>
+    </hcontainer>
     <section eId="chp_12__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_12__sec_1__para_1">
@@ -4290,6 +4598,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_2" name="crossheading">
+     <heading>Tillämpningsprinciper</heading>
+    </hcontainer>
     <section eId="chp_12__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_12__sec_2__para_1">
@@ -4359,6 +4670,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_3" name="crossheading">
+     <heading>Offentliggörande</heading>
+    </hcontainer>
     <section eId="chp_12__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_12__sec_5__para_1">
@@ -4372,6 +4686,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_4" name="crossheading">
+     <heading>Resolutionsåtgärder beträffande ett företag i en koncern</heading>
+    </hcontainer>
     <section eId="chp_12__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_12__sec_6__para_1">
@@ -4392,6 +4709,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_5" name="crossheading">
+     <heading>Anställda och deras representanter</heading>
+    </hcontainer>
     <section eId="chp_12__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_12__sec_7__para_1">
@@ -4408,6 +4728,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_6" name="crossheading">
+     <heading>Det ekonomiska utfallet</heading>
+    </hcontainer>
     <section eId="chp_12__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_12__sec_9__para_1">
@@ -4432,6 +4755,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_7" name="crossheading">
+     <heading>Egendom i tredjeland</heading>
+    </hcontainer>
     <section eId="chp_12__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_12__sec_12__para_1">
@@ -4460,6 +4786,10 @@
    </chapter>
    <chapter eId="chp_13">
     <num>13 kap.</num>
+    <heading>Beslut om ändring av vissa avtalsvillkor och om förbud mot att fullgöra förpliktelser, ta i anspråk säkerheter och att företa vissa rättshandlingar</heading>
+    <hcontainer eId="chp_13__hcontainer_1" name="crossheading">
+     <heading>Ändring av löptider och räntevillkor</heading>
+    </hcontainer>
     <section eId="chp_13__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_13__sec_1__para_1">
@@ -4491,6 +4821,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_2" name="crossheading">
+     <heading>Förbud mot att fullgöra vissa förpliktelser</heading>
+    </hcontainer>
     <section eId="chp_13__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_13__sec_2__para_1">
@@ -4553,6 +4886,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_3" name="crossheading">
+     <heading>Förbud mot att ta i anspråk säkerheter</heading>
+    </hcontainer>
     <section eId="chp_13__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_13__sec_7__para_1">
@@ -4590,6 +4926,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_4" name="crossheading">
+     <heading>Förbud mot att utöva vissa rättshandlingar</heading>
+    </hcontainer>
     <section eId="chp_13__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_13__sec_11__para_1">
@@ -4757,6 +5096,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_5" name="crossheading">
+     <heading>Tidigare beslut om tillfälliga åtgärder utanför resolution</heading>
+    </hcontainer>
     <section eId="chp_13__sec_18">
      <num>18 §</num>
      <paragraph eId="chp_13__sec_18__para_1">
@@ -4768,6 +5110,7 @@
    </chapter>
    <chapter eId="chp_14">
     <num>14 kap.</num>
+    <heading>Kompletterande befogenheter</heading>
     <section eId="chp_14__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_14__sec_1__para_1">
@@ -4826,6 +5169,7 @@
    </chapter>
    <chapter eId="chp_15">
     <num>15 kap.</num>
+    <heading>Särskild förvaltare</heading>
     <section eId="chp_15__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_15__sec_1__para_1">
@@ -4894,6 +5238,7 @@
    </chapter>
    <chapter eId="chp_16">
     <num>16 kap.</num>
+    <heading>Åtgärder mot ägare</heading>
     <section eId="chp_16__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_16__sec_1__para_1">
@@ -4959,6 +5304,10 @@
    </chapter>
    <chapter eId="chp_17">
     <num>17 kap.</num>
+    <heading>Försäljningsverktyget</heading>
+    <hcontainer eId="chp_17__hcontainer_1" name="crossheading">
+     <heading>Definition av försäljningsverktyget</heading>
+    </hcontainer>
     <section eId="chp_17__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_17__sec_1__para_1">
@@ -4967,6 +5316,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_2" name="crossheading">
+     <heading>Generellt om överföring</heading>
+    </hcontainer>
     <section eId="chp_17__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_17__sec_2__para_1">
@@ -4987,6 +5339,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_3" name="crossheading">
+     <heading>Återföring</heading>
+    </hcontainer>
     <section eId="chp_17__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_17__sec_3__para_1">
@@ -5016,6 +5371,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_4" name="crossheading">
+     <heading>Rätten till tillgångar och förpliktelser som överförs</heading>
+    </hcontainer>
     <section eId="chp_17__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_17__sec_6__para_1">
@@ -5042,6 +5400,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_5" name="crossheading">
+     <heading>Förvärvarens rättsliga ställning efter en överföring</heading>
+    </hcontainer>
     <section eId="chp_17__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_17__sec_8__para_1">
@@ -5065,6 +5426,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_6" name="crossheading">
+     <heading>Samarbetsskyldighet</heading>
+    </hcontainer>
     <section eId="chp_17__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_17__sec_9__para_1">
@@ -5073,6 +5437,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_7" name="crossheading">
+     <heading>Villkor, försäljningsprocess och ersättning</heading>
+    </hcontainer>
     <section eId="chp_17__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_17__sec_10__para_1">
@@ -5163,6 +5530,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_8" name="crossheading">
+     <heading>Prövning av ägares lämplighet</heading>
+    </hcontainer>
     <section eId="chp_17__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_17__sec_14__para_1">
@@ -5202,6 +5572,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_17__hcontainer_9" name="crossheading">
+     <heading>Särskilt om tillståndsprövning</heading>
+    </hcontainer>
     <section eId="chp_17__sec_17">
      <num>17 §</num>
      <paragraph eId="chp_17__sec_17__para_1">
@@ -5218,6 +5591,10 @@
    </chapter>
    <chapter eId="chp_18">
     <num>18 kap.</num>
+    <heading>Broinstitutsverktyget</heading>
+    <hcontainer eId="chp_18__hcontainer_1" name="crossheading">
+     <heading>Definitioner och tillämpningsområde</heading>
+    </hcontainer>
     <section eId="chp_18__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_18__sec_1__para_1">
@@ -5269,6 +5646,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_2" name="crossheading">
+     <heading>Återföring</heading>
+    </hcontainer>
     <section eId="chp_18__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_18__sec_3__para_1">
@@ -5306,6 +5686,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_3" name="crossheading">
+     <heading>Rätten till tillgångar och förpliktelser som överförs</heading>
+    </hcontainer>
     <section eId="chp_18__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_18__sec_7__para_1">
@@ -5332,6 +5715,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_4" name="crossheading">
+     <heading>Broinstitutets rättsliga ställning efter en överföring</heading>
+    </hcontainer>
     <section eId="chp_18__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_18__sec_9__para_1">
@@ -5350,6 +5736,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_5" name="crossheading">
+     <heading>Samarbetsskyldighet</heading>
+    </hcontainer>
     <section eId="chp_18__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_18__sec_10__para_1">
@@ -5358,6 +5747,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_6" name="crossheading">
+     <heading>Villkor och ersättning</heading>
+    </hcontainer>
     <section eId="chp_18__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_18__sec_11__para_1">
@@ -5391,6 +5783,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_7" name="crossheading">
+     <heading>Tillstånd</heading>
+    </hcontainer>
     <section eId="chp_18__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_18__sec_13__para_1">
@@ -5432,6 +5827,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_8" name="crossheading">
+     <heading>Riksgäldskontorets kontroll</heading>
+    </hcontainer>
     <section eId="chp_18__sec_16">
      <num>16 §</num>
      <paragraph eId="chp_18__sec_16__para_1">
@@ -5440,6 +5838,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_9" name="crossheading">
+     <heading>Verksamheten i ett broinstitut</heading>
+    </hcontainer>
     <section eId="chp_18__sec_17">
      <num>17 §</num>
      <paragraph eId="chp_18__sec_17__para_1">
@@ -5461,6 +5862,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_18__hcontainer_10" name="crossheading">
+     <heading>Styrning av ett broinstitut</heading>
+    </hcontainer>
     <section eId="chp_18__sec_19">
      <num>19 §</num>
      <paragraph eId="chp_18__sec_19__para_1">
@@ -5603,6 +6007,10 @@
    </chapter>
    <chapter eId="chp_19">
     <num>19 kap.</num>
+    <heading>Avskiljandeverktyget</heading>
+    <hcontainer eId="chp_19__hcontainer_1" name="crossheading">
+     <heading>Definitioner och tillämpningsområde</heading>
+    </hcontainer>
     <section eId="chp_19__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_19__sec_1__para_1">
@@ -5665,6 +6073,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_2" name="crossheading">
+     <heading>Återföring</heading>
+    </hcontainer>
     <section eId="chp_19__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_19__sec_3__para_1">
@@ -5694,6 +6105,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_3" name="crossheading">
+     <heading>Rätten till tillgångar och förpliktelser som överförs</heading>
+    </hcontainer>
     <section eId="chp_19__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_19__sec_6__para_1">
@@ -5720,6 +6134,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_4" name="crossheading">
+     <heading>Tillgångsförvaltningsbolagets rättsliga ställning efter en överföring</heading>
+    </hcontainer>
     <section eId="chp_19__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_19__sec_8__para_1">
@@ -5728,6 +6145,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_5" name="crossheading">
+     <heading>Samarbetsskyldighet</heading>
+    </hcontainer>
     <section eId="chp_19__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_19__sec_9__para_1">
@@ -5736,6 +6156,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_6" name="crossheading">
+     <heading>Villkor och ersättning</heading>
+    </hcontainer>
     <section eId="chp_19__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_19__sec_10__para_1">
@@ -5757,6 +6180,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_7" name="crossheading">
+     <heading>Tillstånd</heading>
+    </hcontainer>
     <section eId="chp_19__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_19__sec_12__para_1">
@@ -5798,6 +6224,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_8" name="crossheading">
+     <heading>Riksgäldskontorets kontroll</heading>
+    </hcontainer>
     <section eId="chp_19__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_19__sec_15__para_1">
@@ -5806,6 +6235,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_19__hcontainer_9" name="crossheading">
+     <heading>Styrning av ett tillgångsförvaltningsbolag</heading>
+    </hcontainer>
     <section eId="chp_19__sec_16">
      <num>16 §</num>
      <paragraph eId="chp_19__sec_16__para_1">
@@ -5835,6 +6267,7 @@
    </chapter>
    <chapter eId="chp_20">
     <num>20 kap.</num>
+    <heading>Kompletterande befogenheter vid överföring</heading>
     <section eId="chp_20__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_20__sec_1__para_1">
@@ -5898,6 +6331,10 @@
    </chapter>
    <chapter eId="chp_21">
     <num>21 kap.</num>
+    <heading>Skuldnedskrivningsverktyget</heading>
+    <hcontainer eId="chp_21__hcontainer_1" name="crossheading">
+     <heading>Definition av skuldnedskrivningsverktyget</heading>
+    </hcontainer>
     <section eId="chp_21__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_21__sec_1__para_1">
@@ -5964,6 +6401,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_2" name="crossheading">
+     <heading>Ombildning av en sparbank</heading>
+    </hcontainer>
     <section eId="chp_21__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_21__sec_4__para_1">
@@ -5977,6 +6417,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_3" name="crossheading">
+     <heading>Omstruktureringsplaner</heading>
+    </hcontainer>
+    <hcontainer eId="chp_21__hcontainer_4" name="crossheading">
+     <heading>Upprättande av omstruktureringsplan</heading>
+    </hcontainer>
     <section eId="chp_21__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_21__sec_5__para_1">
@@ -6011,6 +6457,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_5" name="crossheading">
+     <heading>Granskning av omstruktureringsplan</heading>
+    </hcontainer>
     <section eId="chp_21__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_21__sec_8__para_1">
@@ -6053,6 +6502,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_6" name="crossheading">
+     <heading>Omstrukturering av flera koncernföretag</heading>
+    </hcontainer>
     <section eId="chp_21__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_21__sec_12__para_1">
@@ -6071,6 +6523,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_7" name="crossheading">
+     <heading>Utformningen av nedskrivning och konvertering</heading>
+    </hcontainer>
+    <hcontainer eId="chp_21__hcontainer_8" name="crossheading">
+     <heading>Det totala belopp som ska skrivas ned eller konverteras</heading>
+    </hcontainer>
     <section eId="chp_21__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_21__sec_13__para_1">
@@ -6114,6 +6572,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_9" name="crossheading">
+     <heading>Ordningsföljden</heading>
+    </hcontainer>
     <section eId="chp_21__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_21__sec_15__para_1">
@@ -6203,6 +6664,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_10" name="crossheading">
+     <heading>Konverteringskurs</heading>
+    </hcontainer>
     <section eId="chp_21__sec_19">
      <num>19 §</num>
      <paragraph eId="chp_21__sec_19__para_1">
@@ -6224,6 +6688,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_11" name="crossheading">
+     <heading>Fastställande av Riksgäldskontorets beslut</heading>
+    </hcontainer>
     <section eId="chp_21__sec_21">
      <num>21 §</num>
      <paragraph eId="chp_21__sec_21__para_1">
@@ -6237,6 +6704,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_12" name="crossheading">
+     <heading>Ägar- och tillståndsprövning</heading>
+    </hcontainer>
     <section eId="chp_21__sec_22">
      <num>22 §</num>
      <paragraph eId="chp_21__sec_22__para_1">
@@ -6284,6 +6754,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_13" name="crossheading">
+     <heading>Kompletterande åtgärder</heading>
+    </hcontainer>
     <section eId="chp_21__sec_26">
      <num>26 §</num>
      <paragraph eId="chp_21__sec_26__para_1">
@@ -6309,6 +6782,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_14" name="crossheading">
+     <heading>Undantag från nedskrivning eller konvertering</heading>
+    </hcontainer>
+    <hcontainer eId="chp_21__hcontainer_15" name="crossheading">
+     <heading>Förutsättningar för undantag</heading>
+    </hcontainer>
     <section eId="chp_21__sec_27">
      <num>27 §</num>
      <paragraph eId="chp_21__sec_27__para_1">
@@ -6372,6 +6851,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_16" name="crossheading">
+     <heading>Omfördelning av bördan</heading>
+    </hcontainer>
     <section eId="chp_21__sec_29">
      <num>29 §</num>
      <paragraph eId="chp_21__sec_29__para_1">
@@ -6380,6 +6862,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_17" name="crossheading">
+     <heading>Bidrag från resolutionsreserven och alternativa finansieringskällor</heading>
+    </hcontainer>
     <section eId="chp_21__sec_30">
      <num>30 §</num>
      <paragraph eId="chp_21__sec_30__para_1">
@@ -6488,6 +6973,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_21__hcontainer_18" name="crossheading">
+     <heading>Underrättelse till Europeiska kommissionen</heading>
+    </hcontainer>
     <section eId="chp_21__sec_34">
      <num>34 §</num>
      <paragraph eId="chp_21__sec_34__para_1">
@@ -6499,6 +6987,7 @@
    </chapter>
    <chapter eId="chp_22">
     <num>22 kap.</num>
+    <heading>De statliga stabiliseringsverktygen</heading>
     <section eId="chp_22__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_22__sec_1__para_1">
@@ -6585,6 +7074,10 @@
    </chapter>
    <chapter eId="chp_23">
     <num>23 kap.</num>
+    <heading>Skyddsåtgärder</heading>
+    <hcontainer eId="chp_23__hcontainer_1" name="crossheading">
+     <heading>Definitioner</heading>
+    </hcontainer>
     <section eId="chp_23__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_23__sec_1__para_1">
@@ -6633,6 +7126,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_2" name="crossheading">
+     <heading>Tillämpningsområde</heading>
+    </hcontainer>
     <section eId="chp_23__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_23__sec_2__para_1">
@@ -6658,6 +7154,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_3" name="crossheading">
+     <heading>Skydd för arrangemang om strukturerad finansiering</heading>
+    </hcontainer>
     <section eId="chp_23__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_23__sec_3__para_1">
@@ -6671,6 +7170,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_4" name="crossheading">
+     <heading>Skydd för arrangemang om säkerheter</heading>
+    </hcontainer>
     <section eId="chp_23__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_23__sec_4__para_1">
@@ -6702,6 +7204,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_5" name="crossheading">
+     <heading>Skydd för arrangemang om säkerhetsöverlåtelser, kvittning och nettning</heading>
+    </hcontainer>
     <section eId="chp_23__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_23__sec_5__para_1">
@@ -6733,6 +7238,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_6" name="crossheading">
+     <heading>Skydd för anmälda avvecklingssystem</heading>
+    </hcontainer>
     <section eId="chp_23__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_23__sec_6__para_1">
@@ -6741,6 +7249,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_7" name="crossheading">
+     <heading>Undantag från skyddsreglerna</heading>
+    </hcontainer>
     <section eId="chp_23__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_23__sec_7__para_1">
@@ -6772,6 +7283,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_23__hcontainer_8" name="crossheading">
+     <heading>Ersättning vid sämre ekonomiskt utfall</heading>
+    </hcontainer>
     <section eId="chp_23__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_23__sec_8__para_1">
@@ -6788,6 +7302,10 @@
    </chapter>
    <chapter eId="chp_24">
     <num>24 kap.</num>
+    <heading>Konkurs, likvidation och avslutande av resolution</heading>
+    <hcontainer eId="chp_24__hcontainer_1" name="crossheading">
+     <heading>Konkurs</heading>
+    </hcontainer>
     <section eId="chp_24__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_24__sec_1__para_1">
@@ -6809,6 +7327,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_24__hcontainer_2" name="crossheading">
+     <heading>Likvidation</heading>
+    </hcontainer>
     <section eId="chp_24__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_24__sec_3__para_1">
@@ -6837,6 +7358,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_24__hcontainer_3" name="crossheading">
+     <heading>Avslutande av resolution</heading>
+    </hcontainer>
     <section eId="chp_24__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_24__sec_4__para_1">
@@ -6855,6 +7379,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_24__hcontainer_4" name="crossheading">
+     <heading>Återvinning vid efterföljande konkurs</heading>
+    </hcontainer>
     <section eId="chp_24__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_24__sec_5__para_1">
@@ -6863,6 +7390,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_24__hcontainer_5" name="crossheading">
+     <heading>Ersättning för kostnader och utlägg</heading>
+    </hcontainer>
     <section eId="chp_24__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_24__sec_6__para_1">
@@ -6874,6 +7404,7 @@
    </chapter>
    <chapter eId="chp_25">
     <num>25 kap.</num>
+    <heading>Verkan av vissa beslut fattade av resolutionsmyndigheter i andra länder inom EES</heading>
     <section eId="chp_25__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_25__sec_1__para_1">
@@ -6893,6 +7424,7 @@
    </chapter>
    <chapter eId="chp_26">
     <num>26 kap.</num>
+    <heading>Erkännande och verkställighet av resolution i tredjeland</heading>
     <section eId="chp_26__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_26__sec_1__para_1">
@@ -7027,6 +7559,10 @@
    </chapter>
    <chapter eId="chp_27">
     <num>27 kap.</num>
+    <heading>Finansiering av resolution</heading>
+    <hcontainer eId="chp_27__hcontainer_1" name="crossheading">
+     <heading>Åtgärder för att finansiera resolution</heading>
+    </hcontainer>
     <section eId="chp_27__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_27__sec_1__para_1">
@@ -7076,6 +7612,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_2" name="crossheading">
+     <heading>Resolutionsreserven</heading>
+    </hcontainer>
     <section eId="chp_27__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_27__sec_2__para_1">
@@ -7097,6 +7636,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_3" name="crossheading">
+     <heading>Finansieringsplan</heading>
+    </hcontainer>
     <section eId="chp_27__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_27__sec_4__para_1">
@@ -7105,6 +7647,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_4" name="crossheading">
+     <heading>Tillgångar som ska föras till resolutionsreserven</heading>
+    </hcontainer>
     <section eId="chp_27__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_27__sec_5__para_1">
@@ -7142,6 +7687,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_5" name="crossheading">
+     <heading>Lån till resolutionsreserven</heading>
+    </hcontainer>
     <section eId="chp_27__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_27__sec_6__para_1">
@@ -7192,6 +7740,9 @@
       </point>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_6" name="crossheading">
+     <heading>Lån till annat finansieringsarrangemang</heading>
+    </hcontainer>
     <section eId="chp_27__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_27__sec_10__para_1">
@@ -7210,6 +7761,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_7" name="crossheading">
+     <heading>Villkor för lån mellan finansieringsarrangemang</heading>
+    </hcontainer>
     <section eId="chp_27__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_27__sec_11__para_1">
@@ -7218,6 +7772,12 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_8" name="crossheading">
+     <heading>Avgiftsuttag</heading>
+    </hcontainer>
+    <hcontainer eId="chp_27__hcontainer_9" name="crossheading">
+     <heading>Avgiftsskyldiga</heading>
+    </hcontainer>
     <section eId="chp_27__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_27__sec_12__para_1">
@@ -7226,6 +7786,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_10" name="crossheading">
+     <heading>Resolutionsavgift</heading>
+    </hcontainer>
     <section eId="chp_27__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_27__sec_13__para_1">
@@ -7249,6 +7812,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_11" name="crossheading">
+     <heading>Avgiftsunderlaget</heading>
+    </hcontainer>
     <section eId="chp_27__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_27__sec_14__para_1">
@@ -7262,6 +7828,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_12" name="crossheading">
+     <heading>Höjd avgift</heading>
+    </hcontainer>
     <section eId="chp_27__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_27__sec_15__para_1">
@@ -7280,6 +7849,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_27__hcontainer_13" name="crossheading">
+     <heading>Tilläggsavgift</heading>
+    </hcontainer>
     <section eId="chp_27__sec_16">
      <num>16 §</num>
      <paragraph eId="chp_27__sec_16__para_1">
@@ -7323,6 +7895,9 @@
       <p>Har upphävts genom lag (2017:1310).</p>
      </content>
     </section>
+    <hcontainer eId="chp_27__hcontainer_14" name="crossheading">
+     <heading>Uppgiftsskyldighet</heading>
+    </hcontainer>
     <section eId="chp_27__sec_20">
      <num>20 §</num>
      <paragraph eId="chp_27__sec_20__para_1">
@@ -7337,6 +7912,9 @@
       <p>Har upphävts genom lag (2017:1310).</p>
      </content>
     </section>
+    <hcontainer eId="chp_27__hcontainer_15" name="crossheading">
+     <heading>Avgiftsbeslut</heading>
+    </hcontainer>
     <section eId="chp_27__sec_22">
      <num>22 §</num>
      <paragraph eId="chp_27__sec_22__para_1">
@@ -7393,8 +7971,15 @@
      </paragraph>
     </section>
    </chapter>
+   <hcontainer eId="hcontainer_4" name="crossheading">
+    <heading>AVDELNING IV. AVSLUTANDE BESTÄMMELSER</heading>
+   </hcontainer>
    <chapter eId="chp_28">
     <num>28 kap.</num>
+    <heading>Samarbete och informationsutbyte</heading>
+    <hcontainer eId="chp_28__hcontainer_1" name="crossheading">
+     <heading>Uppgiftsskyldighet för institut och koncernföretag</heading>
+    </hcontainer>
     <section eId="chp_28__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_28__sec_1__para_1">
@@ -7408,6 +7993,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_28__hcontainer_2" name="crossheading">
+     <heading>Befogenhet att kräva information</heading>
+    </hcontainer>
     <section eId="chp_28__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_28__sec_2__para_1">
@@ -7438,6 +8026,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_28__hcontainer_3" name="crossheading">
+     <heading>Tystnadsplikt</heading>
+    </hcontainer>
     <section eId="chp_28__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_28__sec_3__para_1">
@@ -7451,6 +8042,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_28__hcontainer_4" name="crossheading">
+     <heading>Samarbete och informationsutbyte mellan myndigheter</heading>
+    </hcontainer>
     <section eId="chp_28__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_28__sec_4__para_1">
@@ -7487,6 +8081,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_28__hcontainer_5" name="crossheading">
+     <heading>Upplysningar till konkursförvaltare och likvidator</heading>
+    </hcontainer>
     <section eId="chp_28__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_28__sec_6__para_1">
@@ -7500,6 +8097,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_28__hcontainer_6" name="crossheading">
+     <heading>Ärenden till Europeiska bankmyndigheten</heading>
+    </hcontainer>
     <section eId="chp_28__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_28__sec_7__para_1">
@@ -7554,6 +8154,7 @@
    </chapter>
    <chapter eId="chp_29">
     <num>29 kap.</num>
+    <heading>Bemyndiganden</heading>
     <section eId="chp_29__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_29__sec_1__para_1">
@@ -7689,6 +8290,7 @@
    </chapter>
    <chapter eId="chp_30">
     <num>30 kap.</num>
+    <heading>Överklagande och verkställighet av beslut m.m.</heading>
     <section eId="chp_30__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_30__sec_1__para_1">
@@ -7747,6 +8349,101 @@
      </paragraph>
     </section>
    </chapter>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__2015-1016">
+     <num>2015:1016</num>
+     <paragraph eId="transitional__2015-1016__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 februari 2016.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2015-1016__para_2">
+      <content>
+       <p>2. Bestämmelserna i 5 kap. 2 § ska tillämpas på kapitalinstrument och skuldförbindelser som emitterats eller ingåtts från och med den 1 februari 2016.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2015-1016__para_3">
+      <content>
+       <p>3. Avgifter enligt 27 kap. tas ut första gången 2016. Avgiften för 2016 ska reduceras till hälften.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2020-675">
+     <num>2020:675</num>
+     <paragraph eId="transitional__2020-675__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 januari 2021.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2020-675__para_2">
+      <content>
+       <p>2. Äldre bestämmelser gäller dock fortfarande i fråga om medlemsbanker som är registrerade i bankregistret den 31 december 2020 avseende det räkenskapsår som avslutas närmast efter detta datum.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2021-467">
+     <num>2021:467</num>
+     <paragraph eId="transitional__2021-467__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 juli 2021.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_2">
+      <content>
+       <p>2. Riksgäldskontoret ska fatta beslut om kravet på kapitalbas och kvalificerade skulder enligt 4 kap. i den nya lydelsen som ska gälla från och med den 1 januari 2024, eller, om villkoren i artikel 45m.1 tredje stycket och 45m.7 i krishanteringsdirektivet är uppfyllda, den senare tidpunkt som Riksgäldskontoret beslutar för ett företag.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_3">
+      <content>
+       <p>3. Riksgäldskontoret ska fatta beslut om kravet på kapitalbas och kvalificerade skulder som ska gälla från och med den 1 januari 2022 enligt</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_4">
+      <content>
+       <p>a) 4 kap. 3 § andra stycket och 18 § i den nya lydelsen för en europeiskt systemviktig resolutionsenhet, och</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_5">
+      <content>
+       <p>b) 4 kap. 3 § tredje stycket och 19 § i den nya lydelsen för en nationellt systemviktig resolutionsenhet.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_6">
+      <content>
+       <p>4. För att möjliggöra en linjär uppbyggnad av kravet på kapitalbas och kvalificerade skulder ska Riksgäldskontoret fram till den 1 januari 2024 eller den senare tidpunkt som Riksgäldskontoret beslutar enligt 2</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_7">
+      <content>
+       <p>a) för ett företag besluta en målnivå på kapitalbas och kvalificerade skulder som ska gälla från och med den 1 januari 2022, och</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_8">
+      <content>
+       <p>b) vid behov och minst var tolfte månad underrätta företaget om en lämplig nivå på kapitalbas och kvalificerade skulder.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_9">
+      <content>
+       <p>5. Ett beslut om minimikrav för nedskrivningsbara skulder som har fattats enligt 4 kap. i den äldre lydelsen ska gälla till dess att ett beslut om krav på kapitalbas och kvalificerade skulder enligt 2, 3 eller 4 a gäller. För ett beslut om minimikrav för nedskrivningsbara skulder gäller bestämmelsen i 3 kap. 24 § i den äldre lydelsen.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2021-467__para_10">
+      <content>
+       <p>6. Bestämmelserna i 5 kap. 9 och 10 §§ tillämpas på avtal som har ingåtts efter ikraftträdandet och som avser nya förpliktelser eller väsentliga ändring-ar av befintliga förpliktelser.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2026-1073">
+     <num>2026:1073</num>
+     <paragraph eId="transitional__2026-1073__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 11 januari 2027 i fråga om 8 kap. 12 § och i övrigt den 1 juli 2026.</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
   </body>
  </act>
 </akomaNtoso>

@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:lsl="https://github.com/GustavFredrikson/lean-swedish-law/ns/akn-export">
+ <act name="act" contains="singleVersion">
+  <meta>
+   <identification source="#lean-swedish-law">
+    <FRBRWork>
+     <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/!main" />
+     <FRBRuri value="/akn/se/act/2010-12-02/2010-1745" />
+     <FRBRalias value="Förordning (2010:1745) om bilstöd till personer med funktionshinder" name="title" />
+     <FRBRalias value="2010:1745" name="SFS" />
+     <FRBRalias value="https://data.riksdagen.se/dokument/sfs-2010-1745.html" name="officialSource" />
+     <FRBRdate date="2010-12-02" name="issued" />
+     <FRBRdate date="2011-01-01" name="entryIntoForce" />
+     <FRBRauthor href="#sfs" />
+     <FRBRcountry value="se" />
+     <FRBRnumber value="2010:1745" />
+     <FRBRname value="SFS 2010:1745" />
+    </FRBRWork>
+    <FRBRExpression>
+     <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28/!main" />
+     <FRBRuri value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28" />
+     <FRBRdate date="2026-10-28" name="consolidatedTextAsOf" />
+     <FRBRauthor href="#rkrattsbaser" />
+     <FRBRlanguage language="swe" />
+    </FRBRExpression>
+    <FRBRManifestation>
+     <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28/!main.xml" />
+     <FRBRuri value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28.akn" />
+     <FRBRdate date="2026-10-28" name="generation" />
+     <FRBRauthor href="#lean-swedish-law" />
+    </FRBRManifestation>
+   </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="2010-12-02" source="#original" type="generation" />
+    <eventRef eId="evt_2017-2" date="2017-02-13" source="#amendment_2017-2" type="amendment" />
+    <eventRef eId="evt_2018-1382" date="2018-08-01" source="#amendment_2018-1382" type="amendment" />
+    <eventRef eId="evt_2021-360" date="2021-07-01" source="#amendment_2021-360" type="amendment" />
+   </lifecycle>
+   <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/2010-12-02/2010-1745/swe@2010-12-02" showAs="Förordning (2010:1745) om bilstöd till personer med funktionshinder" />
+    <passiveRef eId="amendment_2017-2" href="/akn/se/act/2017/2017-2" showAs="Förordning (2017:2) om ändring i förordningen (2010:1745) om bilstöd till personer med funktionshinder" />
+    <passiveRef eId="amendment_2018-1382" href="/akn/se/act/2018/2018-1382" showAs="Förordning (2018:1382) om ändring i förordningen (2010:1745) om bilstöd till personer med funktionshinder" />
+    <passiveRef eId="amendment_2021-360" href="/akn/se/act/2021/2021-360" showAs="Förordning (2021:360) om ändring i förordningen (2010:1745) om bilstöd till personer med funktionshinder" />
+    <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
+    <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
+    <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
+   </references>
+   <proprietary source="#lean-swedish-law">
+    <lsl:source repository="https://github.com/lexifina/sweden-law" commit="773972bb09" path="2010/1745/" official="https://data.riksdagen.se/dokument/sfs-2010-1745.html" />
+    <lsl:status amendedThrough="2021:360" department="Socialdepartementet" completeInSource="true" />
+    <lsl:naming scheme="lsl-local-1" official="false" />
+   </proprietary>
+  </meta>
+  <body>
+   <section eId="sec_1">
+    <num>1 §</num>
+    <paragraph eId="sec_1__para_1">
+     <content>
+      <p>I denna förordning finns föreskrifter om bilstöd enligt socialförsäkringsbalken.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_2">
+    <num>2 §</num>
+    <paragraph eId="sec_2__para_1">
+     <content>
+      <p>I beslut om bidrag ska det anges när bidraget tidigast kan betalas ut.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_3">
+    <num>3 §</num>
+    <paragraph eId="sec_3__para_1">
+     <content>
+      <p>Bilstödet betalas ut genom insättning på konto som anvisas av den försäkrade. Bidraget får betalas ut på annat sätt om särskilda förhållanden föranleder det.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4">
+    <num>4 §</num>
+    <paragraph eId="sec_4__para_1">
+     <content>
+      <p>Inför bedömningen av behovet av att anpassa ett fordon ska Försäkringskassan höra Trafikverket eller annan med motsvarande kompetens om det inte är uppenbart obehövligt.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_4__para_2">
+     <content>
+      <p>Trafikverket ska göra sådana funktionskontroller som avses i <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_22a">52 kap. 22 a § socialförsäkringsbalken</ref>. Sådana funktionskontroller får även utföras av annan med motsvarande kompetens. Förordning (2017:2).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4a">
+    <num>4 a §</num>
+    <paragraph eId="sec_4a__para_1">
+     <content>
+      <p>För att Försäkringskassan ska kunna bedöma anpassningsbidragets storlek ska den försäkrade ge in ett kostnadsförslag för anpassningen, upprättat av den som gör sådana anpassningar som det kan lämnas bidrag för. Om Försäkringskassan bedömer att det finns anledning att ifrågasätta skäligheten av det inlämnade kostnadsförslaget, får Försäkringskassan begära att den försäkrade lämnar ytterligare kostnadsförslag, upprättade av en annan utförare som gör anpassningar av det aktuella slaget.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_4a__para_2">
+     <content>
+      <p>I ett kostnadsförslag ska det anges arbetskostnad och materialkostnad för respektive anpassningsåtgärd samt de övriga kostnader som är förenade med de åtgärder som avses i <mref>52 kap. 8 § första stycket <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_8__para_1__point_2">2</ref> och <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_8__para_1__point_3">3</ref> socialförsäkringsbalken</mref>.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4b">
+    <num>4 b §</num>
+    <paragraph eId="sec_4b__para_1">
+     <content>
+      <p>En personbil klass I som uppfyller villkoren under punkten 1 i bilagan till denna förordning ska anses som särskilt lämpad enligt <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_18b">52 kap. 18 b § socialförsäkringsbalken</ref>. Förordning (2017:2).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4c">
+    <num>4 c §</num>
+    <paragraph eId="sec_4c__para_1">
+     <content>
+      <p>Tilläggsbidrag enligt <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_18c">52 kap. 18 c § socialförsäkringsbalken</ref> lämnas med de belopp som anges under punkten 2 i bilagan till denna förordning för respektive särskild originalmonterad anordning. Förordning (2017:2).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_4d">
+    <num>4 d §</num>
+    <paragraph eId="sec_4d__para_1">
+     <content>
+      <p>Trafikverket ska senast före oktober månads utgång varje år till Regeringskansliet (Socialdepartementet) lämna ett underlag som kan ligga till grund för en revision av förteckningen som anges under punkten 2 i bilagan till denna förordning.</p>
+     </content>
+    </paragraph>
+    <paragraph eId="sec_4d__para_2">
+     <content>
+      <p>Trafikverket ska i övrigt inom sitt verksamhetsområde tillhandahålla underlag och stöd för tillämpningen av 52 kap. socialförsäkringsbalken. Förordning (2017:2).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_5">
+    <num>5 §</num>
+    <paragraph eId="sec_5__para_1">
+     <content>
+      <p>Till en ansökan om bilstöd ska det fogas ett läkarutlåtande om funktionshindret och dess inverkan på förflyttningsmöjligheterna. Om ansökan görs av en sådan person med funktionshinder som avses i <mref>52 kap. 10 § första stycket <ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_10__para_1__point_1">1</ref>-<ref href="/akn/se/act/2010-03-04/2010-110#chp_52__sec_10__para_1__point_4">4</ref> socialförsäkringsbalken</mref>, i avsikt att sökanden ska använda fordonet som förare, ska det av läkarutlåtandet även framgå om han eller hon uppfyller de medicinska kraven för att inneha körkort.</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_5a">
+    <num>5 a §</num>
+    <paragraph eId="sec_5a__para_1">
+     <content>
+      <p>Försäkringskassan ska på begäran av den försäkrade utfärda ett intyg som visar att bilstöd har lämnats för ett visst fordon. Av intyget ska det framgå datum för beslut om bilstöd och fordonets registreringsnummer. Förordning (2021:360).</p>
+     </content>
+    </paragraph>
+   </section>
+   <section eId="sec_6">
+    <num>6 §</num>
+    <paragraph eId="sec_6__para_1">
+     <content>
+      <p>Försäkringskassan får meddela de ytterligare föreskrifter som behövs för verkställigheten av bestämmelserna om bilstöd i socialförsäkringsbalken och denna förordning.</p>
+     </content>
+    </paragraph>
+   </section>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__2017-2">
+     <num>2017:2</num>
+     <paragraph eId="transitional__2017-2__para_1">
+      <content>
+       <p>1. Denna förordning träder i kraft den 13 februari 2017.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2017-2__para_2">
+      <content>
+       <p>2. De nya bestämmelserna i 4-4 c §§ ska dock tillämpas för tid från och med den 1 januari 2017 och endast när en ansökan om bilstöd har kommit in till Försäkringskassan efter den 31 december 2016.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2018-1382">
+     <num>2018:1382</num>
+     <paragraph eId="transitional__2018-1382__para_1">
+      <content>
+       <p>1. Denna förordning träder i kraft den 1 augusti 2018.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2018-1382__para_2">
+      <content>
+       <p>2. De nya föreskrifterna tillämpas första gången i ärenden där ansökan har kommit in till Försäkringskassan efter den 31 juli 2018.</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
+  </body>
+  <attachments>
+   <attachment eId="att_1">
+    <doc name="annex">
+     <meta>
+      <identification source="#lean-swedish-law">
+       <FRBRWork>
+        <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/!annex_1" />
+        <FRBRuri value="/akn/se/act/2010-12-02/2010-1745" />
+        <FRBRdate date="2010-12-02" name="issued" />
+        <FRBRauthor href="#sfs" />
+        <FRBRcountry value="se" />
+       </FRBRWork>
+       <FRBRExpression>
+        <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28/!annex_1" />
+        <FRBRuri value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28" />
+        <FRBRdate date="2026-10-28" name="consolidatedTextAsOf" />
+        <FRBRauthor href="#rkrattsbaser" />
+        <FRBRlanguage language="swe" />
+       </FRBRExpression>
+       <FRBRManifestation>
+        <FRBRthis value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28/!annex_1.xml" />
+        <FRBRuri value="/akn/se/act/2010-12-02/2010-1745/swe@2026-10-28.akn" />
+        <FRBRdate date="2026-10-28" name="generation" />
+        <FRBRauthor href="#lean-swedish-law" />
+       </FRBRManifestation>
+      </identification>
+     </meta>
+     <mainBody>
+      <p>Bilaga</p>
+      <p>1. Villkor för särskilt lämpad personbil klass I</p>
+      <p>I fall enligt 52 kap. 18 b § 1 socialförsäkringsbalken gäller följande.</p>
+      <p>a) Höjden i den av fordonets dörröppningar där rullstolen ska föras in och ut ur fordonet ska uppgå till minst 1 200 millimeter.</p>
+      <p>b) Fordonets invändiga höjd i den sektion där den som har ett funktionshinder ska sitta ska uppgå till minst 1 250 millimeter.</p>
+      <p>c) Fordonets inre golv ska vara plant, eller i det närmaste plant, i den del som är aktuell.</p>
+      <p>I fall enligt 52 kap. 18 b § 2 socialförsäkringsbalken gäller följande.</p>
+      <p>d) Höjden i den av fordonets dörröppningar som ska användas för i- och urlastning av en motordriven rullstol eller annat jämförbart hjälpmedel för förflyttningar ska överstiga 1 100 millimeter.</p>
+      <p>e) Det utrymme i fordonet där den motordrivna rullstolen eller annat jämförbart hjälpmedel ska transporteras ska vara tillräckligt stort för att inrymma rullstolen eller hjälpmedlet.</p>
+      <p>2. Vissa särskilda originalmonterade anordningar i personbil klass I</p>
+      <p>Nedanstående belopp gäller för tilläggsbidrag för särskilda originalmonterade anordningar.</p>
+      <p>Anordning Bidragsbelopp</p>
+      <p>Automatisk växellåda 16 400 kronor</p>
+      <p>Automatisk öppning och stängning av baklucka 6 300 kronor</p>
+      <p>Elmanövrerad förarstol, 6-vägsjustering eller mer (med möjlighet till justering framåt/bakåt,</p>
+      <p>uppåt/nedåt samt framåt/bakåt av ryggstöd) 8 400 kronor</p>
+      <p>Elmanövrerad förarstol med utökade ergonomiska egenskaper (stol med samma justeringsmöjligheter som för ovan angivna elmanövrerade förarstol med 6-vägsjustering</p>
+      <p>men med ännu fler ergonomiska egenskaper) 13 900 kronor</p>
+      <p>Automatisk öppning och stängning av skjutdörr 7 800 kronor</p>
+      <p>per dörr</p>
+      <p>Helläderklädsel (samtliga hela sittytor</p>
+      <p>klädda med läder) 11 500 kronor</p>
+      <p>Nyckellöst system för start av motor och</p>
+      <p>låsning/upplåsning av dörrar 5 500 kronor</p>
+      <p>Backkamera 4 600 kronor</p>
+      <p>Fjärrmanövrerad bränsledriven kupévärmare 14 000 kronor</p>
+      <p>Elektriskt uppvärmd vindruta 3 900 kronor</p>
+      <p>Förordning (2018:1382).</p>
+     </mainBody>
+    </doc>
+   </attachment>
+  </attachments>
+ </act>
+</akomaNtoso>

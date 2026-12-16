@@ -30,7 +30,13 @@
      <FRBRauthor href="#lean-swedish-law" />
     </FRBRManifestation>
    </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="1936-03-27" source="#original" type="generation" />
+    <eventRef eId="evt_1985-173" date="1985-07-01" source="#amendment_1985-173" type="amendment" />
+   </lifecycle>
    <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/1936-03-27/1936-88/swe@1936-03-27" showAs="Lag (1936:88) om pantsättning av lös egendom som innehaves av tredje man" />
+    <passiveRef eId="amendment_1985-173" href="/akn/se/act/1985/1985-173" showAs="Lag (1985:173) om ändring i lagen (1936:88) om pantsättning av lös egendom som innehaves av tredje man" />
     <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
     <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
     <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
@@ -52,6 +58,17 @@
      <p>Avser pantutfästelsen ett pantbrev och har panthavaren underrättat tredje mannen om utfästelsen skriftligen eller på annat från bevissynpunkt likvärdigt sätt är dock panthavarens rätt skyddad, även om han inte har företett handling som visar att panträtt utfästs.</p>
     </content>
    </paragraph>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__1936-88">
+     <num>1936:88</num>
+     <paragraph eId="transitional__1936-88__para_1">
+      <content>
+       <p>Denna lag skall träda i kraft den 1 januari 1937. Varder efternämnda tid underrättelse som i lagen avses meddelad innehavaren, vare lagen tillämplig, ändå att denne redan före sagda tid innehade godset.</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
   </body>
  </act>
 </akomaNtoso>
