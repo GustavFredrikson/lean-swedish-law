@@ -30,7 +30,75 @@
      <FRBRauthor href="#lean-swedish-law" />
     </FRBRManifestation>
    </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="1977-06-09" source="#original" type="generation" />
+    <eventRef eId="evt_1978-411" date="1979-01-01" source="#amendment_1978-411" type="amendment" />
+    <eventRef eId="evt_1982-90" date="1982-04-01" source="#amendment_1982-90" type="amendment" />
+    <eventRef eId="evt_1985-86" date="1985-07-01" source="#amendment_1985-86" type="amendment" />
+    <eventRef eId="evt_1985-91" date="1986-01-01" source="#amendment_1985-91" type="amendment" />
+    <eventRef eId="evt_1986-164" date="1986-07-01" source="#amendment_1986-164" type="amendment" />
+    <eventRef eId="evt_1987-293" date="1987-07-01" source="#amendment_1987-293" type="amendment" />
+    <eventRef eId="evt_1988-1468" date="1989-07-01" source="#amendment_1988-1468" type="amendment" />
+    <eventRef eId="evt_1989-339" date="1989-07-01" source="#amendment_1989-339" type="amendment" />
+    <eventRef eId="evt_1990-102" date="1990-04-01" source="#amendment_1990-102" type="amendment" />
+    <eventRef eId="evt_1990-638" date="1990-07-01" source="#amendment_1990-638" type="amendment" />
+    <eventRef eId="evt_1991-1114" date="1992-07-01" source="#amendment_1991-1114" type="amendment" />
+    <eventRef eId="evt_1992-1329" date="1993-04-01" source="#amendment_1992-1329" type="amendment" />
+    <eventRef eId="evt_1993-334" date="1993-06-01" source="#amendment_1993-334" type="amendment" />
+    <eventRef eId="evt_1994-637" date="1994-07-01" source="#amendment_1994-637" type="amendment" />
+    <eventRef eId="evt_1994-606" date="1995-01-01" source="#amendment_1994-606" type="amendment" />
+    <eventRef eId="evt_1994-1688" date="1995-01-01" source="#amendment_1994-1688" type="amendment" />
+    <eventRef eId="evt_1994-2079" date="1995-07-01" source="#amendment_1994-2079" type="amendment" />
+    <eventRef eId="evt_1996-1396" date="1997-01-01" source="#amendment_1996-1396" type="amendment" />
+    <eventRef eId="evt_1998-565" date="1998-07-01" source="#amendment_1998-565" type="amendment" />
+    <eventRef eId="evt_1999-1399" date="2001-07-01" source="#amendment_1999-1399" type="amendment" />
+    <eventRef eId="evt_2002-625" date="2003-01-01" source="#amendment_2002-625" type="amendment" />
+    <eventRef eId="evt_2006-1529" date="2007-01-01" source="#amendment_2006-1529" type="amendment" />
+    <eventRef eId="evt_2007-392" date="2007-07-01" source="#amendment_2007-392" type="amendment" />
+    <eventRef eId="evt_2009-1052" date="2010-01-01" source="#amendment_2009-1052" type="amendment" />
+    <eventRef eId="evt_2009-1439" date="2010-04-01" source="#amendment_2009-1439" type="amendment" />
+    <eventRef eId="evt_2010-1223" date="2011-01-01" source="#amendment_2010-1223" type="amendment" />
+    <eventRef eId="evt_2011-129" date="2011-04-01" source="#amendment_2011-129" type="amendment" />
+    <eventRef eId="evt_2010-869" date="2012-07-01" source="#amendment_2010-869" type="amendment" />
+    <eventRef eId="evt_2012-333" date="2012-07-01" source="#amendment_2012-333" type="amendment" />
+    <eventRef eId="evt_2013-950" date="2014-01-01" source="#amendment_2013-950" type="amendment" />
+    <eventRef eId="evt_2014-424" date="2014-07-01" source="#amendment_2014-424" type="amendment" />
+   </lifecycle>
    <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/1977-06-09/1977-480/swe@1977-06-09" showAs="Semesterlag (1977:480)" />
+    <passiveRef eId="amendment_1978-411" href="/akn/se/act/1978/1978-411" showAs="Lag (1978:411) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1982-90" href="/akn/se/act/1982/1982-90" showAs="Lag (1982:90) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1985-86" href="/akn/se/act/1985/1985-86" showAs="Lag (1985:86) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1985-91" href="/akn/se/act/1985/1985-91" showAs="Lag (1985:91) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1986-164" href="/akn/se/act/1986/1986-164" showAs="Lag (1986:164) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1987-293" href="/akn/se/act/1987/1987-293" showAs="Lag (1987:293) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1988-1468" href="/akn/se/act/1988/1988-1468" showAs="Lag (1988:1468) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1989-339" href="/akn/se/act/1989/1989-339" showAs="Lag (1989:339) om ändring i lagen (1988:1468) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1990-102" href="/akn/se/act/1990/1990-102" showAs="Lag (1990:102) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1990-638" href="/akn/se/act/1990/1990-638" showAs="Lag (1990:638) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1991-1114" href="/akn/se/act/1991/1991-1114" showAs="Lag (1991:1114) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1992-1329" href="/akn/se/act/1992/1992-1329" showAs="Lag (1992:1329) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1993-334" href="/akn/se/act/1993/1993-334" showAs="Lag (1993:334) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1994-606" href="/akn/se/act/1994/1994-606" showAs="Lag (1994:606) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1994-637" href="/akn/se/act/1994/1994-637" showAs="Lag (1994:637) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1994-1688" href="/akn/se/act/1994/1994-1688" showAs="Lag (1994:1688) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1994-2079" href="/akn/se/act/1994/1994-2079" showAs="Lag (1994:2079) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1995-585" href="/akn/se/act/1995/1995-585" showAs="Lag (1995:585) om ändring i lagen (1994:2079) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1996-1396" href="/akn/se/act/1996/1996-1396" showAs="Lag (1996:1396) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1998-565" href="/akn/se/act/1998/1998-565" showAs="Lag (1998:565) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_1999-1399" href="/akn/se/act/1999/1999-1399" showAs="Lag (1999:1399) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2002-625" href="/akn/se/act/2002/2002-625" showAs="Lag (2002:625) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2006-1529" href="/akn/se/act/2006/2006-1529" showAs="Lag (2006:1529) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2007-392" href="/akn/se/act/2007/2007-392" showAs="Lag (2007:392) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2009-1052" href="/akn/se/act/2009/2009-1052" showAs="Lag (2009:1052 ) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2009-1439" href="/akn/se/act/2009/2009-1439" showAs="Lag (2009:1439) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2010-869" href="/akn/se/act/2010/2010-869" showAs="Lag (2010:869) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2010-1223" href="/akn/se/act/2010/2010-1223" showAs="Lag (2010:1223) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2010-1224" href="/akn/se/act/2010/2010-1224" showAs="Lag (2010:1224) om ändring i lagen (2010:869) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2011-129" href="/akn/se/act/2011/2011-129" showAs="Lag (2011:129) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2012-333" href="/akn/se/act/2012/2012-333" showAs="Lag (2012:333) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2013-950" href="/akn/se/act/2013/2013-950" showAs="Lag (2013:950) om ändring i semesterlagen (1977:480)" />
+    <passiveRef eId="amendment_2014-424" href="/akn/se/act/2014/2014-424" showAs="Lag (2014:424) om ändring i semesterlagen (1977:480)" />
     <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
     <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
     <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
@@ -42,6 +110,9 @@
    </proprietary>
   </meta>
   <body>
+   <hcontainer eId="hcontainer_1" name="crossheading">
+    <heading>Semesterförmåner</heading>
+   </hcontainer>
    <section eId="sec_1">
     <num>1 §</num>
     <paragraph eId="sec_1__para_1">
@@ -73,6 +144,9 @@
      </point>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_2" name="crossheading">
+    <heading>Överenskommelser mellan arbetsgivare och arbetstagare</heading>
+   </hcontainer>
    <section eId="sec_2">
     <num>2 §</num>
     <paragraph eId="sec_2__para_1">
@@ -99,6 +173,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_3" name="crossheading">
+    <heading>Semesterår och intjänandeår</heading>
+   </hcontainer>
    <section eId="sec_3">
     <num>3 §</num>
     <paragraph eId="sec_3__para_1">
@@ -107,6 +184,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_4" name="crossheading">
+    <heading>Semesterledighet och semesterdagar</heading>
+   </hcontainer>
    <section eId="sec_3a">
     <num>3 a §</num>
     <paragraph eId="sec_3a__para_1">
@@ -159,6 +239,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_5" name="crossheading">
+    <heading>Semesterdagar med semesterlön</heading>
+   </hcontainer>
    <section eId="sec_7">
     <num>7 §</num>
     <paragraph eId="sec_7__para_1">
@@ -167,6 +250,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_6" name="crossheading">
+    <heading>Semesterdagar utan semesterlön</heading>
+   </hcontainer>
    <section eId="sec_8">
     <num>8 §</num>
     <paragraph eId="sec_8__para_1">
@@ -185,6 +271,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_7" name="crossheading">
+    <heading>Semesterledighet för arbetstagare som regelbundet arbetar lördag eller söndag</heading>
+   </hcontainer>
    <section eId="sec_9">
     <num>9 §</num>
     <paragraph eId="sec_9__para_1">
@@ -203,6 +292,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_8" name="crossheading">
+    <heading>Semesterledighetens förläggning</heading>
+   </hcontainer>
    <section eId="sec_10">
     <num>10 §</num>
     <paragraph eId="sec_10__para_1">
@@ -258,6 +350,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_9" name="crossheading">
+    <heading>Semesterledighet vid permittering eller korttidsarbete</heading>
+   </hcontainer>
    <section eId="sec_13">
     <num>13 §</num>
     <paragraph eId="sec_13__para_1">
@@ -276,6 +371,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_10" name="crossheading">
+    <heading>Semesterledighet i samband med uppsägning och sjukdom m.m.</heading>
+   </hcontainer>
    <section eId="sec_14">
     <num>14 §</num>
     <paragraph eId="sec_14__para_1">
@@ -302,6 +400,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_11" name="crossheading">
+    <heading>Beräkning av semesterlön</heading>
+   </hcontainer>
    <section eId="sec_16">
     <num>16 §</num>
     <paragraph eId="sec_16__para_1">
@@ -350,6 +451,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_12" name="crossheading">
+    <heading>Semesterlön enligt sammalöneregeln</heading>
+   </hcontainer>
    <section eId="sec_16a">
     <num>16 a §</num>
     <paragraph eId="sec_16a__para_1">
@@ -368,6 +472,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_13" name="crossheading">
+    <heading>Semesterlön enligt procentregeln</heading>
+   </hcontainer>
    <section eId="sec_16b">
     <num>16 b §</num>
     <paragraph eId="sec_16b__para_1">
@@ -404,6 +511,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_14" name="crossheading">
+    <heading>Semesterlönegrundande frånvaro</heading>
+   </hcontainer>
    <section eId="sec_17">
     <num>17 §</num>
     <paragraph eId="sec_17__para_1">
@@ -499,6 +609,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_15" name="crossheading">
+    <heading>Rätt att spara semesterledighet</heading>
+   </hcontainer>
    <section eId="sec_18">
     <num>18 §</num>
     <paragraph eId="sec_18__para_1">
@@ -535,6 +648,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_16" name="crossheading">
+    <heading>Förläggning av sparade semesterdagar</heading>
+   </hcontainer>
    <section eId="sec_20">
     <num>20 §</num>
     <paragraph eId="sec_20__para_1">
@@ -556,6 +672,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_17" name="crossheading">
+    <heading>Semesterlön för sparade semesterdagar</heading>
+   </hcontainer>
    <section eId="sec_22">
     <num>22 §</num>
     <paragraph eId="sec_22__para_1">
@@ -570,6 +689,9 @@
      <p>Har upphävts genom lag (2009:1439).</p>
     </content>
    </section>
+   <hcontainer eId="hcontainer_18" name="crossheading">
+    <heading>Särskilda bestämmelser om semesterlön</heading>
+   </hcontainer>
    <section eId="sec_24">
     <num>24 §</num>
     <paragraph eId="sec_24__para_1">
@@ -586,6 +708,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_19" name="crossheading">
+    <heading>Utbetalning av semesterlön</heading>
+   </hcontainer>
    <section eId="sec_26">
     <num>26 §</num>
     <paragraph eId="sec_26__para_1">
@@ -599,6 +724,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_20" name="crossheading">
+    <heading>Semesterlön för semester som inte har kunnat läggas ut</heading>
+   </hcontainer>
    <section eId="sec_26a">
     <num>26 a §</num>
     <paragraph eId="sec_26a__para_1">
@@ -613,6 +741,9 @@
      <p>Har upphävts genom lag (2009:1439).</p>
     </content>
    </section>
+   <hcontainer eId="hcontainer_21" name="crossheading">
+    <heading>Semesterersättning</heading>
+   </hcontainer>
    <section eId="sec_28">
     <num>28 §</num>
     <paragraph eId="sec_28__para_1">
@@ -682,6 +813,9 @@
      </point>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_22" name="crossheading">
+    <heading>Utbetalning av semesterersättning</heading>
+   </hcontainer>
    <section eId="sec_30">
     <num>30 §</num>
     <paragraph eId="sec_30__para_1">
@@ -695,6 +829,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_23" name="crossheading">
+    <heading>Okontrollerade arbetstagare</heading>
+   </hcontainer>
    <section eId="sec_30a">
     <num>30 a §</num>
     <paragraph eId="sec_30a__para_1">
@@ -703,6 +840,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_24" name="crossheading">
+    <heading>Ny anställning i anslutning till en tidigare anställning</heading>
+   </hcontainer>
    <section eId="sec_30b">
     <num>30 b §</num>
     <paragraph eId="sec_30b__para_1">
@@ -734,6 +874,9 @@
      </point>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_25" name="crossheading">
+    <heading>Övergång till ny arbetsgivare</heading>
+   </hcontainer>
    <section eId="sec_31">
     <num>31 §</num>
     <paragraph eId="sec_31__para_1">
@@ -757,6 +900,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_26" name="crossheading">
+    <heading>Skadestånd</heading>
+   </hcontainer>
    <section eId="sec_32">
     <num>32 §</num>
     <paragraph eId="sec_32__para_1">
@@ -775,6 +921,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_27" name="crossheading">
+    <heading>Preskription</heading>
+   </hcontainer>
    <section eId="sec_33">
     <num>33 §</num>
     <paragraph eId="sec_33__para_1">
@@ -783,6 +932,9 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="hcontainer_28" name="crossheading">
+    <heading>Rättegång</heading>
+   </hcontainer>
    <section eId="sec_34">
     <num>34 §</num>
     <paragraph eId="sec_34__para_1">
@@ -791,6 +943,124 @@
      </content>
     </paragraph>
    </section>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__1985-86">
+     <num>1985:86</num>
+     <paragraph eId="transitional__1985-86__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 1 juli 1985. Den nya bestämmelsen om semesterlönegrundande frånvaro i samband med havandeskapspenning tillämpas endast på frånvaro som har inträffat efter ikraftträdandet.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1988-1468">
+     <num>1988:1468</num>
+     <paragraph eId="transitional__1988-1468__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 juli 1989.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1988-1468__para_2">
+      <content>
+       <p>2. Äldre bestämmelser skall gälla i fråga om ersättning enligt lagen (1956:293) om ersättning åt smittbärare. Lag (1989:339).</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1990-102">
+     <num>1990:102</num>
+     <paragraph eId="transitional__1990-102__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 april 1990. Semesterledighet enligt den nya lagen utgår dock först under semesteråret den 1 april 1991 - den 31 mars 1992, om ej annat överenskommes.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1990-102__para_2">
+      <content>
+       <p>2. Kollektivavtal eller annat avtal, som har träffats med utgångspunkt i äldre lag och innefattar sämre förmåner än som följer av den nya lagen, är i sådan del utan verkan.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1992-1329">
+     <num>1992:1329</num>
+     <paragraph eId="transitional__1992-1329__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 1 april 1993. Såvitt avser semesterledighet tillämpas den nya lagen dock först under semesteråret den 1 april 1994--den 31 mars 1995.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1993-334">
+     <num>1993:334</num>
+     <paragraph eId="transitional__1993-334__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 1 juni 1993. De nya bestämmelserna tillämpas vid beräkning av semesterlön för tid från och med den 1 april 1993.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1993-334__para_2">
+      <content>
+       <p>Semesterlön som intjänats före ikraftträdandet skall dock inte minskas.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1994-1688">
+     <num>1994:1688</num>
+     <paragraph eId="transitional__1994-1688__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 1 januari 1995. Lagen skall dock inte tillämpas beträffande en övergång av ett företag, en verksamhet eller en del av en verksamhet som inträffat före ikraftträdandet.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1999-1399">
+     <num>1999:1399</num>
+     <paragraph eId="transitional__1999-1399__para_1">
+      <content>
+       <p>Denna lag träder i kraft den 1 juli 2001. Den äldre lydelsen gäller fortfarande i fråga om studiestöd som beviljats enligt den upphävda studiestödslagen (1973:349) eller enligt övergångsbestämmelserna till studiestödslagen (1999:1395).</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2002-625">
+     <num>2002:625</num>
+     <paragraph eId="transitional__2002-625__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 januari 2003.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2002-625__para_2">
+      <content>
+       <p>2. Äldre bestämmelser gäller fortfarande för särskilt utbildningsbidrag som avser tid före ikraftträdandet.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2006-1529">
+     <num>2006:1529</num>
+     <paragraph eId="transitional__2006-1529__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 januari 2007.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2006-1529__para_2">
+      <content>
+       <p>2. Äldre bestämmelser gäller fortfarande i fråga om rekryteringsbidrag som har lämnats enligt den upphävda lagen (2002:624) om rekryteringsbidrag till vuxenstuderande.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2009-1439">
+     <num>2009:1439</num>
+     <paragraph eId="transitional__2009-1439__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 april 2010.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2009-1439__para_2">
+      <content>
+       <p>2. De nya bestämmelserna i 17 § tillämpas första gången på frånvaroperioder som påbörjas efter ikraftträdandet. När det gäller den som vid lagens ikraftträdande på deltid är frånvarande från arbetet på grund av sjukdom eller arbetsskada, ska de nya bestämmelserna tillämpas redan från ikraftträdandet.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2009-1439__para_3">
+      <content>
+       <p>Lag (2011:129).</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
   </body>
  </act>
 </akomaNtoso>

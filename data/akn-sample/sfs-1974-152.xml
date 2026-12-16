@@ -30,7 +30,97 @@
      <FRBRauthor href="#lean-swedish-law" />
     </FRBRManifestation>
    </identification>
+   <lifecycle source="#lean-swedish-law">
+    <eventRef eId="evt_issued" date="1974-02-28" source="#original" type="generation" />
+    <eventRef eId="evt_1985-862" date="1986-01-01" source="#amendment_1985-862" type="amendment" />
+    <eventRef eId="evt_1985-863" date="1986-01-01" source="#amendment_1985-863" type="amendment" />
+    <eventRef eId="evt_1985-864" date="1986-01-01" source="#amendment_1985-864" type="amendment" />
+    <eventRef eId="evt_1985-865" date="1986-01-01" source="#amendment_1985-865" type="amendment" />
+    <eventRef eId="evt_1985-866" date="1986-01-01" source="#amendment_1985-866" type="amendment" />
+    <eventRef eId="evt_1988-1437" date="1989-01-01" source="#amendment_1988-1437" type="amendment" />
+    <eventRef eId="evt_1988-1438" date="1989-01-01" source="#amendment_1988-1438" type="amendment" />
+    <eventRef eId="evt_1988-1439" date="1989-01-01" source="#amendment_1988-1439" type="amendment" />
+    <eventRef eId="evt_1988-1440" date="1989-01-01" source="#amendment_1988-1440" type="amendment" />
+    <eventRef eId="evt_1988-1441" date="1989-01-01" source="#amendment_1988-1441" type="amendment" />
+    <eventRef eId="evt_1988-1442" date="1989-01-01" source="#amendment_1988-1442" type="amendment" />
+    <eventRef eId="evt_1988-1443" date="1989-01-01" source="#amendment_1988-1443" type="amendment" />
+    <eventRef eId="evt_1988-1444" date="1989-01-01" source="#amendment_1988-1444" type="amendment" />
+    <eventRef eId="evt_1991-1471" date="1992-01-01" source="#amendment_1991-1471" type="amendment" />
+    <eventRef eId="evt_1991-1501" date="1992-01-01" source="#amendment_1991-1501" type="amendment" />
+    <eventRef eId="evt_1991-1502" date="1992-01-01" source="#amendment_1991-1502" type="amendment" />
+    <eventRef eId="evt_1991-1503" date="1992-01-01" source="#amendment_1991-1503" type="amendment" />
+    <eventRef eId="evt_1994-1375" date="1994-12-01" source="#amendment_1994-1375" type="amendment" />
+    <eventRef eId="evt_1994-1468" date="1995-01-01" source="#amendment_1994-1468" type="amendment" />
+    <eventRef eId="evt_1994-1469" date="1995-01-01" source="#amendment_1994-1469" type="amendment" />
+    <eventRef eId="evt_1994-1470" date="1995-01-01" source="#amendment_1994-1470" type="amendment" />
+    <eventRef eId="evt_1994-1480" date="1995-01-01" source="#amendment_1994-1480" type="amendment" />
+    <eventRef eId="evt_1994-1481" date="1995-01-01" source="#amendment_1994-1481" type="amendment" />
+    <eventRef eId="evt_1994-1483" date="1995-01-01" source="#amendment_1994-1483" type="amendment" />
+    <eventRef eId="evt_1998-1402" date="1999-01-01" source="#amendment_1998-1402" type="amendment" />
+    <eventRef eId="evt_1998-1435" date="1999-01-01" source="#amendment_1998-1435" type="amendment" />
+    <eventRef eId="evt_1998-1437" date="1999-01-01" source="#amendment_1998-1437" type="amendment" />
+    <eventRef eId="evt_1998-1700" date="2000-01-01" source="#amendment_1998-1700" type="amendment" />
+    <eventRef eId="evt_2002-902" date="2003-01-01" source="#amendment_2002-902" type="amendment" />
+    <eventRef eId="evt_2002-903" date="2003-01-01" source="#amendment_2002-903" type="amendment" />
+    <eventRef eId="evt_2002-904" date="2003-01-01" source="#amendment_2002-904" type="amendment" />
+    <eventRef eId="evt_2002-905" date="2003-07-01" source="#amendment_2002-905" type="amendment" />
+    <eventRef eId="evt_2010-1408" date="2011-01-01" source="#amendment_2010-1408" type="amendment" />
+    <eventRef eId="evt_2014-1385" date="2015-01-01" source="#amendment_2014-1385" type="amendment" />
+    <eventRef eId="evt_2018-1903" date="2019-01-01" source="#amendment_2018-1903" type="amendment" />
+    <eventRef eId="evt_2022-1529" date="2023-01-01" source="#amendment_2022-1529" type="amendment" />
+    <eventRef eId="evt_2022-1565" date="2023-01-01" source="#amendment_2022-1565" type="amendment" />
+    <eventRef eId="evt_2022-1566" date="2023-01-01" source="#amendment_2022-1566" type="amendment" />
+    <eventRef eId="evt_2022-1600" date="2023-01-01" source="#amendment_2022-1600" type="amendment" />
+   </lifecycle>
    <references source="#lean-swedish-law">
+    <original eId="original" href="/akn/se/act/1974-02-28/1974-152/swe@1974-02-28" showAs="Kungörelse (1974:152) om beslutad ny regeringsform" />
+    <passiveRef eId="amendment_1976-870" href="/akn/se/act/1976/1976-870" showAs="Lag (1976:870) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1976-871" href="/akn/se/act/1976/1976-871" showAs="Lag (1976:871) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1979-932" href="/akn/se/act/1979/1979-932" showAs="Lag (1979:932) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1979-933" href="/akn/se/act/1979/1979-933" showAs="Lag (1979:933) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1982-937" href="/akn/se/act/1982/1982-937" showAs="Lag (1982:937) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1982-940" href="/akn/se/act/1982/1982-940" showAs="Lag (1982:940) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1985-862" href="/akn/se/act/1985/1985-862" showAs="Lag (1985:862) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1985-863" href="/akn/se/act/1985/1985-863" showAs="Lag (1985:863) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1985-864" href="/akn/se/act/1985/1985-864" showAs="Lag (1985:864) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1985-865" href="/akn/se/act/1985/1985-865" showAs="Lag (1985:865) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1985-866" href="/akn/se/act/1985/1985-866" showAs="Lag (1985:866) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1437" href="/akn/se/act/1988/1988-1437" showAs="Lag (1988:1437) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1438" href="/akn/se/act/1988/1988-1438" showAs="Lag (1988:1438) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1439" href="/akn/se/act/1988/1988-1439" showAs="Lag (1988:1439) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1440" href="/akn/se/act/1988/1988-1440" showAs="Lag (1988:1440) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1441" href="/akn/se/act/1988/1988-1441" showAs="Lag (1988:1441) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1442" href="/akn/se/act/1988/1988-1442" showAs="Lag (1988:1442) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1443" href="/akn/se/act/1988/1988-1443" showAs="Lag (1988:1443) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1988-1444" href="/akn/se/act/1988/1988-1444" showAs="Lag (1988:1444) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1991-1471" href="/akn/se/act/1991/1991-1471" showAs="Lag (1991:1471) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1991-1501" href="/akn/se/act/1991/1991-1501" showAs="Lag (1991:1501) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1991-1502" href="/akn/se/act/1991/1991-1502" showAs="Lag (1991:1502) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1991-1503" href="/akn/se/act/1991/1991-1503" showAs="Lag (1991:1503) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1375" href="/akn/se/act/1994/1994-1375" showAs="Lag (1994:1375) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1468" href="/akn/se/act/1994/1994-1468" showAs="Lag (1994:1468) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1469" href="/akn/se/act/1994/1994-1469" showAs="Lag (1994:1469) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1470" href="/akn/se/act/1994/1994-1470" showAs="Lag (1994:1470) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1480" href="/akn/se/act/1994/1994-1480" showAs="Lag (1994:1480) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1481" href="/akn/se/act/1994/1994-1481" showAs="Lag (1994:1481) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1994-1483" href="/akn/se/act/1994/1994-1483" showAs="Lag (1994:1483) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1998-1402" href="/akn/se/act/1998/1998-1402" showAs="Lag (1998:1402) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1998-1435" href="/akn/se/act/1998/1998-1435" showAs="Lag (1998:1435) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1998-1437" href="/akn/se/act/1998/1998-1437" showAs="Lag (1998:1437) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_1998-1700" href="/akn/se/act/1998/1998-1700" showAs="Lag (1998:1700) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2002-902" href="/akn/se/act/2002/2002-902" showAs="Lag (2002:902) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2002-903" href="/akn/se/act/2002/2002-903" showAs="Lag (2002:903) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2002-904" href="/akn/se/act/2002/2002-904" showAs="Lag (2002:904) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2002-905" href="/akn/se/act/2002/2002-905" showAs="Lag (2002:905) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2003-593" href="/akn/se/act/2003/2003-593" showAs="Regeringsform (1974:152) (2003:593)" />
+    <passiveRef eId="amendment_2010-1408" href="/akn/se/act/2010/2010-1408" showAs="Lag (2010:1408) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2011-109" href="/akn/se/act/2011/2011-109" showAs="Regeringsform (1974:152) (2011:109)" />
+    <passiveRef eId="amendment_2014-1385" href="/akn/se/act/2014/2014-1385" showAs="Lag (2014:1385) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2018-1903" href="/akn/se/act/2018/2018-1903" showAs="Lag (2018:1903) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2022-1529" href="/akn/se/act/2022/2022-1529" showAs="Lag (2022:1529) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2022-1565" href="/akn/se/act/2022/2022-1565" showAs="Lag (2022:1565) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2022-1566" href="/akn/se/act/2022/2022-1566" showAs="Lag (2022:1566) om ändring i regeringsformen" />
+    <passiveRef eId="amendment_2022-1600" href="/akn/se/act/2022/2022-1600" showAs="Lag (2022:1600) om ändring i regeringsformen" />
     <TLCOrganization eId="sfs" href="/ontology/organization/se/sfs" showAs="Svensk författningssamling" />
     <TLCOrganization eId="rkrattsbaser" href="/ontology/organization/se/rkrattsbaser" showAs="Regeringskansliets rättsdatabaser (SFST), via lexifina/sweden-law" />
     <TLCOrganization eId="lean-swedish-law" href="/ontology/organization/lean-swedish-law" showAs="lean-swedish-law (tools/export_akn.py)" />
@@ -44,6 +134,7 @@
   <body>
    <chapter eId="chp_1">
     <num>1 kap.</num>
+    <heading>Statsskickets grunder</heading>
     <section eId="chp_1__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_1__sec_1__para_1">
@@ -167,6 +258,10 @@
    </chapter>
    <chapter eId="chp_2">
     <num>2 kap.</num>
+    <heading>Grundläggande fri- och rättigheter</heading>
+    <hcontainer eId="chp_2__hcontainer_1" name="crossheading">
+     <heading>Opinionsfriheter</heading>
+    </hcontainer>
     <section eId="chp_2__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_2__sec_1__para_1">
@@ -237,6 +332,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_2" name="crossheading">
+     <heading>Kroppslig integritet och rörelsefrihet</heading>
+    </hcontainer>
     <section eId="chp_2__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_2__sec_4__para_1">
@@ -287,6 +385,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_3" name="crossheading">
+     <heading>Rättssäkerhet</heading>
+    </hcontainer>
     <section eId="chp_2__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_2__sec_9__para_1">
@@ -331,6 +432,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_4" name="crossheading">
+     <heading>Skydd mot diskriminering</heading>
+    </hcontainer>
     <section eId="chp_2__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_2__sec_12__para_1">
@@ -347,6 +451,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_5" name="crossheading">
+     <heading>Stridsåtgärder på arbetsmarknaden</heading>
+    </hcontainer>
     <section eId="chp_2__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_2__sec_14__para_1">
@@ -355,6 +462,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_6" name="crossheading">
+     <heading>Egendomsskydd och allemansrätt</heading>
+    </hcontainer>
     <section eId="chp_2__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_2__sec_15__para_1">
@@ -378,6 +488,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_7" name="crossheading">
+     <heading>Upphovsrätt</heading>
+    </hcontainer>
     <section eId="chp_2__sec_16">
      <num>16 §</num>
      <paragraph eId="chp_2__sec_16__para_1">
@@ -386,6 +499,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_8" name="crossheading">
+     <heading>Näringsfrihet</heading>
+    </hcontainer>
     <section eId="chp_2__sec_17">
      <num>17 §</num>
      <paragraph eId="chp_2__sec_17__para_1">
@@ -399,6 +515,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_9" name="crossheading">
+     <heading>Utbildning och forskning</heading>
+    </hcontainer>
     <section eId="chp_2__sec_18">
      <num>18 §</num>
      <paragraph eId="chp_2__sec_18__para_1">
@@ -412,6 +531,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_10" name="crossheading">
+     <heading>Europakonventionen</heading>
+    </hcontainer>
     <section eId="chp_2__sec_19">
      <num>19 §</num>
      <paragraph eId="chp_2__sec_19__para_1">
@@ -420,6 +542,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_2__hcontainer_11" name="crossheading">
+     <heading>Förutsättningar för begränsningar av fri- och rättigheter</heading>
+    </hcontainer>
     <section eId="chp_2__sec_20">
      <num>20 §</num>
      <paragraph eId="chp_2__sec_20__para_1">
@@ -608,6 +733,10 @@
    </chapter>
    <chapter eId="chp_3">
     <num>3 kap.</num>
+    <heading>Riksdagen</heading>
+    <hcontainer eId="chp_3__hcontainer_1" name="crossheading">
+     <heading>Riksdagens bildande och sammansättning</heading>
+    </hcontainer>
     <section eId="chp_3__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_3__sec_1__para_1">
@@ -629,6 +758,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_2" name="crossheading">
+     <heading>Ordinarie val</heading>
+    </hcontainer>
     <section eId="chp_3__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_3__sec_3__para_1">
@@ -637,6 +769,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_3" name="crossheading">
+     <heading>Rösträtt och valbarhet</heading>
+    </hcontainer>
     <section eId="chp_3__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_3__sec_4__para_1">
@@ -655,6 +790,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_4" name="crossheading">
+     <heading>Valkretsar</heading>
+    </hcontainer>
     <section eId="chp_3__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_3__sec_5__para_1">
@@ -663,6 +801,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_5" name="crossheading">
+     <heading>Mandatfördelningen mellan valkretsarna</heading>
+    </hcontainer>
     <section eId="chp_3__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_3__sec_6__para_1">
@@ -676,6 +817,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_6" name="crossheading">
+     <heading>Mandatfördelningen mellan partierna</heading>
+    </hcontainer>
     <section eId="chp_3__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_3__sec_7__para_1">
@@ -720,6 +864,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_7" name="crossheading">
+     <heading>Valperiod</heading>
+    </hcontainer>
     <section eId="chp_3__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_3__sec_10__para_1">
@@ -733,6 +880,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_8" name="crossheading">
+     <heading>Extra val</heading>
+    </hcontainer>
     <section eId="chp_3__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_3__sec_11__para_1">
@@ -751,6 +901,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_9" name="crossheading">
+     <heading>Överklagande av val</heading>
+    </hcontainer>
     <section eId="chp_3__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_3__sec_12__para_1">
@@ -769,6 +922,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_3__hcontainer_10" name="crossheading">
+     <heading>Ytterligare bestämmelser</heading>
+    </hcontainer>
     <section eId="chp_3__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_3__sec_13__para_1">
@@ -780,6 +936,10 @@
    </chapter>
    <chapter eId="chp_4">
     <num>4 kap.</num>
+    <heading>Riksdagsarbetet</heading>
+    <hcontainer eId="chp_4__hcontainer_1" name="crossheading">
+     <heading>Riksmöte</heading>
+    </hcontainer>
     <section eId="chp_4__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_4__sec_1__para_1">
@@ -788,6 +948,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_2" name="crossheading">
+     <heading>Talmannen</heading>
+    </hcontainer>
     <section eId="chp_4__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_4__sec_2__para_1">
@@ -796,6 +959,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_3" name="crossheading">
+     <heading>Utskotten</heading>
+    </hcontainer>
     <section eId="chp_4__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_4__sec_3__para_1">
@@ -804,6 +970,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_4" name="crossheading">
+     <heading>Rätten att väcka förslag</heading>
+    </hcontainer>
     <section eId="chp_4__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_4__sec_4__para_1">
@@ -812,6 +981,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_5" name="crossheading">
+     <heading>Ärendenas beredning</heading>
+    </hcontainer>
     <section eId="chp_4__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_4__sec_5__para_1">
@@ -820,6 +992,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_6" name="crossheading">
+     <heading>Ärendenas avgörande</heading>
+    </hcontainer>
     <section eId="chp_4__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_4__sec_6__para_1">
@@ -841,6 +1016,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_7" name="crossheading">
+     <heading>Uppföljning och utvärdering</heading>
+    </hcontainer>
     <section eId="chp_4__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_4__sec_8__para_1">
@@ -849,6 +1027,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_8" name="crossheading">
+     <heading>Offentlighet i kammaren</heading>
+    </hcontainer>
     <section eId="chp_4__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_4__sec_9__para_1">
@@ -862,6 +1043,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_9" name="crossheading">
+     <heading>Ledamöternas ställning</heading>
+    </hcontainer>
     <section eId="chp_4__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_4__sec_10__para_1">
@@ -919,6 +1103,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_4__hcontainer_10" name="crossheading">
+     <heading>Ytterligare bestämmelser</heading>
+    </hcontainer>
     <section eId="chp_4__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_4__sec_14__para_1">
@@ -930,6 +1117,7 @@
    </chapter>
    <chapter eId="chp_5">
     <num>5 kap.</num>
+    <heading>Statschefen</heading>
     <section eId="chp_5__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_5__sec_1__para_1">
@@ -1012,6 +1200,10 @@
    </chapter>
    <chapter eId="chp_6">
     <num>6 kap.</num>
+    <heading>Regeringen</heading>
+    <hcontainer eId="chp_6__hcontainer_1" name="crossheading">
+     <heading>Regeringens sammansättning</heading>
+    </hcontainer>
     <section eId="chp_6__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_6__sec_1__para_1">
@@ -1038,6 +1230,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_2" name="crossheading">
+     <heading>Statsministeromröstning efter val</heading>
+    </hcontainer>
     <section eId="chp_6__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_6__sec_3__para_1">
@@ -1051,6 +1246,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_3" name="crossheading">
+     <heading>Regeringsbildningen</heading>
+    </hcontainer>
     <section eId="chp_6__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_6__sec_4__para_1">
@@ -1085,6 +1283,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_4" name="crossheading">
+     <heading>Entledigande av statsministern eller annat statsråd</heading>
+    </hcontainer>
     <section eId="chp_6__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_6__sec_7__para_1">
@@ -1114,6 +1315,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_5" name="crossheading">
+     <heading>Ställföreträdare för statsministern</heading>
+    </hcontainer>
     <section eId="chp_6__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_6__sec_10__para_1">
@@ -1122,6 +1326,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_6" name="crossheading">
+     <heading>Övergångsregering</heading>
+    </hcontainer>
     <section eId="chp_6__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_6__sec_11__para_1">
@@ -1130,6 +1337,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_6__hcontainer_7" name="crossheading">
+     <heading>Förhinder för talmannen</heading>
+    </hcontainer>
     <section eId="chp_6__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_6__sec_12__para_1">
@@ -1141,6 +1351,10 @@
    </chapter>
    <chapter eId="chp_7">
     <num>7 kap.</num>
+    <heading>Regeringsarbetet</heading>
+    <hcontainer eId="chp_7__hcontainer_1" name="crossheading">
+     <heading>Regeringskansliet och dess uppgifter</heading>
+    </hcontainer>
     <section eId="chp_7__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_7__sec_1__para_1">
@@ -1149,6 +1363,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_7__hcontainer_2" name="crossheading">
+     <heading>Ärendenas beredning</heading>
+    </hcontainer>
     <section eId="chp_7__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_7__sec_2__para_1">
@@ -1186,6 +1403,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_7__hcontainer_3" name="crossheading">
+     <heading>Protokoll och skiljaktig mening</heading>
+    </hcontainer>
     <section eId="chp_7__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_7__sec_6__para_1">
@@ -1210,6 +1430,7 @@
    </chapter>
    <chapter eId="chp_8">
     <num>8 kap.</num>
+    <heading>Lagar och andra föreskrifter</heading>
     <section eId="chp_8__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_8__sec_1__para_1">
@@ -1223,6 +1444,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_1" name="crossheading">
+     <heading>Föreskrifter som meddelas genom lag</heading>
+    </hcontainer>
     <section eId="chp_8__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_8__sec_2__para_1">
@@ -1272,6 +1496,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_2" name="crossheading">
+     <heading>Föreskrifter som meddelas av regeringen</heading>
+    </hcontainer>
     <section eId="chp_8__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_8__sec_3__para_1">
@@ -1378,6 +1605,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_3" name="crossheading">
+     <heading>Föreskrifter som meddelas av andra än riksdagen och regeringen</heading>
+    </hcontainer>
     <section eId="chp_8__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_8__sec_9__para_1">
@@ -1435,6 +1665,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_4" name="crossheading">
+     <heading>Stiftande av grundlag och riksdagsordningen</heading>
+    </hcontainer>
     <section eId="chp_8__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_8__sec_14__para_1">
@@ -1482,6 +1715,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_5" name="crossheading">
+     <heading>Ändring och upphävande av lag</heading>
+    </hcontainer>
     <section eId="chp_8__sec_18">
      <num>18 §</num>
      <paragraph eId="chp_8__sec_18__para_1">
@@ -1495,6 +1731,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_6" name="crossheading">
+     <heading>Utfärdande och kungörande av föreskrifter</heading>
+    </hcontainer>
     <section eId="chp_8__sec_19">
      <num>19 §</num>
      <paragraph eId="chp_8__sec_19__para_1">
@@ -1508,6 +1747,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_8__hcontainer_7" name="crossheading">
+     <heading>Lagrådet</heading>
+    </hcontainer>
     <section eId="chp_8__sec_20">
      <num>20 §</num>
      <paragraph eId="chp_8__sec_20__para_1">
@@ -1617,6 +1859,10 @@
    </chapter>
    <chapter eId="chp_9">
     <num>9 kap.</num>
+    <heading>Finansmakten</heading>
+    <hcontainer eId="chp_9__hcontainer_1" name="crossheading">
+     <heading>Beslut om statens inkomster och utgifter</heading>
+    </hcontainer>
     <section eId="chp_9__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_9__sec_1__para_1">
@@ -1625,6 +1871,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_2" name="crossheading">
+     <heading>Förslag till budget</heading>
+    </hcontainer>
     <section eId="chp_9__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_9__sec_2__para_1">
@@ -1633,6 +1882,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_3" name="crossheading">
+     <heading>Beslut om budget</heading>
+    </hcontainer>
     <section eId="chp_9__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_9__sec_3__para_1">
@@ -1672,6 +1924,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_4" name="crossheading">
+     <heading>Riktlinjebeslut</heading>
+    </hcontainer>
     <section eId="chp_9__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_9__sec_6__para_1">
@@ -1680,6 +1935,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_5" name="crossheading">
+     <heading>Användning av anslag och inkomster</heading>
+    </hcontainer>
     <section eId="chp_9__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_9__sec_7__para_1">
@@ -1688,6 +1946,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_6" name="crossheading">
+     <heading>Statens tillgångar och åtaganden</heading>
+    </hcontainer>
     <section eId="chp_9__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_9__sec_8__para_1">
@@ -1709,6 +1970,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_7" name="crossheading">
+     <heading>Årsredovisning för staten</heading>
+    </hcontainer>
     <section eId="chp_9__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_9__sec_10__para_1">
@@ -1717,6 +1981,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_8" name="crossheading">
+     <heading>Ytterligare bestämmelser om budgeten</heading>
+    </hcontainer>
     <section eId="chp_9__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_9__sec_11__para_1">
@@ -1725,6 +1992,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_9" name="crossheading">
+     <heading>Valutapolitiken</heading>
+    </hcontainer>
     <section eId="chp_9__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_9__sec_12__para_1">
@@ -1733,6 +2003,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_9__hcontainer_10" name="crossheading">
+     <heading>Riksbanken</heading>
+    </hcontainer>
     <section eId="chp_9__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_9__sec_13__para_1">
@@ -1808,6 +2081,10 @@
    </chapter>
    <chapter eId="chp_10">
     <num>10 kap.</num>
+    <heading>Internationella förhållanden</heading>
+    <hcontainer eId="chp_10__hcontainer_1" name="crossheading">
+     <heading>Regeringens behörighet att ingå internationella överenskommelser</heading>
+    </hcontainer>
     <section eId="chp_10__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_10__sec_1__para_1">
@@ -1824,6 +2101,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_2" name="crossheading">
+     <heading>Riksdagens godkännande av internationella överenskommelser</heading>
+    </hcontainer>
     <section eId="chp_10__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_10__sec_3__para_1">
@@ -1862,6 +2142,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_3" name="crossheading">
+     <heading>Andra internationella förpliktelser samt uppsägning</heading>
+    </hcontainer>
     <section eId="chp_10__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_10__sec_5__para_1">
@@ -1870,6 +2153,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_4" name="crossheading">
+     <heading>Överlåtelse av beslutanderätt inom EU-samarbetet</heading>
+    </hcontainer>
     <section eId="chp_10__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_10__sec_6__para_1">
@@ -1883,6 +2169,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_5" name="crossheading">
+     <heading>Överlåtelse av beslutanderätt utanför EU-samarbetet</heading>
+    </hcontainer>
     <section eId="chp_10__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_10__sec_7__para_1">
@@ -1914,6 +2203,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_6" name="crossheading">
+     <heading>Framtida ändringar i internationella överenskommelser</heading>
+    </hcontainer>
     <section eId="chp_10__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_10__sec_9__para_1">
@@ -1922,6 +2214,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_7" name="crossheading">
+     <heading>Riksdagens rätt till information och samråd om EU-samarbetet</heading>
+    </hcontainer>
     <section eId="chp_10__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_10__sec_10__para_1">
@@ -1930,6 +2225,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_8" name="crossheading">
+     <heading>Utrikesnämnden</heading>
+    </hcontainer>
     <section eId="chp_10__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_10__sec_11__para_1">
@@ -1956,6 +2254,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_9" name="crossheading">
+     <heading>Statliga myndigheters underrättelseskyldighet</heading>
+    </hcontainer>
     <section eId="chp_10__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_10__sec_13__para_1">
@@ -1964,6 +2265,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_10__hcontainer_10" name="crossheading">
+     <heading>Mellanfolkliga brottmålsdomstolar</heading>
+    </hcontainer>
     <section eId="chp_10__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_10__sec_14__para_1">
@@ -1975,6 +2279,10 @@
    </chapter>
    <chapter eId="chp_11">
     <num>11 kap.</num>
+    <heading>Rättskipningen</heading>
+    <hcontainer eId="chp_11__hcontainer_1" name="crossheading">
+     <heading>Domstolarna</heading>
+    </hcontainer>
     <section eId="chp_11__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_11__sec_1__para_1">
@@ -2001,6 +2309,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_2" name="crossheading">
+     <heading>Rättskipningens självständighet</heading>
+    </hcontainer>
     <section eId="chp_11__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_11__sec_3__para_1">
@@ -2025,6 +2336,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_3" name="crossheading">
+     <heading>Utnämningen av ordinarie domare</heading>
+    </hcontainer>
     <section eId="chp_11__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_11__sec_6__para_1">
@@ -2043,6 +2357,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_4" name="crossheading">
+     <heading>Ordinarie domares rättsställning</heading>
+    </hcontainer>
     <section eId="chp_11__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_11__sec_7__para_1">
@@ -2102,6 +2419,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_5" name="crossheading">
+     <heading>Krav på medborgarskap</heading>
+    </hcontainer>
     <section eId="chp_11__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_11__sec_11__para_1">
@@ -2110,6 +2430,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_6" name="crossheading">
+     <heading>Andra anställda vid domstolarna</heading>
+    </hcontainer>
     <section eId="chp_11__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_11__sec_12__para_1">
@@ -2118,6 +2441,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_7" name="crossheading">
+     <heading>Resning och återställande av försutten tid</heading>
+    </hcontainer>
     <section eId="chp_11__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_11__sec_13__para_1">
@@ -2131,6 +2457,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_11__hcontainer_8" name="crossheading">
+     <heading>Lagprövning</heading>
+    </hcontainer>
     <section eId="chp_11__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_11__sec_14__para_1">
@@ -2147,6 +2476,10 @@
    </chapter>
    <chapter eId="chp_12">
     <num>12 kap.</num>
+    <heading>Förvaltningen</heading>
+    <hcontainer eId="chp_12__hcontainer_1" name="crossheading">
+     <heading>Den statliga förvaltningsorganisationen</heading>
+    </hcontainer>
     <section eId="chp_12__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_12__sec_1__para_1">
@@ -2155,6 +2488,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_2" name="crossheading">
+     <heading>Förvaltningens självständighet</heading>
+    </hcontainer>
     <section eId="chp_12__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_12__sec_2__para_1">
@@ -2171,6 +2507,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_3" name="crossheading">
+     <heading>Överlämnande av förvaltningsuppgifter</heading>
+    </hcontainer>
     <section eId="chp_12__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_12__sec_4__para_1">
@@ -2184,6 +2523,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_4" name="crossheading">
+     <heading>Särskilda bestämmelser om statligt anställda</heading>
+    </hcontainer>
     <section eId="chp_12__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_12__sec_5__para_1">
@@ -2213,6 +2555,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_5" name="crossheading">
+     <heading>Dispens och nåd</heading>
+    </hcontainer>
     <section eId="chp_12__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_12__sec_8__para_1">
@@ -2234,6 +2579,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_12__hcontainer_6" name="crossheading">
+     <heading>Lagprövning</heading>
+    </hcontainer>
     <section eId="chp_12__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_12__sec_10__para_1">
@@ -2250,6 +2598,10 @@
    </chapter>
    <chapter eId="chp_13">
     <num>13 kap.</num>
+    <heading>Kontrollmakten</heading>
+    <hcontainer eId="chp_13__hcontainer_1" name="crossheading">
+     <heading>Konstitutionsutskottets granskning</heading>
+    </hcontainer>
     <section eId="chp_13__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_13__sec_1__para_1">
@@ -2271,6 +2623,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_2" name="crossheading">
+     <heading>Åtal mot statsråd</heading>
+    </hcontainer>
     <section eId="chp_13__sec_3">
      <num>3 §</num>
      <paragraph eId="chp_13__sec_3__para_1">
@@ -2279,6 +2634,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_3" name="crossheading">
+     <heading>Misstroendeförklaring</heading>
+    </hcontainer>
     <section eId="chp_13__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_13__sec_4__para_1">
@@ -2297,6 +2655,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_4" name="crossheading">
+     <heading>Interpellationer och frågor</heading>
+    </hcontainer>
     <section eId="chp_13__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_13__sec_5__para_1">
@@ -2305,6 +2666,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_5" name="crossheading">
+     <heading>Riksdagens ombudsmän</heading>
+    </hcontainer>
     <section eId="chp_13__sec_6">
      <num>6 §</num>
      <paragraph eId="chp_13__sec_6__para_1">
@@ -2323,6 +2687,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_13__hcontainer_6" name="crossheading">
+     <heading>Riksrevisionen</heading>
+    </hcontainer>
     <section eId="chp_13__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_13__sec_7__para_1">
@@ -2360,6 +2727,7 @@
    </chapter>
    <chapter eId="chp_14">
     <num>14 kap.</num>
+    <heading>Kommunerna</heading>
     <section eId="chp_14__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_14__sec_1__para_1">
@@ -2411,6 +2779,10 @@
    </chapter>
    <chapter eId="chp_15">
     <num>15 kap.</num>
+    <heading>Krig och krigsfara</heading>
+    <hcontainer eId="chp_15__hcontainer_1" name="crossheading">
+     <heading>Inkallande av riksdagen</heading>
+    </hcontainer>
     <section eId="chp_15__sec_1">
      <num>1 §</num>
      <paragraph eId="chp_15__sec_1__para_1">
@@ -2419,6 +2791,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_2" name="crossheading">
+     <heading>Krigsdelegationen</heading>
+    </hcontainer>
     <section eId="chp_15__sec_2">
      <num>2 §</num>
      <paragraph eId="chp_15__sec_2__para_1">
@@ -2455,6 +2830,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_3" name="crossheading">
+     <heading>Regeringsbildning och regeringens arbetsformer</heading>
+    </hcontainer>
     <section eId="chp_15__sec_4">
      <num>4 §</num>
      <paragraph eId="chp_15__sec_4__para_1">
@@ -2463,6 +2841,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_4" name="crossheading">
+     <heading>Regeringens befogenheter</heading>
+    </hcontainer>
     <section eId="chp_15__sec_5">
      <num>5 §</num>
      <paragraph eId="chp_15__sec_5__para_1">
@@ -2489,6 +2870,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_5" name="crossheading">
+     <heading>Begränsningar av fri- och rättigheter</heading>
+    </hcontainer>
     <section eId="chp_15__sec_7">
      <num>7 §</num>
      <paragraph eId="chp_15__sec_7__para_1">
@@ -2497,6 +2881,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_6" name="crossheading">
+     <heading>Befogenheter för andra myndigheter än regeringen</heading>
+    </hcontainer>
     <section eId="chp_15__sec_8">
      <num>8 §</num>
      <paragraph eId="chp_15__sec_8__para_1">
@@ -2505,6 +2892,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_7" name="crossheading">
+     <heading>Förhållanden under ockupation</heading>
+    </hcontainer>
     <section eId="chp_15__sec_9">
      <num>9 §</num>
      <paragraph eId="chp_15__sec_9__para_1">
@@ -2523,6 +2913,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_8" name="crossheading">
+     <heading>Statschefen</heading>
+    </hcontainer>
     <section eId="chp_15__sec_10">
      <num>10 §</num>
      <paragraph eId="chp_15__sec_10__para_1">
@@ -2531,6 +2924,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_9" name="crossheading">
+     <heading>Val till riksdagen</heading>
+    </hcontainer>
     <section eId="chp_15__sec_11">
      <num>11 §</num>
      <paragraph eId="chp_15__sec_11__para_1">
@@ -2554,6 +2950,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_10" name="crossheading">
+     <heading>Beslutanderätten i kommunerna</heading>
+    </hcontainer>
     <section eId="chp_15__sec_12">
      <num>12 §</num>
      <paragraph eId="chp_15__sec_12__para_1">
@@ -2562,6 +2961,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_11" name="crossheading">
+     <heading>Rikets försvar</heading>
+    </hcontainer>
     <section eId="chp_15__sec_13">
      <num>13 §</num>
      <paragraph eId="chp_15__sec_13__para_1">
@@ -2575,6 +2977,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_12" name="crossheading">
+     <heading>Krigsförklaring</heading>
+    </hcontainer>
     <section eId="chp_15__sec_14">
      <num>14 §</num>
      <paragraph eId="chp_15__sec_14__para_1">
@@ -2583,6 +2988,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_13" name="crossheading">
+     <heading>Vapenstillestånd</heading>
+    </hcontainer>
     <section eId="chp_15__sec_15">
      <num>15 §</num>
      <paragraph eId="chp_15__sec_15__para_1">
@@ -2591,6 +2999,9 @@
       </content>
      </paragraph>
     </section>
+    <hcontainer eId="chp_15__hcontainer_14" name="crossheading">
+     <heading>Insättande av väpnade styrkor</heading>
+    </hcontainer>
     <section eId="chp_15__sec_16">
      <num>16 §</num>
      <paragraph eId="chp_15__sec_16__para_1">
@@ -2617,6 +3028,144 @@
      </paragraph>
     </section>
    </chapter>
+   <hcontainer eId="transitional" name="transitionalProvisions">
+    <heading>Övergångsbestämmelser</heading>
+    <transitional eId="transitional__1974-152">
+     <num>1974:152</num>
+     <paragraph eId="transitional__1974-152__para_1">
+      <content>
+       <p>1. Genom denna regeringsform upphäves den äldre regeringsformen. Den äldre regeringsformen skall dock med nedan angivna undantag tillämpas i stället för den nya regeringsformen till utgången av det år under vilket riksdagen slutligt antager denna samt, i de fall som angives nedan, även därefter.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_2">
+      <content>
+       <p>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_3">
+      <content>
+       <p>6. Äldre författning eller föreskrift gäller fortfarande trots att den inte har tillkommit i den ordning som skulle ha iakttagits vid tillämpning av denna regeringsform. Ett bemyndigande, som har beslutats av Konungen och riksdagen gemensamt eller av riksdagen ensam, får utnyttjas även efter den under 1 angivna tidpunkten, tills riksdagen bestämmer något annat.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_4">
+      <content>
+       <p>Bestämmelserna i 8 kap. 18 § i denna regeringsform ska gälla i fråga om äldre författning, som har tillkommit genom beslut av Konungen och riksdagen gemensamt eller genom beslut av riksdagen ensam. Lag (2014:1385).</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_5">
+      <content>
+       <p>7. Bestämmelser i äldre lag eller annan författning om Konungen eller Kungl. Maj:t skall [...] gälla regeringen, såvida det icke följer av författning eller i övrigt framgår av omständigheterna att konungen personligen, Högsta domstolen, Regeringsrätten eller kammarrätt åsyftas.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_6">
+      <content>
+       <p>Föreskrift som enligt äldre lag eller annan författning skall beslutas av Konungen och riksdagen gemensamt skall i stället beslutas genom lag.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_7">
+      <content>
+       <p>8. Förekommer i lag eller annan författning hänvisning till eller avses där eljest föreskrift som har ersatts genom bestämmelse i denna regeringsform, tillämpas i stället den nya bestämmelsen.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_8">
+      <content>
+       <p>- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1974-152__para_9">
+      <content>
+       <p>14. Genom denna regeringsform görs ej ändring i vad som hittills gällt enligt 2 § i den äldre regeringsformen. Lag (1985:864).</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1976-871">
+     <num>1976:871</num>
+     <paragraph eId="transitional__1976-871__para_1">
+      <content>
+       <p>1. Ändringarna i regeringsformen träder i kraft den 1 januari 1977.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1976-871__para_2">
+      <content>
+       <p>2. Utan hinder av 2 kap. 13 § behåller äldre föreskrifter, som innebär särbehandling på grund av kön, sin giltighet tills vidare. En sådan föreskrift får ändras, även om ändringen innebär fortsatt särbehandling. (Lag 2014:1385).</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1976-871__para_3">
+      <content>
+       <p>3. har upphävts genom lag (1998:1700).</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1976-871__para_4">
+      <content>
+       <p>4. Utan hinder av 2 kap. 1 § 3 och 14 § första stycket får det i lag föreskrivas att filmer och videogram inte får förevisas offentligt om de inte dessförinnan har godkänts för sådan visning. I lag får det också föreskrivas att offentlig uppspelning av rörliga bilder ur en databas inte får ske, om inte bilderna dessförinnan har godkänts för sådan uppspelning. (Lag 2010:1408).</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1976-871__para_5">
+      <content>
+       <p>5. Äldre författning eller föreskrift äger fortsatt giltighet utan hinder av att den icke har tillkommit i den ordning som skulle ha iakttagits vid tillämpningen av regeringsformen i dess nya lydelse.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__1979-933">
+     <num>1979:933</num>
+     <paragraph eId="transitional__1979-933__para_1">
+      <content>
+       <p>1. Ändringarna i regeringsformen träder i kraft den 1 januari 1980.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__1979-933__para_2">
+      <content>
+       <p>2. Äldre föreskrift om skatt eller avgift skall tillämpas utan hinder av 2 kap. 10 § andra stycket.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2010-1408">
+     <num>2010:1408</num>
+     <paragraph eId="transitional__2010-1408__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 januari 2011.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2010-1408__para_2">
+      <content>
+       <p>2. För tiden längst fram till och med den 31 december 2015 behåller äldre föreskrifter, som innebär betydande intrång i den personliga integriteten, sin giltighet utan hinder av 2 kap. 6 § andra stycket. Sådana föreskrifter får fram till dess ändras även om ändringen innebär att intrånget består.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2010-1408__para_3">
+      <content>
+       <p>3. Utan hinder av 2 kap. 12 § behåller äldre föreskrifter, som innebär särbehandling på grund av sexuell läggning, sin giltighet tills vidare. Sådana föreskrifter får ändras även om ändringen innebär fortsatt särbehandling.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2010-1408__para_4">
+      <content>
+       <p>4. Utan hinder av 11 kap. 3 § behåller äldre föreskrifter om fördelning av dömande uppgifter mellan domare sin giltighet tills vidare.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2010-1408__para_5">
+      <content>
+       <p>5. Äldre föreskrifter och bemyndiganden gäller fortfarande utan hinder av att de inte har tillkommit i den ordning som anges i regeringsformen i dess nya lydelse.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2010-1408__para_6">
+      <content>
+       <p>6. Om det i en lag eller annan författning hänvisas till en föreskrift som har ersatts genom en bestämmelse i regeringsformen i dess nya lydelse, tillämpas i stället den nya bestämmelsen.</p>
+      </content>
+     </paragraph>
+    </transitional>
+    <transitional eId="transitional__2014-1385">
+     <num>2014:1385</num>
+     <paragraph eId="transitional__2014-1385__para_1">
+      <content>
+       <p>1. Denna lag träder i kraft den 1 januari 2015.</p>
+      </content>
+     </paragraph>
+     <paragraph eId="transitional__2014-1385__para_2">
+      <content>
+       <p>2. Bestämmelserna i 3 kap. 1, 7, 8 och 13 §§ i den nya lydelsen tillämpas första gången vid ordinarie val till riksdagen 2018.</p>
+      </content>
+     </paragraph>
+    </transitional>
+   </hcontainer>
   </body>
  </act>
 </akomaNtoso>

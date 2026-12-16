@@ -6,7 +6,7 @@
 Needs lxml (tools/requirements-akn.txt). For every file:
   1. the XSD (schemas/akn30/akomantoso30.xsd, which imports schemas/akn30/xml.xsd) accepts it;
   2. every eId is unique in the file;
-  3. every href "#x" (ref, noteRef) names an eId in the same file;
+  3. every href "#x" (ref, noteRef) and every lifecycle <eventRef source="#x"> names an eId in the same file;
   4. every href "<work URI>#x" whose work is among the files checked names an eId in that file;
   5. no two files share an FRBR work URI;
   6. the Work names its SFS number (FRBRalias name="SFS", the same as FRBRnumber) and the file declares its naming
@@ -64,7 +64,7 @@ def main():
             errors.append(f"{os.path.basename(f)}: no <lsl:naming scheme>"); failed.add(f)
         expr = doc.find(".//a:FRBRExpression/a:FRBRuri", NS)
         listed[os.path.abspath(f)] = (sfs, work, expr.get("value") if expr is not None else None)
-        for el in doc.xpath("//a:ref | //a:noteRef", namespaces=NS):
+        for el in doc.xpath("//a:ref | //a:noteRef | //a:passiveRef", namespaces=NS):
             h = el.get("href")
             if not h:
                 errors.append(f"{os.path.basename(f)}:{el.sourceline}: <{etree.QName(el).localname}> has no href")
@@ -74,6 +74,11 @@ def main():
                     errors.append(f"{os.path.basename(f)}:{el.sourceline}: href {h} names no eId"); failed.add(f)
             else:
                 hrefs.append((f, el.sourceline, h))
+        for el in doc.xpath("//a:eventRef", namespaces=NS):
+            src = el.get("source") or ""
+            if not src.startswith("#") or src[1:] not in seen:
+                errors.append(f"{os.path.basename(f)}:{el.sourceline}: <eventRef> source {src!r} names no eId")
+                failed.add(f)
     n_cross = 0
     for f, line, h in hrefs:
         work, _, frag = h.partition("#")
